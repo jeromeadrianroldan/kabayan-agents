@@ -95,10 +95,12 @@ Columns:
 | Camera | From Researcher, e.g. `48MP` |
 | Battery | From Researcher, e.g. `5000 mAh` |
 | Other specs | Display, OS, etc. |
-| Cash Price | AED, owner's real price |
-| Struck Price | Calculated — see §6 |
-| Installment Total | Calculated — see §6 |
-| 4M / 6M / 8M / 12M | Calculated — see §6 |
+| Installment | **Yes / No** — set by the owner per product in the raw sheet. Only UAE can be Yes |
+| Cash Price | Owner's real price, in the country's currency |
+| Retail Price | Official brand-new retail price (from Researcher) — used for struck price, see §6.2 |
+| Struck Price | Calculated — see §6.2 |
+| Installment Total | Calculated only if Installment = Yes — see §6.1 |
+| 4M / 6M / 8M / 12M | Calculated only if Installment = Yes — see §6.1 |
 | Stock | In stock / Out of stock |
 | Notes | Anything that was inside a price cell ("black only") |
 | Image URL | High-quality official image |
@@ -134,7 +136,14 @@ Optional later: **Reporter** — weekly reach / messages summary from Page insig
 
 ## 6. Pricing rules
 
-### 6.1 Installments (confirmed from existing posters)
+### 6.1 Installments (UAE only, and only where Installment = Yes)
+
+- **UAE:** tabby / tamara. Each product row has an **Installment Yes/No** column filled by
+  the owner. Some UAE categories have no installment option.
+- **Qatar:** **no installment breakdown.** Payment provider is **PayLater** (see `countries/qatar.md`).
+- If Installment = No, the design shows **no** monthly boxes and no tabby/tamara logos.
+
+Formula (confirmed from existing UAE posters):
 
 ```
 Installment Total = round(Cash Price × 1.10)
@@ -158,10 +167,14 @@ Owner to confirm whether tabby/tamara link prices differ from the +10% poster ru
 The struck price must be a **real** price (UAE consumer-protection rules prohibit
 invented "was" prices; Dubai DET can fine fake discounts). Approved approach:
 
-| Condition | Struck price | Main price | Example |
+| Case | Struck price | Main price | Example |
 |---|---|---|---|
-| Brand New | ~~Installment Price~~ (Cash × 1.10) | **Cash Price** + "Save X AED" | ~~6,159~~ → **5,599** · Save 560 AED |
-| Preloved / Open Box | ~~Brand-new retail price~~ (official, from Researcher) | **Our price** | ~~Brand New: 4,299~~ → **2,699** |
+| Brand New **with installment** (UAE) | ~~Installment Price~~ (Cash × 1.10) | **Cash Price** + "Save X" | ~~6,159 AED~~ → **5,599 AED** · Save 560 AED |
+| Brand New **without installment** (UAE or Qatar) | ~~Official retail price~~ (from Researcher) | **Our price** | ~~Retail: 3,999 QAR~~ → **3,599 QAR** |
+| Preloved / Open Box (any country) | ~~Brand-new retail price~~ (from Researcher) | **Our price** | ~~Brand New: 4,299~~ → **2,699** |
+
+If no real reference price can be found, the Researcher marks it "Needs check" and the
+owner supplies a real one — the agents never make one up.
 
 When the owner actually lowers a price, the previous real price may be shown instead.
 
@@ -185,8 +198,10 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
    Owner's own Canva templates are also accepted.
 5. **Product images.** High quality, official sources preferred. Background removed with
    Canva's Background Remover when needed.
-6. **Always on every design:** logo, struck price + main price, 4/6/8/12-month installments,
-   tabby + tamara, 0% down payment, warranty, location, WhatsApp number.
+6. **Always on every design:** logo, struck price + main price, warranty, location.
+   Plus, per country file: contact number (UAE: WhatsApp; Qatar: none) and payment
+   (UAE with Installment = Yes: 4/6/8/12-month boxes + tabby + tamara + 0% down payment;
+   Qatar: PayLater).
 7. **Output:** 1080 × 1080 PNG (Facebook feed).
 8. **Never** let AI-generated images contain prices or phone numbers — all text is real
    Canva text taken from the sheet.
@@ -196,8 +211,12 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
 ## 8. Scheduling rules (Facebook only)
 
 Each country is scheduled **separately** on its own Page, in its **own local time**
-(UAE = GST, UTC+4; Qatar = AST, UTC+3). The rules below apply per country unless the
-country file (`countries/<country>.md`) overrides them.
+(UAE = GST, UTC+4; Qatar = AST, UTC+3). The rules below are the **UAE** rules (the priority
+Page). Other countries override them in their country file.
+
+**Qatar override:** no groups — **every category posts every day Monday–Saturday**,
+**8:00 AM – 6:00 PM** Qatar time, rotating times. Split rule (§8.4) still applies; parts
+alternate day by day. Same 2-week cycle and Sunday report.
 
 ### 8.1 Cycle
 - **2-week cycles**, Monday to Saturday. **No posts on Sundays** (default; country file may override).
@@ -299,6 +318,8 @@ General requirements:
 ---
 
 ## 13. Build order
+
+**UAE is the priority** — every step is built and tested on UAE first, then Qatar.
 
 1. Brain: this repo + Control Center sheet
 2. Fixer + Researcher

@@ -11,6 +11,9 @@
 | Payment providers | tabby, tamara — 0% down payment |
 | Installment months | 4, 6, 8, 12 |
 | Installment rule | round(cash × 1.10 ÷ months) — confirmed from posters (see open question on tabby link price) |
+| Installment per product | Owner sets **Installment Yes/No** per product in the raw sheet; some categories have none |
+| Priority | **Priority Page** — built and tested first |
+| Posting frequency | Categories split into Group A (Mon/Wed/Fri) and Group B (Tue/Thu/Sat) |
 | No-post day(s) | Sunday |
 | Posting window | 8:00 AM – 12:00 AM local |
 | Raw input sheet | (owner to provide name) |

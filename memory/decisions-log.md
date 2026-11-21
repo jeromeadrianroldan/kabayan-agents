@@ -17,3 +17,8 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — ALL: Business runs in multiple countries (UAE, Qatar now; more later), each with its own Facebook Page, products and prices.
 - 2026-11-21 — owner — ALL: One raw input sheet per country (owner fills once) → Fixer creates one Control Center per country, which becomes the only working sheet. Later updates are sent in chat and Fixer edits the Control Center in place.
 - 2026-11-21 — owner — ALL: Owner has Content (post/delete) access on both Pages. UAE Page lacks Insights.
+- 2026-11-21 — owner — ALL: Separate Control Center per country. UAE is the priority Page — build and test on UAE first.
+- 2026-11-21 — owner — QATAR: Address = Office No. 1 Ground Floor, Al Shamma Building 58, Street 950, Zone 24, Muntaza, Doha. No WhatsApp on designs. Payment = PayLater, no installment breakdown.
+- 2026-11-21 — owner — UAE: Installment (tabby/tamara) only where owner marks Installment = Yes per product in the raw sheet.
+- 2026-11-21 — owner — QATAR: Every category posts every day Mon–Sat, 8:00 AM–6:00 PM, no groups.
+- 2026-11-21 — Claude — ALL: Without installment, struck price = official retail price (never invented).
