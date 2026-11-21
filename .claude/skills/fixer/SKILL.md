@@ -37,7 +37,8 @@ Read `CLAUDE.md`, `BLUEPRINT.md` (§4, §6, §7.1, §14), `countries/<country>.m
 
 ## Owner rules learned (UAE test run, 2026-11-21)
 
-- Version `TRA` = **TDRA** — shown on designs, e.g. "256GB · TDRA". (ENG / IND pending owner.)
+- Version codes: `TRA` → **TDRA**, `ENG` → **International Version**, `IND` → **India Version** —
+  all shown on designs. No code on a product → show no version at all.
 - Extras like "With ADP" → **"With Adapter"**, shown on that product's design only.
 - `*` / `**` mean nothing — ignore them.
 - **Don't** question supplier prices (same price for different storage, base model dearer than
