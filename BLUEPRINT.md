@@ -238,6 +238,40 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
 
 ---
 
+### 7.0 Designer brief, uniqueness and readability (owner rules, 2026-11-21)
+
+**Before creating anything, the Designer asks the owner (the "design brief"):**
+1. **Light or dark** theme?
+2. **Occasion theme:** General, Christmas, Valentine's, Ramadan/Eid, 11.11, …?
+3. **Template or reference?**
+   - *Template* = a Canva design/template to use as the base.
+   - *Reference* = an image/design to follow for **look and feel only** — the new design must still
+     show **all** content from the sheet.
+   - *None* = Designer proposes a fresh concept.
+4. Anything to emphasise (e.g. "Save X AED", a badge)?
+
+**Every version is unique.**
+- Each new version (new file, BLUEPRINT §7 rule 9) gets a **new background** and **new decorative
+  elements** (3D titles like "Brand New Samsung Android Phone", badges, shapes).
+- **Never copy-paste** backgrounds or decorative elements from previous designs.
+- What may be reused from old designs: **product photos** (credit saving, §7 rule 5) and **logos**.
+- Backgrounds/elements come from **Canva AI image generation** (first choice) or the **Canva
+  elements library**. (External image AI — Gemini/ChatGPT — only if Canva AI is not enough; see
+  decisions log.)
+- Record each version's background/element IDs in `memory/templates-<country>.md` so the next
+  version can avoid them.
+
+**Readability (contrast) check — mandatory.**
+- All text must meet WCAG contrast: **≥ 4.5 : 1** for normal text, **≥ 3 : 1** for large/bold
+  headline text (≥ 24 px bold). Prices, installments, address and phone must always pass.
+- Busy backgrounds behind text → add a solid/semi-solid panel behind the text.
+- The Checker re-checks contrast on every page before approval.
+
+**Layout freedom.** The Designer may propose new placements for address, phone, tabby/tamara
+(e.g. one full-width footer bar with address left + WhatsApp right; tabby/tamara placed right
+next to the installment boxes as "Pay with tabby / tamara"). Proposed layouts are shown in the
+sample for approval.
+
 ### 7.1 Combo Deals (special category)
 
 - Shows **only what the sheet row says**: item names + each item's spec line (from

@@ -53,3 +53,8 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — UAE: Fold 8 Ultra uses Samsung's official name "Galaxy Z Fold8 Ultra".
 - 2026-11-21 — owner — ALL: Product images: reuse from previous Canva designs first (cheaper); internet only for new models.
 - 2026-11-21 — owner — UAE: Confirmed no retail price needed for installment categories (struck = installment price).
+- 2026-11-21 — owner — ALL: Designer must ask first (light/dark, occasion theme, template or reference, emphasis) before creating.
+- 2026-11-21 — owner — ALL: Every version is unique: new background + new decorative elements (no copy-paste from old designs). Only product photos and logos may be reused.
+- 2026-11-21 — owner — ALL: Always check text-over-background contrast so customers aren't irritated.
+- 2026-11-21 — owner — ALL: Reference = same look and feel, but all sheet content must be shown.
+- 2026-11-21 — owner — UAE: First Samsung sample (copy of old design) rejected and discarded — 3D title and background were copied from the previous design.
