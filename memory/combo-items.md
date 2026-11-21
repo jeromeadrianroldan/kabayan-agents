@@ -17,6 +17,6 @@ Spec lines are exactly what the owner used before. Photos: reuse the photo from 
 | HP G6 NONTOUCH / HP G6 NON TOUCH | HP G6 Non-Touch | 4GB \| 16GB |
 | HP G5 NON TOUCH | HP G5 Non-Touch | 4GB \| 16GB |
 | ACER R11 FLIP AND TOUCH | Acer R11 Flip & Touch | 4GB \| 16GB |
-| MACBOOK MINI 128GB | ❓ Suggested: **MacBook Air 11"** — awaiting owner approval (old design used "Macbook Air Mini") | 128GB |
+| MACBOOK MINI 128GB | MacBook Air 11" (approved by owner) | 128GB |
 
 New items not in this table → Designer asks the owner for the spec line and photo, then adds a row.

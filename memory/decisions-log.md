@@ -34,3 +34,6 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — ALL: Same product/combo with two prices in the sheet → report to owner (confirms with supplier); don't design/post until answered.
 - 2026-11-21 — owner — ALL: Unclear product names → suggest the right name and get owner approval.
 - 2026-11-21 — owner — UAE: Confirmed iPad 4 combos are 16GB (old "16TB" was a typo).
+- 2026-11-21 — owner — UAE: "MACBOOK MINI 128GB" = MacBook Air 11" (approved).
+- 2026-11-21 — owner — UAE: Duplicate combo "Sumax 18 Pro Max + iPad 4 16GB" — remove the duplicate. Fixer keeps the first row (AED 399) and drops the second (AED 449) unless the owner says otherwise.
+- 2026-11-21 — Fixer — UAE: Test run — Control Center – UAE created from the Samsung tab (52 raw rows → 49 products, 13 questions in Fixer Report).

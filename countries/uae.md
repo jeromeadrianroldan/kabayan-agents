@@ -18,5 +18,5 @@
 | No-post day(s) | Sunday |
 | Posting window | 8:00 AM – 12:00 AM local |
 | Raw input sheet | Google Sheet **"UAE raw sheet"** — Drive ID `1NrS6B2rQ2Az4LJFjvZ_6V0uk_9L2JaVTor8QqpeeRlg` (owner is still filling it in) |
-| Control Center sheet | (created by Fixer) |
+| Control Center sheet | Google Sheet **"Control Center – UAE"** — Drive ID `1_XBOMhta286uVw5vOsV-t-5Nu7gAR8lLdqIE4l1XR0A` (test run 2026-11-21: Samsung tab only) |
 | Notes | Legal: no invented "was" prices (UAE consumer protection / Dubai DET). |
