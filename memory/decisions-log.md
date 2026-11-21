@@ -1,0 +1,14 @@
+# Decisions log
+
+Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
+
+- 2026-11-21 — owner — Facebook only, no Instagram.
+- 2026-11-21 — owner — 2-week cycles, Mon–Sat, no Sunday posts. Approval report every other Sunday 10:00 AM.
+- 2026-11-21 — owner — Categories split into Group A (Mon/Wed/Fri) and Group B (Tue/Thu/Sat). Posting window 8:00 AM–12:00 AM, rotating times.
+- 2026-11-21 — owner — 1–15 products = 1 album post; 16+ split evenly into parts (max 15) on different days.
+- 2026-11-21 — owner — Designer makes one sample per category; after approval it is the master template for the whole category.
+- 2026-11-21 — owner — Price changes mid-cycle need owner approval before rescheduling.
+- 2026-11-21 — owner — Captions in English + Tagalog together.
+- 2026-11-21 — owner — Struck price: Brand New = installment price (cash × 1.10); Preloved/Open Box = official brand-new retail price.
+- 2026-11-21 — owner — Product images may be taken online (high quality); use Canva Background Remover when needed.
+- 2026-11-21 — owner — Themes chosen per request (General, Christmas, Valentine's, …); backgrounds/elements from Canva library or Canva AI.
