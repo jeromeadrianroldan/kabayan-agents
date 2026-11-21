@@ -37,3 +37,12 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — UAE: "MACBOOK MINI 128GB" = MacBook Air 11" (approved).
 - 2026-11-21 — owner — UAE: Duplicate combo "Sumax 18 Pro Max + iPad 4 16GB" — remove the duplicate. Fixer keeps the first row (AED 399) and drops the second (AED 449) unless the owner says otherwise.
 - 2026-11-21 — Fixer — UAE: Test run — Control Center – UAE created from the Samsung tab (52 raw rows → 49 products, 13 questions in Fixer Report).
+- 2026-11-21 — owner — UAE: TRA = TDRA, shown on designs.
+- 2026-11-21 — owner — UAE: "With ADP" = With Adapter, shown only on that product's design.
+- 2026-11-21 — owner — ALL: Asterisks (*, **) in raw sheets mean nothing — ignore.
+- 2026-11-21 — owner — ALL: Don't question supplier prices (duplicates, odd price ladders). Follow the sheet strictly.
+- 2026-11-21 — owner — ALL: Prices not ending in 9 (e.g. 3,200) → use the ...99 just below (3,199). Approved for marketing.
+- 2026-11-21 — owner — ALL: Show the brand on designs ("Samsung Galaxy S26 Ultra"). Fold 8 Ultra name = "Samsung Galaxy Fold 8 Ultra".
+- 2026-11-21 — owner — ALL: LVD = Lavender, VLT = Violet. "BLACK ) CREAM" = Black / Cream.
+- 2026-11-21 — owner — ALL: Always merge colour variants with the same price.
+- 2026-11-21 — owner — ALL: Warranty text = "With Warranty" (no duration).

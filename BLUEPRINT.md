@@ -68,9 +68,12 @@ Known limits to verify when building:
    working sheet for that country.
 3. **Updates.** Owner sends new prices / products **in chat** (e.g. "UAE: iPhone 15 Pro
    256GB now 2,599") → Fixer edits the Control Center **in place** through the Sheet bridge.
-4. **Sheet bridge.** A small Google Apps Script (written by Claude, pasted once by the owner
-   into each Control Center: Extensions → Apps Script → Deploy) that lets agents read and
-   update rows. Its access key is saved through the secure credential form, never in chat.
+4. **Sheet bridge** (`bridge/sheet-bridge.gs`). A Google Apps Script pasted once by the owner
+   into each Control Center (Extensions → Apps Script → run `setupBridge`). No keys or passwords:
+   agents drop a JSON command file into the Drive folder **"KabayanDeals Bridge – Inbox"** via the
+   Google Drive connector; every 5 minutes the script applies commands addressed to its own
+   spreadsheet ID, logs them in the Log tab and moves them to **"KabayanDeals Bridge – Done"**
+   with a `.result.txt` file. Protocol: `.claude/skills/fixer/SKILL.md`.
 
 ### 4.1 Raw input sheet
 The owner's original sheet. **Agents never edit or delete it.**
