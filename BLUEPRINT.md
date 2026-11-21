@@ -203,6 +203,17 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
    (UAE with Installment = Yes: 4/6/8/12-month boxes + tabby + tamara + 0% down payment;
    Qatar: PayLater).
 7. **Output:** 1080 × 1080 PNG (Facebook feed).
+9. **One Canva file per category.** Each category gets its **own new Canva design file**,
+   one page per product (the pages become the album images).
+10. **New file on every price change.** Any price change in a category → the Designer creates
+    a **brand-new file** and redesigns the **whole category** from the approved master
+    template. Old files are never edited; they are moved to the Archive folder.
+11. **Naming & folders in Canva:**
+    - File name: `<Country> – <Category> – <YYYY-MM-DD> – v<N>`
+      e.g. `UAE – Brand New iPhone 18 – 2026-11-24 – v2`
+    - Folders: `KabayanDeals / <Country> / Current` (live files) and
+      `KabayanDeals / <Country> / Archive` (replaced files)
+    - The Designs tab in the Control Center records each file's link, version and status.
 8. **Never** let AI-generated images contain prices or phone numbers — all text is real
    Canva text taken from the sheet.
 
@@ -275,9 +286,9 @@ owner approves → Designer makes the rest → **Checker** → **Copywriter** �
 10:00 AM → owner approves → **Scheduler** schedules.
 
 ### 10.3 Price change mid-cycle
-Owner edits the sheet → **Fixer** detects the change → **Designer** regenerates the
-affected images → **Checker** → owner approval → **Scheduler** deletes the old scheduled
-post and schedules the new one in the same slot → **Manager** reports.
+Owner sends the change → **Fixer** updates the Control Center → **Designer** creates a
+**new Canva file** for the **whole category** (next version) and archives the old file → **Checker** → owner approval (shows the whole new category file) → **Scheduler** deletes **all**
+remaining scheduled posts of that category and schedules the new version in the same slots → **Manager** reports.
 
 ---
 

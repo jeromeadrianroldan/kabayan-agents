@@ -23,3 +23,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — QATAR: Every category posts every day Mon–Sat, 8:00 AM–6:00 PM, no groups.
 - 2026-11-21 — Claude — ALL: Without installment, struck price = official retail price (never invented).
 - 2026-11-21 — owner — QATAR: Designs show the PayLater logo (no amounts) and the address only — no contact line.
+- 2026-11-21 — owner — ALL: Designer creates a new Canva file per category; any price change → new file, whole category redesigned. Old files archived, never edited.
