@@ -9,7 +9,7 @@
 | Shop address (on designs) | Office No. 1 Ground Floor, Al Shamma Building 58, Street 950, Zone 24, Muntaza, Doha, Qatar |
 | WhatsApp (on designs) | None — no contact line at all. Only the address is shown |
 | Payment providers | PayLater — show the **PayLater logo** only (no monthly amounts) |
-| Logo files | PayLater logo: ❓ owner to add to the Canva Brand Kit or send the file |
+| Logo files | Qatar-specific logos (KabayanDeals Qatar + PayLater) are in the Canva Brand Kit → Photos, named by the owner. Exact asset IDs: see `memory/logos.md` |
 | Installment months | None — no installment breakdown in Qatar |
 | Installment rule | Not used. Struck price = official retail price (BLUEPRINT §6.2) |
 | No-post day(s) | Sunday |

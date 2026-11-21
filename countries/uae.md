@@ -12,6 +12,7 @@
 | Installment months | 4, 6, 8, 12 |
 | Installment rule | round(cash × 1.10 ÷ months) — confirmed from posters (see open question on tabby link price) |
 | Installment per product | Owner sets **Installment Yes/No** per product in the raw sheet; some categories have none |
+| Logo files | UAE-specific logos (KabayanDeals UAE + tabby + tamara) are in the Canva Brand Kit → Photos, named by the owner. Exact asset IDs: see `memory/logos.md` |
 | Priority | **Priority Page** — built and tested first |
 | Posting frequency | Categories split into Group A (Mon/Wed/Fri) and Group B (Tue/Thu/Sat) |
 | No-post day(s) | Sunday |
