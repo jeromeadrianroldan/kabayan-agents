@@ -219,6 +219,21 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
 
 ---
 
+### 7.1 Combo Deals (special category)
+
+- Shows **only what the sheet row says**: item names + each item's spec line (from
+  `memory/combo-items.md`), item photos, and **one combo price**.
+- **No** struck price, **no** installments, **no** spec icons, **no** Researcher lookup.
+- Every item in a row is a separate item, whether joined by "+" or "/"
+  (e.g. `MACBOOK MINI 128GB + IPAD 4 16GB/ IPAD MINI 2 16GB` = 3 items).
+- Quantity ("3PCS", "2PCS") is shown as a **pill badge "3 PCS"** next to the item name,
+  and the item photo is shown stacked/fanned to suggest several units.
+- Layout adapts to 1, 2 or 3 items (owner's existing Combo Deals design is the reference).
+- Each combo = one image; the category follows the normal split rule (§8.4).
+- Checker also checks: the same combo must not appear twice with different prices.
+
+---
+
 ## 8. Scheduling rules (Facebook only)
 
 Each country is scheduled **separately** on its own Page, in its **own local time**
