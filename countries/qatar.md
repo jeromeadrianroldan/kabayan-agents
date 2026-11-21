@@ -7,8 +7,9 @@
 | Facebook Page | Kabayan Deals Qatar |
 | Owner's Page access | Content ✅, Insights ✅, Messages, Community, Ads, Leads, Creator content/management |
 | Shop address (on designs) | Office No. 1 Ground Floor, Al Shamma Building 58, Street 950, Zone 24, Muntaza, Doha, Qatar |
-| WhatsApp (on designs) | None — not shown on Qatar designs |
-| Payment providers | PayLater |
+| WhatsApp (on designs) | None — no contact line at all. Only the address is shown |
+| Payment providers | PayLater — show the **PayLater logo** only (no monthly amounts) |
+| Logo files | PayLater logo: ❓ owner to add to the Canva Brand Kit or send the file |
 | Installment months | None — no installment breakdown in Qatar |
 | Installment rule | Not used. Struck price = official retail price (BLUEPRINT §6.2) |
 | No-post day(s) | Sunday |

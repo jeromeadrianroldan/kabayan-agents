@@ -22,3 +22,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — UAE: Installment (tabby/tamara) only where owner marks Installment = Yes per product in the raw sheet.
 - 2026-11-21 — owner — QATAR: Every category posts every day Mon–Sat, 8:00 AM–6:00 PM, no groups.
 - 2026-11-21 — Claude — ALL: Without installment, struck price = official retail price (never invented).
+- 2026-11-21 — owner — QATAR: Designs show the PayLater logo (no amounts) and the address only — no contact line.
