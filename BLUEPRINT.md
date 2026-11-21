@@ -40,17 +40,18 @@ was corrected writes it to `memory/decisions-log.md` so no agent repeats the mis
 
 | Connection | Used by | Status |
 |---|---|---|
-| Canva (connector, owner has Canva Pro) | Designer, Checker | To connect |
+| Canva (connector, owner has Canva Pro) | Designer, Checker | ✅ Connected |
 | Google Drive / Sheets (connector) | All agents | To connect |
 | GitHub repo | All agents (brain) | To create |
 | Meta Graph API (free developer app, Page token) | Scheduler | To set up — owner is Page admin with partial access, see §11 |
 
 Known limits to verify when building:
 
-- Canva **autofill** may need Canva Teams/Enterprise. Fallback on Pro: Canva **Bulk Create**
-  with a data file prepared by the agents (owner clicks Apps → Bulk Create → upload).
-- Whether the Canva connector can call **Canva AI** image generation directly. Fallback:
-  owner clicks "generate" once per theme kit; kits are reused.
+- ✅ Verified 2026-11-21: Canva connector is live. Canva Pro **can** publish Brand Templates
+  with data fields (Labels) and the Canva MCP can **autofill** them — fully automatic, no
+  Bulk Create clicks needed. (Bulk Create remains a manual fallback.)
+- ✅ Connector exposes **generate-image** (Canva AI), **remove-background**, brand kits,
+  export. One Brand Kit exists on the account (`kAHRteYTj00`), no Brand Templates yet.
 - Google Drive connector may not edit cells in place. Fallback: agents write a new clean
   spreadsheet / tabs and never overwrite the owner's raw sheet.
 
