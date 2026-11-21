@@ -48,3 +48,5 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — ALL: Warranty text = "With Warranty" (no duration).
 - 2026-11-21 — owner — ALL: Version codes shown on designs: ENG = International Version, IND = India Version, TRA = TDRA. No code → show nothing.
 - 2026-11-21 — Fixer — UAE: Sheet bridge installed; first command sent (apply 13 owner answers, 76 steps).
+- 2026-11-21 — Researcher — UAE: Specs added for 49 Samsung products (23 models); library saved in memory/specs/samsung.md. Applied official names A27/A37/A57 → "5G" and colour Violet → "Violet Shadow".
+- 2026-11-21 — Researcher — UAE: Suggestion pending owner: Samsung's official name is "Galaxy Z Fold8 Ultra" (owner chose "Galaxy Fold 8 Ultra").
