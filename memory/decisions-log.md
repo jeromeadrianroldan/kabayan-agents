@@ -19,7 +19,7 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — ALL: Owner has Content (post/delete) access on both Pages. UAE Page lacks Insights.
 - 2026-11-21 — owner — ALL: Separate Control Center per country. UAE is the priority Page — build and test on UAE first.
 - 2026-11-21 — owner — QATAR: Address = Office No. 1 Ground Floor, Al Shamma Building 58, Street 950, Zone 24, Muntaza, Doha. No WhatsApp on designs. Payment = PayLater, no installment breakdown.
-- 2026-11-21 — owner — UAE: Installment (tabby/tamara) only where owner marks Installment = Yes per product in the raw sheet.
+- 2026-11-21 — owner — UAE: (replaced below) Installment per product.
 - 2026-11-21 — owner — QATAR: Every category posts every day Mon–Sat, 8:00 AM–6:00 PM, no groups.
 - 2026-11-21 — Claude — ALL: Without installment, struck price = official retail price (never invented).
 - 2026-11-21 — owner — QATAR: Designs show the PayLater logo (no amounts) and the address only — no contact line.
@@ -29,3 +29,8 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — ALL: Combo Deals show only sheet items + spec line + photos + one price. No struck price, no installments.
 - 2026-11-21 — owner — ALL: Combo spec lines come from previous designs (memory/combo-items.md). "/" in a combo row means another item, not a choice.
 - 2026-11-21 — Claude (owner asked for recommendation) — ALL: Quantity shown as a "3 PCS" pill badge next to the item name.
+- 2026-11-21 — owner — UAE: Installment is per CATEGORY, marked by "/ Installment" at the end of the raw-sheet tab name (e.g. "Brand New Samsung Android Phone / Installment").
+- 2026-11-21 — owner — ALL: The sheet is always the truth; mismatching designs are human error.
+- 2026-11-21 — owner — ALL: Same product/combo with two prices in the sheet → report to owner (confirms with supplier); don't design/post until answered.
+- 2026-11-21 — owner — ALL: Unclear product names → suggest the right name and get owner approval.
+- 2026-11-21 — owner — UAE: Confirmed iPad 4 combos are 16GB (old "16TB" was a typo).

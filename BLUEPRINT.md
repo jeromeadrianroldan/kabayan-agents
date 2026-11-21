@@ -75,6 +75,17 @@ Known limits to verify when building:
 ### 4.1 Raw input sheet
 The owner's original sheet. **Agents never edit or delete it.**
 
+- **One tab per category.** Tab name = category name.
+- **Installment is per category**, marked in the tab name:
+  `Brand New Samsung Android Phone / Installment` → Installment = **Yes** for every product in it.
+  Tab name without `/ Installment` → Installment = **No**.
+- **The sheet is the truth.** If a design disagrees with the sheet, the design is wrong.
+- **Conflicts inside the sheet** (e.g. the same product or combo listed twice with different
+  prices) → Fixer **reports them to the owner** (who confirms with the supplier) and those rows
+  are not designed or posted until the owner answers.
+- **Names.** When a product name is unclear or wrong, Fixer **suggests the correct name** and
+  waits for owner approval before using it.
+
 ### 4.2 Category tabs (written by Fixer / Researcher)
 One tab per category, e.g. `Brand New – iPhone 18`, `Preloved – iPhone`,
 `Open Box – iPhone`, `Brand New – POCO`, `Brand New – Windows Laptops`.
@@ -95,7 +106,7 @@ Columns:
 | Camera | From Researcher, e.g. `48MP` |
 | Battery | From Researcher, e.g. `5000 mAh` |
 | Other specs | Display, OS, etc. |
-| Installment | **Yes / No** — set by the owner per product in the raw sheet. Only UAE can be Yes |
+| Installment | **Yes / No** — set **per category** from the raw sheet tab name (see §4.1). Only UAE can be Yes |
 | Cash Price | Owner's real price, in the country's currency |
 | Retail Price | Official brand-new retail price (from Researcher) — used for struck price, see §6.2 |
 | Struck Price | Calculated — see §6.2 |
@@ -138,8 +149,8 @@ Optional later: **Reporter** — weekly reach / messages summary from Page insig
 
 ### 6.1 Installments (UAE only, and only where Installment = Yes)
 
-- **UAE:** tabby / tamara. Each product row has an **Installment Yes/No** column filled by
-  the owner. Some UAE categories have no installment option.
+- **UAE:** tabby / tamara, **only for categories whose raw-sheet tab name ends in
+  `/ Installment`**. Other UAE categories have no installment option.
 - **Qatar:** **no installment breakdown.** Payment provider is **PayLater** (see `countries/qatar.md`).
 - If Installment = No, the design shows **no** monthly boxes and no tabby/tamara logos.
 

@@ -11,12 +11,12 @@
 | Payment providers | tabby, tamara — 0% down payment |
 | Installment months | 4, 6, 8, 12 |
 | Installment rule | round(cash × 1.10 ÷ months) — confirmed from posters (see open question on tabby link price) |
-| Installment per product | Owner sets **Installment Yes/No** per product in the raw sheet; some categories have none |
+| Installment per category | Raw-sheet tab name ends with `/ Installment` → whole category has installments; otherwise none |
 | Logo files | UAE-specific logos (KabayanDeals UAE + tabby + tamara) are in the Canva Brand Kit → Photos, named by the owner. Exact asset IDs: see `memory/logos.md` |
 | Priority | **Priority Page** — built and tested first |
 | Posting frequency | Categories split into Group A (Mon/Wed/Fri) and Group B (Tue/Thu/Sat) |
 | No-post day(s) | Sunday |
 | Posting window | 8:00 AM – 12:00 AM local |
-| Raw input sheet | (owner to provide name) |
+| Raw input sheet | Google Sheet **"UAE raw sheet"** — Drive ID `1NrS6B2rQ2Az4LJFjvZ_6V0uk_9L2JaVTor8QqpeeRlg` (owner is still filling it in) |
 | Control Center sheet | (created by Fixer) |
 | Notes | Legal: no invented "was" prices (UAE consumer protection / Dubai DET). |
