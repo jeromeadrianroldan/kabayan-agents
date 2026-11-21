@@ -9,7 +9,7 @@ Each country has its **own** logo set — never use one country's logo on anothe
 | UAE | tabby | `Tabby` | Only when Installment = Yes |
 | UAE | tamara | `Tamara` | Only when Installment = Yes |
 | Qatar | KabayanDeals Qatar | `KabayanDeals Qatar logo` | Yellow, "KABAYAN DEALS QATAR" |
-| Qatar | PayLater | `PayLater` | ⚠ Thumbnail shows a checkerboard — may be a fake-transparent PNG. Check before first use; replace or run Background Remover |
+| Qatar | PayLater | `PayLater` | ✅ Transparent PNG — the checkerboard is only Canva's preview (confirmed by owner) |
 
 ## How the Designer gets logos
 
