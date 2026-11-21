@@ -9,3 +9,10 @@ No templates approved yet.
 
 | Theme | Canva link | Approved on |
 |---|---|---|
+
+## Existing owner designs (reference / starting points, not yet approved as master templates)
+
+| Category | Canva design | ID | Pages |
+|---|---|---|---|
+| Combo Deals | Qatar Combo Deals | DAHZaI2Pgfg | 49 |
+| MacBook Combo Deals | Qatar Mackbook Combo Deals | DAHZaCQw50g | 2 |

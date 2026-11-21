@@ -25,3 +25,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — QATAR: Designs show the PayLater logo (no amounts) and the address only — no contact line.
 - 2026-11-21 — owner — ALL: Designer creates a new Canva file per category; any price change → new file, whole category redesigned. Old files archived, never edited.
 - 2026-11-21 — owner — ALL: Each country has its own logos, saved in Canva Brand Kit → Photos with proper names. Never use one country's logo on another's design.
+- 2026-11-21 — owner — ALL: Logos saved in Canva Brand Kit → Photos: 'KabayanDeals UAE logo', 'Tabby', 'Tamara', 'KabayanDeals Qatar logo', 'PayLater'.
