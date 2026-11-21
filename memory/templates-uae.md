@@ -25,5 +25,10 @@ No templates approved yet.
 | Brand New Oppo | Brand New Oppo Android | DAHSFvtLrFk | 12 |
 | Brand New Realme | Brand New Realme Android | DAHVn1WPymQ | 5 |
 | Combo Deals | Combo Deals | DAHRsrM4USU | 24 |
+| Brand New Samsung | Brand New Samsung Android 2 | DAHWHU_IYhQ | 74 |
+| Brand New Samsung | Brand New Samsung Android | DAHRicZmVy4 | 61 |
+| Brand New Samsung (price list) | Brand New Samsung  Pricelist | DAHRs9Mpyf0 | 3 |
+| Preloved Samsung | Preloved Samsung Android | DAHSpsmvBU0 | 33 |
+| Brand New iPhone (price list) | Brand New iPhone Pricelist | DAHTvsB7DWk | 1 |
 
 Country of each still to be confirmed by the owner (assumed UAE unless the title says Qatar).

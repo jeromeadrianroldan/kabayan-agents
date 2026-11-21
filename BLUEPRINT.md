@@ -210,8 +210,13 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
 4. **New templates from references.** Owner uploads a reference image → Designer rebuilds
    the layout as an editable Canva design with fields → owner approves → saved as a template.
    Owner's own Canva templates are also accepted.
-5. **Product images.** High quality, official sources preferred. Background removed with
-   Canva's Background Remover when needed.
+5. **Product images — reuse first (saves credits).**
+   1. **Reuse** the image from the owner's previous Canva designs of the same model (already
+      cut out and approved — no search, upload or background removal needed). Record each
+      reused image in `memory/images-<country>.md` (model → Canva asset ID + design).
+   2. **Only for new models** with no previous design → official image from the internet
+      (brand site / press kit), uploaded to Canva, Background Remover if needed, then
+      recorded in the image library so it is reused next time.
 6. **Always on every design:** logo, struck price + main price, warranty, location.
    Plus, per country file: contact number (UAE: WhatsApp; Qatar: none) and payment
    (UAE with Installment = Yes: 4/6/8/12-month boxes + tabby + tamara + 0% down payment;

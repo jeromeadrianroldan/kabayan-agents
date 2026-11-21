@@ -50,3 +50,6 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — Fixer — UAE: Sheet bridge installed; first command sent (apply 13 owner answers, 76 steps).
 - 2026-11-21 — Researcher — UAE: Specs added for 49 Samsung products (23 models); library saved in memory/specs/samsung.md. Applied official names A27/A37/A57 → "5G" and colour Violet → "Violet Shadow".
 - 2026-11-21 — Researcher — UAE: Suggestion pending owner: Samsung's official name is "Galaxy Z Fold8 Ultra" (owner chose "Galaxy Fold 8 Ultra").
+- 2026-11-21 — owner — UAE: Fold 8 Ultra uses Samsung's official name "Galaxy Z Fold8 Ultra".
+- 2026-11-21 — owner — ALL: Product images: reuse from previous Canva designs first (cheaper); internet only for new models.
+- 2026-11-21 — owner — UAE: Confirmed no retail price needed for installment categories (struck = installment price).

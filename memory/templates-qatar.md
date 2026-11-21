@@ -16,3 +16,4 @@ No templates approved yet.
 |---|---|---|---|
 | Combo Deals | Qatar Combo Deals | DAHZaI2Pgfg | 49 |
 | MacBook Combo Deals | Qatar Mackbook Combo Deals | DAHZaCQw50g | 2 |
+| Brand New Android | Qatar Brand New Android | DAHZg7cjXyE | 16 |
