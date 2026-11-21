@@ -13,3 +13,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — Product images may be taken online (high quality); use Canva Background Remover when needed.
 - 2026-11-21 — owner — Themes chosen per request (General, Christmas, Valentine's, …); backgrounds/elements from Canva library or Canva AI.
 - 2026-11-21 — Claude — Verified: Canva Pro + Canva MCP supports Brand Templates with autofill, Canva AI image generation and background removal.
+- 2026-11-21 — Claude — Verified: Google Drive connector reads sheets and creates new files; no in-place cell edits.

@@ -41,7 +41,7 @@ was corrected writes it to `memory/decisions-log.md` so no agent repeats the mis
 | Connection | Used by | Status |
 |---|---|---|
 | Canva (connector, owner has Canva Pro) | Designer, Checker | ✅ Connected |
-| Google Drive / Sheets (connector) | All agents | To connect |
+| Google Drive / Sheets (connector) | All agents | ✅ Connected |
 | GitHub repo | All agents (brain) | To create |
 | Meta Graph API (free developer app, Page token) | Scheduler | To set up — owner is Page admin with partial access, see §11 |
 
@@ -52,8 +52,10 @@ Known limits to verify when building:
   Bulk Create clicks needed. (Bulk Create remains a manual fallback.)
 - ✅ Connector exposes **generate-image** (Canva AI), **remove-background**, brand kits,
   export. One Brand Kit exists on the account (`kAHRteYTj00`), no Brand Templates yet.
-- Google Drive connector may not edit cells in place. Fallback: agents write a new clean
-  spreadsheet / tabs and never overwrite the owner's raw sheet.
+- ✅ Verified 2026-11-21: Google Drive connector can **read** sheets and **create** new Google
+  Sheets (e.g. upload a multi-tab .xlsx that converts to a Sheet), but **cannot edit cells
+  in place**. So agents write new clean files and never touch the raw sheet. If in-place
+  updates of the Control Center become necessary, add Google Sheets API access later.
 
 ---
 
@@ -248,6 +250,8 @@ post and schedules the new one in the same slot → **Manager** reports.
 
 The owner is a Page admin with **partial access** (not full control). For the Scheduler:
 
+- Owner's Business Portfolio role: **Partial access – Basic** (2026-11-21). This is the
+  portfolio role only; Page-level task access still to be confirmed.
 - Needed: permission to **create, manage and delete content** on the Page
   (Meta Business Suite → Settings → People → your name → check "Content").
 - Nice to have: **Insights** (for a future Reporter agent).
