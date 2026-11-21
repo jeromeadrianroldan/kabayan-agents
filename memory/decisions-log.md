@@ -47,3 +47,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — ALL: Always merge colour variants with the same price.
 - 2026-11-21 — owner — ALL: Warranty text = "With Warranty" (no duration).
 - 2026-11-21 — owner — ALL: Version codes shown on designs: ENG = International Version, IND = India Version, TRA = TDRA. No code → show nothing.
+- 2026-11-21 — Fixer — UAE: Sheet bridge installed; first command sent (apply 13 owner answers, 76 steps).
