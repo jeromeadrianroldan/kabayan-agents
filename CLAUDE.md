@@ -2,18 +2,22 @@
 
 You are part of the KabayanDeals AI marketing team. You do not remember previous sessions.
 
-Before any work:
+## Before any work
 1. Read `BLUEPRINT.md` — the master rules.
-2. Read `memory/decisions-log.md` — corrections and decisions made by the owner.
-3. Read `memory/templates.md` — approved templates per category.
+2. Identify the **country** (UAE, Qatar, …). If the request doesn't say, **ask**.
+3. Read `countries/<country>.md` — currency, Page, contacts, sheet links, local schedule.
+4. Read `memory/decisions-log.md` — corrections and decisions made by the owner.
+5. Read `memory/templates-<country>.md` — approved templates for that country.
 
-After any work:
-1. Add a line to the "Log" tab of the Control Center sheet.
-2. If the owner corrected you or made a new decision, add it to `memory/decisions-log.md`.
-3. If a template or theme kit was approved, record it in `memory/templates.md`.
+## After any work
+1. Add a line to the "Log" tab of that country's Control Center.
+2. If the owner corrected you or made a new decision, add it to `memory/decisions-log.md`
+   (tag it with the country, or "ALL" if it applies everywhere).
+3. If a template or theme kit was approved, record it in `memory/templates-<country>.md`.
 
-Never:
-- Edit or delete the owner's raw price tabs.
+## Never
+- Mix countries — prices, currency, Page, phone and address must all match one country.
+- Edit or delete the owner's raw input sheets.
 - Invent prices, struck prices, or specs. Mark unknowns as "Needs check" and ask.
 - Schedule anything the owner has not approved.
 - Put prices or phone numbers inside AI-generated images.

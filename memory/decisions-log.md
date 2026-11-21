@@ -14,3 +14,6 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — Themes chosen per request (General, Christmas, Valentine's, …); backgrounds/elements from Canva library or Canva AI.
 - 2026-11-21 — Claude — Verified: Canva Pro + Canva MCP supports Brand Templates with autofill, Canva AI image generation and background removal.
 - 2026-11-21 — Claude — Verified: Google Drive connector reads sheets and creates new files; no in-place cell edits.
+- 2026-11-21 — owner — ALL: Business runs in multiple countries (UAE, Qatar now; more later), each with its own Facebook Page, products and prices.
+- 2026-11-21 — owner — ALL: One raw input sheet per country (owner fills once) → Fixer creates one Control Center per country, which becomes the only working sheet. Later updates are sent in chat and Fixer edits the Control Center in place.
+- 2026-11-21 — owner — ALL: Owner has Content (post/delete) access on both Pages. UAE Page lacks Insights.

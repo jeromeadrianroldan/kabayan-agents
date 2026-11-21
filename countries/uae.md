@@ -1,0 +1,18 @@
+# Country: UAE
+
+| Field | Value |
+|---|---|
+| Currency | AED |
+| Time zone | Asia/Dubai (GST, UTC+4) |
+| Facebook Page | Kabayan Deals UAE |
+| Owner's Page access | Content ✅, Community activity, Creator content/management. No Insights. |
+| Shop address (on designs) | M01 Hadi Plaza Building, Al Rigga (Same building of WestZone) |
+| WhatsApp (on designs) | +971-5643-82017 |
+| Payment providers | tabby, tamara — 0% down payment |
+| Installment months | 4, 6, 8, 12 |
+| Installment rule | round(cash × 1.10 ÷ months) — confirmed from posters (see open question on tabby link price) |
+| No-post day(s) | Sunday |
+| Posting window | 8:00 AM – 12:00 AM local |
+| Raw input sheet | (owner to provide name) |
+| Control Center sheet | (created by Fixer) |
+| Notes | Legal: no invented "was" prices (UAE consumer protection / Dubai DET). |

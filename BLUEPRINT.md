@@ -2,7 +2,7 @@
 
 > This is the master plan and the first page of the team's "brain".
 > Every agent reads this file before working. Rules here override anything else.
-> Last updated: 2026-11-21
+> Last updated: 2026-11-21 (multi-country)
 
 ---
 
@@ -12,12 +12,9 @@ Turn the shop's price list into ready-to-publish Facebook posts — designed in 
 captioned, checked, and scheduled in Meta Business Suite — with the owner approving
 only at a few fixed checkpoints.
 
-Business details used on every design:
-
-- Name: KabayanDeals.com
-- Location: M01 Hadi Plaza Building, Al Rigga (Same building of WestZone)
-- WhatsApp: +971-5643-82017
-- Payment: tabby / tamara — 4, 6, 8 and 12-month installments, 0% down payment
+The business runs in **several countries** (now: UAE and Qatar; more later). Each country
+has its own Facebook Page, products, prices, currency and contact details.
+Country details live in `countries/<country>.md` — see §14.
 
 ---
 
@@ -28,8 +25,9 @@ Every agent: **read the brain first → do the work → write what it did back**
 
 | Part | Where | Holds |
 |---|---|---|
-| Rules & decisions | GitHub repo `kabayan-agents` (this repo) | This blueprint, `CLAUDE.md`, `memory/decisions-log.md`, `memory/templates.md`, agent skills |
-| Work data | Google Sheet "KabayanDeals – Control Center" | Products, designs, schedule, approvals, change log |
+| Rules & decisions | GitHub repo `kabayan-agents` (this repo) | This blueprint, `CLAUDE.md`, `memory/decisions-log.md`, `memory/templates-<country>.md`, agent skills |
+| Country details | `countries/<country>.md` | Currency, Page, address, phone, payment providers, sheet links, local schedule |
+| Work data | One Google Sheet **"KabayanDeals – Control Center – <Country>"** per country | Products, designs, schedule, approvals, change log |
 
 Rule: if the owner corrects something ("never use red for preloved"), the agent that
 was corrected writes it to `memory/decisions-log.md` so no agent repeats the mistake.
@@ -42,8 +40,9 @@ was corrected writes it to `memory/decisions-log.md` so no agent repeats the mis
 |---|---|---|
 | Canva (connector, owner has Canva Pro) | Designer, Checker | ✅ Connected |
 | Google Drive / Sheets (connector) | All agents | ✅ Connected |
-| GitHub repo | All agents (brain) | To create |
-| Meta Graph API (free developer app, Page token) | Scheduler | To set up — owner is Page admin with partial access, see §11 |
+| GitHub repo | All agents (brain) | ✅ Created |
+| Sheet bridge (Google Apps Script in each Control Center) | Fixer, all agents that write | To build — lets agents edit cells in place, see §4.0 |
+| Meta Graph API (free developer app, one Page token per country) | Scheduler | To set up — owner has Content access on both Pages, see §11 |
 
 Known limits to verify when building:
 
@@ -54,15 +53,27 @@ Known limits to verify when building:
   export. One Brand Kit exists on the account (`kAHRteYTj00`), no Brand Templates yet.
 - ✅ Verified 2026-11-21: Google Drive connector can **read** sheets and **create** new Google
   Sheets (e.g. upload a multi-tab .xlsx that converts to a Sheet), but **cannot edit cells
-  in place**. So agents write new clean files and never touch the raw sheet. If in-place
-  updates of the Control Center become necessary, add Google Sheets API access later.
+  in place** (sharing a sheet with edit rights doesn't change this — the connector has no
+  edit function). Used for the one-time read of the raw sheet and creating each Control Center.
+  Day-to-day edits go through the Sheet bridge (§4.0).
 
 ---
 
-## 4. Google Sheet — "Control Center" structure
+## 4. Google Sheet — "Control Center" structure (one per country)
 
-### 4.1 Raw tabs (owner's)
-The owner's original messy sheet(s). **Agents never edit or delete raw tabs.**
+### 4.0 How the sheets work
+1. **Raw input sheet (one per country, owner's).** Owner adds all categories and products
+   once. Fixer reads it **once** to build the Control Center. Agents never edit it.
+2. **Control Center (one per country).** Created by Fixer. After that it is the **only**
+   working sheet for that country.
+3. **Updates.** Owner sends new prices / products **in chat** (e.g. "UAE: iPhone 15 Pro
+   256GB now 2,599") → Fixer edits the Control Center **in place** through the Sheet bridge.
+4. **Sheet bridge.** A small Google Apps Script (written by Claude, pasted once by the owner
+   into each Control Center: Extensions → Apps Script → Deploy) that lets agents read and
+   update rows. Its access key is saved through the secure credential form, never in chat.
+
+### 4.1 Raw input sheet
+The owner's original sheet. **Agents never edit or delete it.**
 
 ### 4.2 Category tabs (written by Fixer / Researcher)
 One tab per category, e.g. `Brand New – iPhone 18`, `Preloved – iPhone`,
@@ -164,7 +175,7 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
    design** and waits for owner approval. No other products in that category are designed
    before approval.
 2. **Master template.** Once approved, the sample becomes the category's master template
-   (recorded in `memory/templates.md`). Every other product in the category uses it.
+   (recorded in `memory/templates-<country>.md`). Every other product in the category uses it.
 3. **Themes.** Owner chooses: General (default), Christmas, Valentine's, Ramadan/Eid,
    11.11, etc. Each theme has a reusable **theme kit** (background, decorations, 3D badges
    like "BRAND NEW", "PRE-LOVED", "UP TO 50% OFF") made once from the Canva library or
@@ -184,8 +195,12 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
 
 ## 8. Scheduling rules (Facebook only)
 
+Each country is scheduled **separately** on its own Page, in its **own local time**
+(UAE = GST, UTC+4; Qatar = AST, UTC+3). The rules below apply per country unless the
+country file (`countries/<country>.md`) overrides them.
+
 ### 8.1 Cycle
-- **2-week cycles**, Monday to Saturday. **No posts on Sundays.**
+- **2-week cycles**, Monday to Saturday. **No posts on Sundays** (default; country file may override).
 - Report every other **Sunday 10:00 AM** for the cycle starting the next Monday.
 
 ### 8.2 Groups
@@ -195,7 +210,7 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
   → each category posts **every other day** (6 times per 2-week cycle).
 
 ### 8.3 Times
-- Posting window: **8:00 AM to 12:00 AM** (midnight), UAE time.
+- Posting window: **8:00 AM to 12:00 AM** (midnight), country local time.
 - Posts of the day are spread evenly across the window
   (e.g. 12 posts → about one every 80 minutes).
 - A category never posts at the same time as its previous post
@@ -224,7 +239,8 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
 | Every other Sunday 10:00 AM | **Approval report**: for each post — design previews, caption, date, time | Approve / Edit / Reject per post. Only approved posts get scheduled |
 | Price change mid-cycle | Old vs new design + caption + slot | Approved → old post removed, new one scheduled in the same slot |
 
-The approval report is a private web page with Approve / Edit / Reject buttons.
+The approval report is a private web page with Approve / Edit / Reject buttons —
+**one report with a section per country** (UAE, Qatar, …).
 
 ---
 
@@ -248,7 +264,17 @@ post and schedules the new one in the same slot → **Manager** reports.
 
 ## 11. Facebook access — what the owner needs
 
-The owner is a Page admin with **partial access** (not full control). For the Scheduler:
+Confirmed 2026-11-21 — owner's task access per Page:
+
+| Page | Content | Insights | Notes |
+|---|---|---|---|
+| Kabayan Deals UAE | ✅ | ❌ | Also Community activity, Creator content/management |
+| Kabayan Deals Qatar | ✅ | ✅ | Also Messages, Ads, Leads, Community, Creator |
+
+→ Scheduler can post and delete on both Pages. A future Reporter needs **Insights on the
+UAE Page** (ask the portfolio owner).
+
+General requirements:
 
 - Owner's Business Portfolio role: **Partial access – Basic** (2026-11-21). This is the
   portfolio role only; Page-level task access still to be confirmed.
@@ -268,7 +294,7 @@ The owner is a Page admin with **partial access** (not full control). For the Sc
 3. Is "same like new sealed with 6 months warranty" = **Open Box**? (assumed yes)
 4. Full list of categories beyond iPhones.
 5. Brand files: KabayanDeals logo, tabby and tamara logos (or confirm they are in the Canva Brand Kit).
-6. Which permissions the owner has on the Facebook Page (§11).
+6. Qatar details still missing in `countries/qatar.md` (address, WhatsApp, payment providers, no-post day).
 
 ---
 
@@ -280,3 +306,25 @@ The owner is a Page admin with **partial access** (not full control). For the Sc
 4. Copywriter
 5. Scheduler (Meta developer app + Page token)
 6. Manager + Sunday 10:00 AM timer + approval report page
+
+---
+
+## 14. Countries
+
+- Every request names a country ("UAE: …", "Qatar: …"). If it doesn't, the agent **asks**.
+- Agents **never mix countries**: each country has its own Control Center, Page, schedule,
+  templates list and prices. Currency follows the country (AED, QAR).
+- Designs: the same master template can be reused across countries **only after the owner
+  approves it for that country** — the Designer swaps currency, address, phone and payment logos
+  from the country file.
+- Shared across all countries: this blueprint, `CLAUDE.md`, `memory/decisions-log.md`,
+  theme kits.
+- Per country: `countries/<country>.md`, `memory/templates-<country>.md`, Control Center sheet,
+  Meta Page token.
+
+### Adding a new country
+1. Copy `countries/_template.md` to `countries/<country>.md` and fill it in.
+2. Owner fills a raw input sheet for that country.
+3. Fixer builds its Control Center; owner pastes the Sheet bridge script into it.
+4. Owner confirms Content access on the new Page; Scheduler saves its Page token.
+5. Designer makes a sample per category for owner approval.

@@ -1,4 +1,4 @@
-# Approved templates & theme kits
+# Approved templates — Qatar
 
 No templates approved yet.
 
