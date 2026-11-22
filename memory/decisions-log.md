@@ -67,3 +67,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-22 — owner — ALL: Changes to a design go in the SAME category design file (edit the page, or add a new page there). Do not create a new design for each change.
 - 2026-11-22 — owner — ALL: Product photos must always show the full product at a good size (like page 006 of DAHbov9Lxwk): big, sitting on the podium, never cut off. Rule details in templates-<country>.md.
 - 2026-11-22 — Designer — UAE: DAHbov9Lxwk fixed in place: product photo resized on 47 pages (pages 006 and 049 already adjusted by owner, left as they were). Saved.
+- 2026-11-22 — owner — UAE: Brand New Samsung (DAHbov9Lxwk, 49 posts) approved — "good now and no changes". Next: re-test Fixer + Researcher before building the other agents.
