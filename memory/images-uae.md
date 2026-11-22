@@ -4,3 +4,28 @@ Reuse these before searching the internet (saves credits). Filled by the Designe
 
 | Model | Colour | Canva asset ID | Found in design | Source |
 |---|---|---|---|---|
+| Galaxy A06 / A06 5G | Light blue | MAHbolnji10 | DAHWHU_IYhQ p5 | cut-out of MAHWHl2vieU |
+| Galaxy A07 | Green | MAHboo3M4_c | DAHWHU_IYhQ p8 | cut-out of MAHRior370g |
+| Galaxy A07 5G | Silver | MAHbomslFjg | DAHWHU_IYhQ p12 | cut-out of MAHRipjB_Nw |
+| Galaxy A16 | Black | MAHbos-Yj4M | DAHWHU_IYhQ p15 | cut-out of MAHWHvRs_l0 |
+| Galaxy A17 | Grey | MAHboiF5FKQ | DAHWHU_IYhQ p16 | cut-out of MAHRinBJYLA |
+| Galaxy A17 5G | Grey | MAHbonMexq0 | DAHWHU_IYhQ p19 | cut-out of MAHRivMOdpU |
+| Galaxy A26 5G | Black | MAHbok1Z-Co | DAHWHU_IYhQ p24 | cut-out of MAHRilkcz-8 |
+| Galaxy A27 5G | Black | MAHbosbqi20 | DAHWHU_IYhQ p27 | cut-out of MAHSvuwLWKg |
+| Galaxy A36 5G | Black | MAHboiGfiRo | DAHWHU_IYhQ p30 | cut-out of MAHRimF3Iws |
+| Galaxy A37 5G | Black | MAHbohlu_RY | DAHWHU_IYhQ p34 | cut-out of MAHWHuPKl9Q |
+| Galaxy A56 5G | Graphite | MAHbovCkPGA | DAHWHU_IYhQ p36 | cut-out of MAHRin3TcsY |
+| Galaxy A57 5G | Navy | MAHbolXfnpc | DAHWHU_IYhQ p41 | cut-out of MAHWHlC7JWo |
+| Galaxy Z Flip7 | White | MAHboqzQXlo | DAHWHU_IYhQ p46 | cut-out of MAHRiuNsuAM |
+| Galaxy Z Flip8 | Grey | MAHbom2ELTI | DAHWHU_IYhQ p48 | cut-out of MAHSvu-SfCM |
+| Galaxy Z Fold7 | Silver | MAHbojG2hPY | DAHWHU_IYhQ p50 | cut-out of MAHRoqhV24U |
+| Galaxy Z Fold7 | Black | MAHbooyoFZo | DAHWHU_IYhQ p52 | cut-out of MAHRonZPsTI |
+| Galaxy Z Fold8 Ultra | Black | MAHbouIzT5M | DAHWHU_IYhQ p55 | cut-out of MAHSvhQkLlU |
+| Galaxy Z Fold8 | White/Cream | MAHborL3CAE | DAHWHU_IYhQ p58 | cut-out of MAHSvtRcaIU — CONTAINS A RETAILER VOUCHER GRAPHIC on the right: always crop (imageBox top -30, left -22, 560x560 in the 372x500 frame) |
+| Galaxy S25 | Icy blue | MAHbopSDsSs | DAHWHU_IYhQ p63 | cut-out of MAHSvodOxi4 |
+| Galaxy S25 Ultra | Titanium silver | MAHbonHSjC4 | DAHWHU_IYhQ p66 | cut-out of MAHRoj3o6uM |
+| Galaxy S26 | Violet | MAHbolaNgfE | DAHWHU_IYhQ p69 | cut-out of MAHRoraUCe4 |
+| Galaxy S26+ | Pink gold | MAHbojZT99E | DAHWHU_IYhQ p70 | cut-out of MAHSvgzWtMg |
+| Galaxy S26 Ultra | Black | MAHbogeIuUM | DAHWHU_IYhQ p72 | cut-out of MAHRov2pCQ4 |
+
+All IDs above are background-removed (transparent) versions, made 2026-11-22 — use these, not the originals, on light templates.

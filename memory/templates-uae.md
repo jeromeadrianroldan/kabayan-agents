@@ -1,9 +1,20 @@
 # Approved templates — UAE
 
-No templates approved yet.
-
 | Category | Template name | Canva link | Theme | Approved on |
 |---|---|---|---|---|
+| Brand New Samsung Android Phone | UAE – Brand New Samsung Android Phone – MASTER TEMPLATE v1 | design DAHbosuD1uM · brand template EAHbompCr2M (autofill fields: name, subtitle, cash_price, installment_price, save, specs, m4, m6, m8, m12, phone_image) | General, light | 2026-11-22 |
+
+### Built category files
+
+| Category | File | ID | Pages | Built |
+|---|---|---|---|---|
+| Brand New Samsung Android Phone | UAE – Brand New Samsung Android Phone – 2026-11-22 – v1 | DAHbov9Lxwk | 49 (sheet order 001–049) | 2026-11-22 |
+
+### Autofill fit rules (Samsung template)
+- Name ≤ 24 chars fits at 92px; "SAMSUNG GALAXY Z FOLD8 ULTRA" needs 80px.
+- Subtitle ≤ 51 chars fits at 34px; 53 chars → 32px; 69 chars → 25px.
+- Specs line ≤ 18 chars; write "SD 8 ELITE GEN 5" for Snapdragon 8 Elite Gen 5 (line height can't go above 2.5, so the font can't shrink without breaking icon alignment).
+- Use background-removed photos (memory/images-uae.md).
 
 ## Theme kits
 

@@ -61,3 +61,6 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-22 — owner — UAE: Samsung sample v5 ON HOLD until Canva tool prompts are removed (owner wants agents to use Canva without clicking approve each time). Spec saved in memory/design-specs/uae-brand-new-samsung-v1.md.
 - 2026-11-22 — owner — ALL: Design feedback so far: bold condensed font, clear hierarchy (name > phone > price > installments > specs), smaller specs, save message inside price card, phone seated on podium with shadow.
 - 2026-11-22 — Designer — UAE: Samsung sample v5 rebuilt and SAVED in Canva (DAHbnGjTWXk). Sample drafts are saved immediately from now on so they can't expire.
+- 2026-11-22 — owner — UAE: Samsung v5 approved as master template ("Approve and proceed"). Published as brand template EAHbompCr2M.
+- 2026-11-22 — Designer — UAE: 49 Samsung posts built from the template and merged into DAHbov9Lxwk. Chip shown as "SD 8 ELITE GEN 5" to fit; S26/S26+ chip line shows "GALAXY AI" until the owner confirms the UAE chip. Fold8 (no RAM in sheet) shows storage only.
+- 2026-11-22 — Designer — ALL: Remove photo backgrounds before autofill on light templates; never show retailer promo graphics that came with a photo (crop them out).
