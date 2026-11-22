@@ -60,3 +60,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-21 — owner — UAE: First Samsung sample (copy of old design) rejected and discarded — 3D title and background were copied from the previous design.
 - 2026-11-22 — owner — UAE: Samsung sample v5 ON HOLD until Canva tool prompts are removed (owner wants agents to use Canva without clicking approve each time). Spec saved in memory/design-specs/uae-brand-new-samsung-v1.md.
 - 2026-11-22 — owner — ALL: Design feedback so far: bold condensed font, clear hierarchy (name > phone > price > installments > specs), smaller specs, save message inside price card, phone seated on podium with shadow.
+- 2026-11-22 — Designer — UAE: Samsung sample v5 rebuilt and SAVED in Canva (DAHbnGjTWXk). Sample drafts are saved immediately from now on so they can't expire.

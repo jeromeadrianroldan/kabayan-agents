@@ -1,7 +1,7 @@
 # Design spec — UAE · Brand New Samsung Android Phone · v1 (sample v5, ON HOLD)
 
-Status 2026-11-22: owner liked direction; on hold until Canva permissions are set (owner away from PC).
-Canva working file: `DAHbnGjTWXk` (page `PBgNM18cQM4lWbLv`) — draft NOT saved; rebuild from this spec if lost.
+Status 2026-11-22: SAVED in Canva as sample (awaiting owner approval to become master template).
+Canva working file: `DAHbnGjTWXk` (page `PBgNM18cQM4lWbLv`) — saved (committed) 2026-11-22.
 Sample product: UAE-BN-SAM-001 Samsung Galaxy A06 4/64 International, cash 549.
 
 ## Assets
