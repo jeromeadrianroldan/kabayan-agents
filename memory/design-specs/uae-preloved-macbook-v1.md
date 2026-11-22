@@ -25,13 +25,13 @@ layout of the old Preloved MacBook design.
 | Element | Position | Notes |
 |---|---|---|
 | Logo | 47,27 | as owner |
-| Payment header pill (owner asked to enhance, 2026-11-22) | pill 320,20 · 730×66 white 96%, stroke #C4B5FD r33 | tabby 342,28.5 w122 · tamara 476,29 w152 · divider 645,32 2×42 #C4B5FD · "0% DOWNPAYMENT" 28px bold #0B1F4D (662,25) · "PAY IN 4, 6, 8 OR 12 MONTHS" 17px bold #6D28D9 (662,57) |
+| Payment header pill (owner asked to enhance, 2026-11-22) | pill 445,20 · 605×66 (right edge 1050, no empty space after text) white 96%, stroke #C4B5FD r33 | tabby 466,28.5 w122 · tamara 600,29 w152 · divider 769,32 2×42 #C4B5FD · "0% DOWNPAYMENT" 28px bold #0B1F4D (786,25 w255) · "PAY IN 4, 6, 8 OR 12 MONTHS" 17px bold #6D28D9 (786,57) |
 | Title "Apple MacBook Pro 13" M1 2020" | 40,125 · w1000 | 56px bold, centre (brand shown) |
 | Spec line "Apple M1 Chip \| 13.3" Retina \| 256GB SSD Storage \| 8GB RAM \| With Warranty" | 40,223 · w1000 | 26px |
 | Installment box | 267,284 · 543×101 | #FAFAFA + new stroke #C4B5FD 2px; AED amounts + (n months) as owner |
 | Price card (LEFT side, like Samsung — owner 2026-11-22) | card 40,470 · 255×230 white 94%, stroke #C4B5FD, r24 | "CASH PRICE" 22px bold #DC2626 (50,488 w235) · "AED 1,999" 44px bold #0B1F4D (50,524) · ~~INSTALLMENT: 2,199 AED~~ 17px #4B5563 (50,594) · red pill #DC2626 72.5,632 190×42 + "SAVE 200 AED" white 22px (72.5,639) |
 | Laptop | 309,444 · 459×431, imageBox −76.3,−62.2, 583×583 | laptop bottom ≈ y 855, on the podium top |
-| Contact shadow | 330,852 · 420×30 ellipse #3B2F63 28% | |
+| Contact shadow | 330,838 · 420×30 ellipse #3B2F63 28% | layered BEHIND the laptop (never on top of the product) |
 | 3D title | 320,868 · 440×160, imageBox −56,−36, 512×288 | on podium front |
 | Footer | pin 30,1032 · address 54,1035 · WhatsApp 812,1029 · phone 844,1032 | no bar |
 
