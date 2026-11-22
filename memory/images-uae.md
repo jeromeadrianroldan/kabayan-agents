@@ -29,3 +29,11 @@ Reuse these before searching the internet (saves credits). Filled by the Designe
 | Galaxy S26 Ultra | Black | MAHbogeIuUM | DAHWHU_IYhQ p72 | cut-out of MAHRov2pCQ4 |
 
 All IDs above are background-removed (transparent) versions, made 2026-11-22 — use these, not the originals, on light templates.
+
+## MacBook (Preloved)
+
+| Model | Colour | Canva asset ID | Found in design | Source |
+|---|---|---|---|---|
+| MacBook Pro 13" M1 2020 | Space Gray | MAHbqiof4bs | DAHTN01MHpc p9 | cut-out of MAHTW2Jcv0s |
+
+Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pages 2–17) — cut out and record here when used.

@@ -68,3 +68,7 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-22 — owner — ALL: Product photos must always show the full product at a good size (like page 006 of DAHbov9Lxwk): big, sitting on the podium, never cut off. Rule details in templates-<country>.md.
 - 2026-11-22 — Designer — UAE: DAHbov9Lxwk fixed in place: product photo resized on 47 pages (pages 006 and 049 already adjusted by owner, left as they were). Saved.
 - 2026-11-22 — owner — UAE: Brand New Samsung (DAHbov9Lxwk, 49 posts) approved — "good now and no changes". Next: re-test Fixer + Researcher before building the other agents.
+- 2026-11-22 — owner — UAE: New raw tab "Preloved MacBook / Installment" → Installment = Yes for all MacBooks.
+- 2026-11-22 — owner — UAE: Preloved MacBook design brief: dark, premium Apple look; follow the old Preloved MacBook design (DAHTN01MHpc) plus price card, specs card, 4/6/8/12 boxes, tabby/tamara, footer; emphasise PRE-LOVED badge, Save X AED, 0% down payment. Owner approves only after the Designer's sample is done.
+- 2026-11-22 — Fixer — UAE: Preloved MacBook tab created (17 raw rows → 16 products; identical Air Retina 2020 rows merged; 2,100 → 2,099). Questions P1–P8 in Fixer Report.
+- 2026-11-22 — Designer — UAE: Preloved MacBook sample v1 saved in Canva DAHbqtaNVQQ (awaiting approval). Struck price = installment price pending owner answer P1.

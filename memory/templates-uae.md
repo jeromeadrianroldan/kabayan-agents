@@ -22,6 +22,12 @@
 - Set the frame to the product's own outline (measured from the cut-out's transparent edges) and crop only the empty transparent padding.
 - After building, check every page thumbnail; fix any product that is small or cut off.
 
+### Samples waiting for approval
+
+| Category | Sample | ID | Theme | Spec |
+|---|---|---|---|---|
+| Preloved MacBook | UAE – Preloved MacBook – SAMPLE – 2026-11-22 – v1 | DAHbqtaNVQQ | General, dark premium (Apple) | memory/design-specs/uae-preloved-macbook-v1.md |
+
 ## Theme kits
 
 | Theme | Canva link | Approved on |
@@ -47,5 +53,6 @@
 | Brand New Samsung (price list) | Brand New Samsung  Pricelist | DAHRs9Mpyf0 | 3 |
 | Preloved Samsung | Preloved Samsung Android | DAHSpsmvBU0 | 33 |
 | Brand New iPhone (price list) | Brand New iPhone Pricelist | DAHTvsB7DWk | 1 |
+| Preloved MacBook | Preloved Macbook | DAHTN01MHpc | 17 |
 
 Country of each still to be confirmed by the owner (assumed UAE unless the title says Qatar).
