@@ -29,7 +29,7 @@ layout of the old Preloved MacBook design.
 | Title "Apple MacBook Pro 13" M1 2020" | 40,125 · w1000 | 56px bold, centre (brand shown) |
 | Spec line "Apple M1 Chip \| 13.3" Retina \| 256GB SSD Storage \| 8GB RAM \| With Warranty" | 40,223 · w1000 | 26px |
 | Installment box | 267,284 · 543×101 | #FAFAFA + new stroke #C4B5FD 2px; AED amounts + (n months) as owner |
-| Price row | y 396–438 | ~~2,199 AED~~ 24px #4B5563 (195,401 w140 right) · "Cash Price: 1,999 AED" 30px #0B1F4D (345 w330) · red pill #DC2626 685,396 190×42 "SAVE 200 AED" white 22px |
+| Price card (LEFT side, like Samsung — owner 2026-11-22) | card 40,470 · 255×230 white 94%, stroke #C4B5FD, r24 | "CASH PRICE" 22px bold #DC2626 (50,488 w235) · "AED 1,999" 44px bold #0B1F4D (50,524) · ~~INSTALLMENT: 2,199 AED~~ 17px #4B5563 (50,594) · red pill #DC2626 72.5,632 190×42 + "SAVE 200 AED" white 22px (72.5,639) |
 | Laptop | 309,444 · 459×431, imageBox −76.3,−62.2, 583×583 | laptop bottom ≈ y 855, on the podium top |
 | Contact shadow | 330,852 · 420×30 ellipse #3B2F63 28% | |
 | 3D title | 320,868 · 440×160, imageBox −56,−36, 512×288 | on podium front |

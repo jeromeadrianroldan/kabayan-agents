@@ -75,3 +75,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-22 — owner — UAE: Preloved MacBook dark sample v1 REJECTED. Owner prefers LIGHT theme; price, specs and installment placement must follow the last Preloved MacBook template (DAHTN01MHpc) with small enhancements.
 - 2026-11-22 — owner — ALL: The product must sit right ON the podium. If it can't sit properly, don't put a podium in the design.
 - 2026-11-22 — Designer — UAE: Preloved MacBook sample v2 (light) saved in Canva DAHbqhLv6wY, awaiting approval.
+- 2026-11-22 — owner — UAE: Preloved MacBook — price goes on the SIDE in a price card (CASH PRICE / price / struck installment / SAVE pill), same as Brand New Samsung. Applied in the same file DAHbqhLv6wY.
