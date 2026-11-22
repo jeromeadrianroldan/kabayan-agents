@@ -1,6 +1,7 @@
-# Design spec — UAE · Preloved MacBook · sample v2 LIGHT (AWAITING OWNER APPROVAL)
+# Design spec — UAE · Preloved MacBook · v1 LIGHT (APPROVED 2026-11-22)
 
-Status 2026-11-22: sample v2 saved in Canva `DAHbqhLv6wY` ("UAE – Preloved MacBook – SAMPLE – 2026-11-22 – v2 (light)"),
+Status: APPROVED by owner 2026-11-22. Master template DAHbqzwzkac; category file DAHbq5LapKE (10 posts).
+Sample v2 saved in Canva `DAHbqhLv6wY` ("UAE – Preloved MacBook – SAMPLE – 2026-11-22 – v2 (light)"),
 edit link https://www.canva.com/d/6GeQxtm9T0mlnr9. Not a master template yet.
 Sample product: UAE-PL-MAC-009 Apple MacBook Pro 13" M1 2020, 8GB / 256GB, cash 1,999.
 
@@ -38,5 +39,5 @@ layout of the old Preloved MacBook design.
 Contrast: dark navy text on white/lavender ≥ 12:1; #4B5563 struck ≈ 6.8:1; white on #DC2626 ≈ 4.8:1.
 Fit notes: titles ≤ ~30 chars fit at 56px; spec line ≤ ~75 chars fits at 26px.
 
-## Open owner decision
-- Struck price for Preloved + Installment: sample uses ~~installment price~~ (cash × 1.10) + "Save X" (Fixer Report P1).
+## Struck price
+- Approved: ~~INSTALLMENT: cash × 1.10~~ + "SAVE X AED" (owner, 2026-11-22).

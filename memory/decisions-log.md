@@ -79,3 +79,6 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-22 — owner — UAE: Preloved MacBook — enhance tabby/tamara header → white pill with bigger logos, "0% DOWNPAYMENT" + "PAY IN 4, 6, 8 OR 12 MONTHS". Same file DAHbqhLv6wY.
 - 2026-11-22 — owner — ALL: Product shadow must be BEHIND the product, never drawn on top of it. Check layer order after adding shapes.
 - 2026-11-22 — owner — UAE: Preloved MacBook header pill — no empty space after the text; pill fits its content (right-aligned to the margin).
+- 2026-11-22 — owner — UAE: Preloved MacBook template APPROVED (master DAHbqzwzkac).
+- 2026-11-22 — owner — UAE: Preloved + Installment categories: struck price = installment price (cash × 1.10) + "Save X AED" — approved (Fixer Report P1). Applies to Preloved categories that have installments.
+- 2026-11-23 — Designer — UAE: 10 Preloved MacBook posts built in DAHbq5LapKE. MAC-001–005 and 015 held until owner answers P2–P7.

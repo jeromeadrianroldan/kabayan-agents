@@ -34,6 +34,15 @@ All IDs above are background-removed (transparent) versions, made 2026-11-22 —
 
 | Model | Colour | Canva asset ID | Found in design | Source |
 |---|---|---|---|---|
-| MacBook Pro 13" M1 2020 | Space Gray | MAHbqiof4bs | DAHTN01MHpc p9 | cut-out of MAHTW2Jcv0s |
+| MacBook Pro 13" M1 2020 | Space Gray | MAHbqiof4bs | DAHTN01MHpc p9 | cut-out of MAHTW2Jcv0s (top view) |
+| MacBook Pro 15" Touch Bar 2016 | Space Gray | MAHbq9V2k1g | DAHTN01MHpc p6 | cut-out of MAHTW2nkTos (top view) |
+| MacBook Pro 13" Touch Bar 2017 | Space Gray | MAHbq0BiwLY | DAHTN01MHpc p7 | cut-out of MAHTW5iBSnw (top view) |
+| MacBook Air Retina 13" 2020 | Gold | MAHbq9yUWMY | DAHTN01MHpc p8 | cut-out of MAHTW5PgTA0 (front view) — not used (sheet says gray) |
+| MacBook Pro 16" 2019 | Silver | MAHbq5ZEeQQ | DAHTN01MHpc p11 | cut-out of MAHTW4L5leg (top view) |
+| MacBook Pro 16" 2019 | Space Gray | MAHbq_bnERw | DAHTN01MHpc p12 | cut-out of MAHTW7Pm-cw (top view) |
+| MacBook Air Retina 13" 2019 | Silver | MAHbq2RVd3M | DAHTN01MHpc p13 | cut-out of MAHTW2rdr9o (front view) |
+| MacBook Pro 13" 2017 (no Touch Bar) | Space Gray | MAHbq-0hwms | DAHTN01MHpc p14 | cut-out of MAHTWyb8Gd4 (top view) |
+| MacBook Air Retina 13" 2018 / 2020 | Space Gray | MAHbq6iEMHY | DAHTN01MHpc p15 | cut-out of MAHTXNV1meQ (front view) |
+| MacBook Pro Touch Bar (13", silver) | Silver | MAHbq_pkjCc | DAHTN01MHpc p17 | cut-out of MAHTXDR0yk8 (top view) |
 
 Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pages 2–17) — cut out and record here when used.
