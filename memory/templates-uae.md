@@ -16,6 +16,12 @@
 - Specs line ≤ 18 chars; write "SD 8 ELITE GEN 5" for Snapdragon 8 Elite Gen 5 (line height can't go above 2.5, so the font can't shrink without breaking icon alignment).
 - Use background-removed photos (memory/images-uae.md).
 
+### Product photo sizing rule (owner, 2026-11-22)
+- Always show the WHOLE product. Never crop into the phone/fold itself.
+- Make it big: fit the product's real outline into max 470 high × 440 wide, centred at x=540, bottom resting on the podium at y≈815 (owner's page 006 is the reference).
+- Set the frame to the product's own outline (measured from the cut-out's transparent edges) and crop only the empty transparent padding.
+- After building, check every page thumbnail; fix any product that is small or cut off.
+
 ## Theme kits
 
 | Theme | Canva link | Approved on |

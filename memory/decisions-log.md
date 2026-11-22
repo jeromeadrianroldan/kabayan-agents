@@ -64,3 +64,6 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-22 — owner — UAE: Samsung v5 approved as master template ("Approve and proceed"). Published as brand template EAHbompCr2M.
 - 2026-11-22 — Designer — UAE: 49 Samsung posts built from the template and merged into DAHbov9Lxwk. Chip shown as "SD 8 ELITE GEN 5" to fit; S26/S26+ chip line shows "GALAXY AI" until the owner confirms the UAE chip. Fold8 (no RAM in sheet) shows storage only.
 - 2026-11-22 — Designer — ALL: Remove photo backgrounds before autofill on light templates; never show retailer promo graphics that came with a photo (crop them out).
+- 2026-11-22 — owner — ALL: Changes to a design go in the SAME category design file (edit the page, or add a new page there). Do not create a new design for each change.
+- 2026-11-22 — owner — ALL: Product photos must always show the full product at a good size (like page 006 of DAHbov9Lxwk): big, sitting on the podium, never cut off. Rule details in templates-<country>.md.
+- 2026-11-22 — Designer — UAE: DAHbov9Lxwk fixed in place: product photo resized on 47 pages (pages 006 and 049 already adjusted by owner, left as they were). Saved.
