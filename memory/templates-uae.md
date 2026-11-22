@@ -26,7 +26,8 @@
 
 | Category | Sample | ID | Theme | Spec |
 |---|---|---|---|---|
-| Preloved MacBook | UAE – Preloved MacBook – SAMPLE – 2026-11-22 – v1 | DAHbqtaNVQQ | General, dark premium (Apple) | memory/design-specs/uae-preloved-macbook-v1.md |
+| Preloved MacBook | UAE – Preloved MacBook – SAMPLE – 2026-11-22 – v2 (light) | DAHbqhLv6wY | General, light lavender | memory/design-specs/uae-preloved-macbook-v1.md |
+| Preloved MacBook (rejected) | v1 dark | DAHbqtaNVQQ | dark | rejected 2026-11-22 — owner prefers light + old layout |
 
 ## Theme kits
 

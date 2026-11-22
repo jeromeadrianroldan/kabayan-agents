@@ -72,3 +72,6 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-22 — owner — UAE: Preloved MacBook design brief: dark, premium Apple look; follow the old Preloved MacBook design (DAHTN01MHpc) plus price card, specs card, 4/6/8/12 boxes, tabby/tamara, footer; emphasise PRE-LOVED badge, Save X AED, 0% down payment. Owner approves only after the Designer's sample is done.
 - 2026-11-22 — Fixer — UAE: Preloved MacBook tab created (17 raw rows → 16 products; identical Air Retina 2020 rows merged; 2,100 → 2,099). Questions P1–P8 in Fixer Report.
 - 2026-11-22 — Designer — UAE: Preloved MacBook sample v1 saved in Canva DAHbqtaNVQQ (awaiting approval). Struck price = installment price pending owner answer P1.
+- 2026-11-22 — owner — UAE: Preloved MacBook dark sample v1 REJECTED. Owner prefers LIGHT theme; price, specs and installment placement must follow the last Preloved MacBook template (DAHTN01MHpc) with small enhancements.
+- 2026-11-22 — owner — ALL: The product must sit right ON the podium. If it can't sit properly, don't put a podium in the design.
+- 2026-11-22 — Designer — UAE: Preloved MacBook sample v2 (light) saved in Canva DAHbqhLv6wY, awaiting approval.
