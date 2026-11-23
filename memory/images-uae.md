@@ -43,6 +43,9 @@ All IDs above are background-removed (transparent) versions, made 2026-11-22 —
 | MacBook Air Retina 13" 2019 | Silver | MAHbq2RVd3M | DAHTN01MHpc p13 | cut-out of MAHTW2rdr9o (front view) |
 | MacBook Pro 13" 2017 (no Touch Bar) | Space Gray | MAHbq-0hwms | DAHTN01MHpc p14 | cut-out of MAHTWyb8Gd4 (top view) |
 | MacBook Air Retina 13" 2018 / 2020 | Space Gray | MAHbq6iEMHY | DAHTN01MHpc p15 | cut-out of MAHTXNV1meQ (front view) |
+| MacBook Air 11" (Early 2015) | Silver | MAHbq1NJ_kY | DAHTN01MHpc p4 | cut-out of MAHTW5PN2SQ (front view, 11") — also used for Air 2015 |
+| MacBook Air 13" 2017 | Silver | MAHbqxFqzY8 | DAHTN01MHpc p5 | cut-out of MAHTW33GSxw (front view, 13") |
+| ⚠ MacBook Air M1 (13") | Space Gray | MAHbq41kQ00 | DAHTN01MHpc p2 | cut-out of MAHTW-cIY8w — owner's old "Air Mini" page used this M1 photo by mistake; use only for Air M1 |
 | MacBook Pro Touch Bar (13", silver) | Silver | MAHbq_pkjCc | DAHTN01MHpc p17 | cut-out of MAHTXDR0yk8 (top view) |
 
 Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pages 2–17) — cut out and record here when used.

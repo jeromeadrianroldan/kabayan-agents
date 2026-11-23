@@ -82,3 +82,6 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-22 — owner — UAE: Preloved MacBook template APPROVED (master DAHbqzwzkac).
 - 2026-11-22 — owner — UAE: Preloved + Installment categories: struck price = installment price (cash × 1.10) + "Save X AED" — approved (Fixer Report P1). Applies to Preloved categories that have installments.
 - 2026-11-23 — Designer — UAE: 10 Preloved MacBook posts built in DAHbq5LapKE. MAC-001–005 and 015 held until owner answers P2–P7.
+- 2026-11-23 — owner — UAE: "Go with recommendations" for Preloved MacBook: MACBOOK AIR MINI = Apple MacBook Air 11" (i5 5th Gen, 4GB/128GB from old post); Air 2015/2017 use Apple wording "Intel HD Graphics 6000" + "macOS Mojave"; identical Air Retina 2020 rows stay merged; Pro Touch Bar i7 posted without year/size.
+- 2026-11-23 — owner — UAE: Air 2013/2014 → base 4GB/128GB + 4th Gen i5, screen size from supplier (pending). Air M1 2020 → 256GB once supplier confirms (pending).
+- 2026-11-23 — Designer — UAE: Air 11", Air 2015, Air 13" 2017 added to DAHbq5LapKE (13 posts). Owner's old Air Mini post used an M1 Air photo; replaced with the real 11" Air photo.

@@ -10,7 +10,7 @@
 | Category | File | ID | Pages | Built |
 |---|---|---|---|---|
 | Brand New Samsung Android Phone | UAE – Brand New Samsung Android Phone – 2026-11-22 – v1 | DAHbov9Lxwk | 49 (sheet order 001–049) | 2026-11-22 |
-| Preloved MacBook | UAE – Preloved MacBook – 2026-11-22 – v1 | DAHbq5LapKE | 10 (MAC-006,007,008,009,010,011,012,013,014,016 in sheet order). Held: 001–005, 015 (Fixer Report P2–P7) | 2026-11-23 |
+| Preloved MacBook | UAE – Preloved MacBook – 2026-11-22 – v1 | DAHbq5LapKE | 13 (MAC-001,004,005,006–014,016 in sheet order). Held for supplier: 002, 003 (screen size), 015 (storage) — insert at their sheet position | 2026-11-23 |
 
 ### Autofill fit rules (Samsung template)
 - Name ≤ 24 chars fits at 92px; "SAMSUNG GALAXY Z FOLD8 ULTRA" needs 80px.
