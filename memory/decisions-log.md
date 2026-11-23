@@ -87,3 +87,5 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-23 — Designer — UAE: Air 11", Air 2015, Air 13" 2017 added to DAHbq5LapKE (13 posts). Owner's old Air Mini post used an M1 Air photo; replaced with the real 11" Air photo.
 - 2026-11-23 — owner — ALL: Researcher may read our own Facebook Page posts (via the Meta Graph API Page key) to fill spec gaps. Official specs win on conflict; prices always from the sheet.
 - 2026-11-23 — owner — ALL: No Meta developer app (owner has no access, boss declined). Researcher uses old Canva designs + owner-sent Facebook screenshots/captions instead. Scheduler's Graph API plan is blocked — needs a new plan.
+- 2026-11-23 — owner — UAE: Air 2013 and Air 2014 are 13" (4GB/128GB; 2013 ships with macOS High Sierra per old FB post). Air M1 2020 is 256GB. Freebies/MS Office/"Openline" from old posts not shown (not in sheet).
+- 2026-11-23 — Designer — UAE: Preloved MacBook complete — 16 posts in DAHbq5LapKE. Master copy DAHbqzwzkac missing in Canva; approved sample DAHbqhLv6wY is the master now.
