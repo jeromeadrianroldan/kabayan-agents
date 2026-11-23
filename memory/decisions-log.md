@@ -86,3 +86,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-23 — owner — UAE: Air 2013/2014 → base 4GB/128GB + 4th Gen i5, screen size from supplier (pending). Air M1 2020 → 256GB once supplier confirms (pending).
 - 2026-11-23 — Designer — UAE: Air 11", Air 2015, Air 13" 2017 added to DAHbq5LapKE (13 posts). Owner's old Air Mini post used an M1 Air photo; replaced with the real 11" Air photo.
 - 2026-11-23 — owner — ALL: Researcher may read our own Facebook Page posts (via the Meta Graph API Page key) to fill spec gaps. Official specs win on conflict; prices always from the sheet.
+- 2026-11-23 — owner — ALL: No Meta developer app (owner has no access, boss declined). Researcher uses old Canva designs + owner-sent Facebook screenshots/captions instead. Scheduler's Graph API plan is blocked — needs a new plan.

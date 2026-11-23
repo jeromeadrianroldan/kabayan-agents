@@ -42,7 +42,7 @@ was corrected writes it to `memory/decisions-log.md` so no agent repeats the mis
 | Google Drive / Sheets (connector) | All agents | ✅ Connected |
 | GitHub repo | All agents (brain) | ✅ Created |
 | Sheet bridge (Google Apps Script in each Control Center) | Fixer, all agents that write | To build — lets agents edit cells in place, see §4.0 |
-| Meta Graph API (free developer app, one Page token per country) | Scheduler (post/delete), Researcher (read our own past posts for specs) | To set up — owner chose this 2026-11-23; owner has Content access on both Pages, see §11 |
+| Meta Graph API (free developer app, one Page token per country) | Scheduler | ⚠ Blocked 2026-11-23: owner can't create a Meta app and the boss declined. Scheduler needs another way (see §11) |
 
 Known limits to verify when building:
 
