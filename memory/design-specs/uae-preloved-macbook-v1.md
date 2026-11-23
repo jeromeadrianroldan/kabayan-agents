@@ -31,7 +31,7 @@ layout of the old Preloved MacBook design.
 | Spec line "Apple M1 Chip \| 13.3" Retina \| 256GB SSD Storage \| 8GB RAM \| With Warranty" | 40,223 · w1000 | 26px |
 | Installment box | 267,284 · 543×101 | #FAFAFA + new stroke #C4B5FD 2px; AED amounts + (n months) as owner |
 | Price card (LEFT side, like Samsung — owner 2026-11-22) | card 40,470 · 255×230 white 94%, stroke #C4B5FD, r24 | "CASH PRICE" 22px bold #DC2626 (50,488 w235) · "AED 1,999" 44px bold #0B1F4D (50,524) · ~~INSTALLMENT: 2,199 AED~~ 17px #4B5563 (50,594) · red pill #DC2626 72.5,632 190×42 + "SAVE 200 AED" white 22px (72.5,639) |
-| Laptop | 309,444 · 459×431, imageBox −76.3,−62.2, 583×583 | laptop bottom ≈ y 855, on the podium top |
+| Laptop | top-view: ~460×430 · front-view (Air): 630–720 wide × ~400 high (owner's resize 2026-11-23) | centre x 540, bottom ≈ y 855–870 on the podium top; small overlap with the price card is OK |
 | Contact shadow | 330,838 · 420×30 ellipse #3B2F63 28% | layered BEHIND the laptop (never on top of the product) |
 | 3D title | 320,868 · 440×160, imageBox −56,−36, 512×288 | on podium front |
 | Footer | pin 30,1032 · address 54,1035 · WhatsApp 812,1029 · phone 844,1032 | no bar |

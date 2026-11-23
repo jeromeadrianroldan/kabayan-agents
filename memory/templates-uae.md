@@ -21,7 +21,10 @@
 ### Preloved MacBook fit rules
 - Title ≤ 30 chars at 56px; longer → 56×30/len (33 chars = 50px, 36 = 46px).
 - Spec line ≤ 75 chars at 26px; longer → 26×75/len (min ~21px; shorten "SSD Storage" → "SSD" first).
-- Laptop: measure the cut-out's transparent outline; top-view laptops max 460×430, front-view (Air) max 480 wide; centre x=540, bottom y=870 (on the podium top). Shadow stays BEHIND the laptop.
+- Laptop: measure the cut-out's transparent outline; centre x=540, bottom y≈855–870 (on the podium top). Shadow stays BEHIND the laptop.
+  - Top-view laptops (keyboard visible): 460 wide × ~430 high (owner kept these).
+  - Front-view laptops (Air, screen facing): **630–720 wide × ~400 high**, top ≈445–475 (owner resized them to this on 2026-11-23 — 480 wide was TOO SMALL).
+  - The laptop may run a little under the price card on the left (owner OK with a small overlap) — but the card must never cover the screen's main area, and nothing may cover the product heavily.
 - Space Gray text → use a Space Gray photo (Air 2020 uses the Air 2018 gray photo MAHbq6iEMHY).
 
 ### Product photo sizing rule (owner, 2026-11-22)
