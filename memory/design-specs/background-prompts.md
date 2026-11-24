@@ -36,3 +36,8 @@ prices, phone numbers, busy centres.
 3. No logos / text / products in the image?
 4. Matches the category palette above?
 Fail any → refine the prompt (e.g. "fewer elements", "remove …") and regenerate — max 3 tries, then show the best 2 to the owner.
+
+## Contrast (owner, 2026-11-24)
+Background must leave calm areas where text sits (left third + bottom). After placing text, check
+every text element ≥ 4.5:1 (big text ≥ 3:1) — full rules in `.claude/skills/designer/SKILL.md`.
+Approved first result: Windows Laptop light, Canva AI `MAHb1g64dVY` (owner: "this is good").
