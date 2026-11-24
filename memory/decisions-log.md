@@ -79,3 +79,5 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-24 — Designer — ALL: Background prompt guide added (memory/design-specs/background-prompts.md) — stage-style prompts in owner's ChatGPT style. First test with Canva AI (MAHb1g64dVY, glassy blue panels) applied to Windows Laptop sample DAHb1YGoLSM; awaiting owner verdict.
 - 2026-11-24 — owner — ALL: Designer must always check text-vs-background contrast (≥4.5:1, big text ≥3:1). Rules saved in .claude/skills/designer/SKILL.md (new Designer skill) + background-prompts.md.
 - 2026-11-24 — owner — UAE: Windows Laptop sample background approved ("this is good"). Contrast fix applied: ribbon #C2410C, WhatsApp pill #15803D. Next: build the other 10 laptop pages in DAHb1YGoLSM.
+- 2026-11-24 — owner — UAE: HP 250R G10, Dell Pro 15 Essential i7, Lenovo IdeaPad Slim 3 (256/512) all have Windows 11; Lenovo is 15.6".
+- 2026-11-24 — Designer — UAE: Windows Laptop build plan for pages 2–11 saved in memory/design-specs/uae-windows-laptop-v1.md (to be built in a new session).
