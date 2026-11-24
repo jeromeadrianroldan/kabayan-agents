@@ -68,3 +68,5 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-22 — owner — ALL: Product photos must always show the full product at a good size (like page 006 of DAHbov9Lxwk): big, sitting on the podium, never cut off. Rule details in templates-<country>.md.
 - 2026-11-22 — Designer — UAE: DAHbov9Lxwk fixed in place: product photo resized on 47 pages (pages 006 and 049 already adjusted by owner, left as they were). Saved.
 - 2026-11-22 — owner — UAE: Brand New Samsung (DAHbov9Lxwk, 49 posts) approved — "good now and no changes". Next: re-test Fixer + Researcher before building the other agents.
+- 2026-11-24 — owner — UAE: Samsung open questions (S26/S26+ chip, Fold8/Flip8/Fold8 Ultra RAM, photo colour mismatches) dropped — Samsung is done and approved, no further checks.
+- 2026-11-24 — owner — ALL: Export designs as high-quality JPG, NOT PNG. (To do later — export not run yet.) Overrides BLUEPRINT §7 rule 7 "PNG".

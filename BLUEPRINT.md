@@ -123,7 +123,7 @@ Columns:
 
 ### 4.3 Team tabs
 
-- **Designs** — Category, Product ID, Theme, Canva design link, PNG link,
+- **Designs** — Category, Product ID, Theme, Canva design link, JPG link,
   status (`Sample → Approved template → Generated → Checked`)
 - **Schedule** — Cycle, Date, Time, Group (A/B), Category, Part (1/2/…),
   Canva links, Caption, Meta post ID, Status (`Planned / Approved / Scheduled / Posted / Cancelled`)
@@ -221,7 +221,7 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
    Plus, per country file: contact number (UAE: WhatsApp; Qatar: none) and payment
    (UAE with Installment = Yes: 4/6/8/12-month boxes + tabby + tamara + 0% down payment;
    Qatar: PayLater).
-7. **Output:** 1080 × 1080 PNG (Facebook feed).
+7. **Output:** 1080 × 1080 high-quality JPG (Facebook feed). (Owner, 2026-11-24: JPG, not PNG.)
 8. **One Canva file per category.** Each category gets its **own new Canva design file**,
    one page per product (the pages become the album images).
 9. **New file on every price change.** Any price change in a category → the Designer creates
