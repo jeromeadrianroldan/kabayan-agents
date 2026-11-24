@@ -89,3 +89,9 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-24 — owner — ALL: Captions are written in natural mixed Taglish (English + Tagalog in the same sentences), not separate English/Tagalog blocks.
 - 2026-11-24 — owner — ALL: Captions have NO product list and NO prices — prices are only on the images.
 - 2026-11-24 — owner — ALL: Hashtags = 3–5 per caption: a few fixed brand/country tags + one category tag.
+- 2026-11-24 — owner — ALL: Caption style reference = owner's old captions (VIVO / Windows laptop / POCO): Unicode-bold headline, emoji lines (🔥 🟢 📍 🎯), WhatsApp link. Saved in .claude/skills/copywriter/SKILL.md.
+- 2026-11-24 — owner — ALL: Caption discount line = REAL max % in that album (floor of (struck − main) ÷ struck), e.g. "Save up to 9%". "Up to 30%" not used unless the sheet proves it. Combo Deals: no discount line.
+- 2026-11-24 — owner — UAE: Captions for installment categories mention tabby AND tamara (4/6/8/12 months, 0% down) + "Tabby Card accepted".
+- 2026-11-24 — owner — QATAR: Caption call-to-action = "Message us here on our Page or visit our shop" + Doha address + PayLater. No phone number.
+- 2026-11-24 — owner — ALL: Checker plan approved: checks every page + caption against the Control Center, only reports (Designer / Copywriter / Fixer fixes), one failing page holds back the whole album post.
+- 2026-11-24 — Claude — ALL: Copywriter + Checker skills added (.claude/skills/copywriter, .claude/skills/checker). Pending owner: "interest-free" wording (left out — installment total = cash × 1.10) and the proposed hashtags (#KabayanDeals #KabayanDealsUAE #DubaiDeals / #KabayanDealsQatar #DohaDeals + one category tag).

@@ -56,3 +56,10 @@
 | Brand New iPhone (price list) | Brand New iPhone Pricelist | DAHTvsB7DWk | 1 |
 
 Country of each still to be confirmed by the owner (assumed UAE unless the title says Qatar).
+
+## Caption templates
+
+| Category | Caption / hook | Approved on |
+|---|---|---|
+
+Draft shape: `.claude/skills/copywriter/SKILL.md`. Add rows only after the owner approves a caption.
