@@ -24,6 +24,7 @@
 - After building, check every page thumbnail; fix any product that is small or cut off.
 
 ### Windows Laptop fit rules (2026-11-24)
+- Price row = one white price card (blue border): struck price, SAVE pill and blue CASH PRICE block on one line. Approved 2026-11-24; spec in memory/design-specs/uae-windows-laptop-v1.md.
 - Title box 448 px wide at 65 px fits 2 lines (~22 chars). Longer names ("Dell Inspiron 14 5440 – Ice Blue") → 52 px.
 - Duplicating a page: `merge-designs` insert_pages with the same page number repeated (one operation per request), then edit each copy.
 - Photos from old owner designs have white backgrounds → run Canva `remove-background` before using them on this light template.
