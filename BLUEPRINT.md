@@ -176,7 +176,10 @@ Check against real posters:
 ⚠ Open question: the raw sheet's "TABBY LINK PRICE" shows 1,999 → 2,462/2,463 (≈ +23%).
 Owner to confirm whether tabby/tamara link prices differ from the +10% poster rule.
 
-### 6.2 Struck-through price (always shown)
+### 6.2 Struck-through price + Save (always shown)
+
+**Owner rule (2026-11-24): every design shows BOTH the struck price AND a "Save X" line**
+(Save = struck − main price, same currency). Only exception: Combo Deals (§7.1).
 
 The struck price must be a **real** price (UAE consumer-protection rules prohibit
 invented "was" prices; Dubai DET can fine fake discounts). Approved approach:
@@ -184,15 +187,16 @@ invented "was" prices; Dubai DET can fine fake discounts). Approved approach:
 | Case | Struck price | Main price | Example |
 |---|---|---|---|
 | Brand New **with installment** (UAE) | ~~Installment Price~~ (Cash × 1.10) | **Cash Price** + "Save X" | ~~6,159 AED~~ → **5,599 AED** · Save 560 AED |
-| Brand New **without installment** (UAE or Qatar) | ~~Official retail price~~ (from Researcher) | **Our price** | ~~Retail: 3,999 QAR~~ → **3,599 QAR** |
-| Preloved / Open Box (any country) | ~~Brand-new retail price~~ (from Researcher) | **Our price** | ~~Brand New: 4,299~~ → **2,699** |
+| Brand New **without installment** (UAE or Qatar) | ~~Official retail price~~ (from Researcher) | **Our price** + "Save X" | ~~Retail: 3,999 QAR~~ → **3,599 QAR** · Save 400 QAR |
+| Preloved / Open Box (any country) | ~~Brand-new retail price~~ (from Researcher) | **Our price** + "Save X" | ~~Brand New: 4,299~~ → **2,699** · Save 1,600 |
 
 If no real reference price can be found, the Researcher marks it "Needs check" and the
 owner supplies a real one — the agents never make one up.
 
 When the owner actually lowers a price, the previous real price may be shown instead.
 
-Checker blocks a post if the struck price is missing, not real, or ≤ the main price.
+Checker blocks a post if the struck price or the Save line is missing, the struck price is not
+real or ≤ the main price, or Save ≠ struck − main.
 
 ---
 
@@ -217,7 +221,7 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
    2. **Only for new models** with no previous design → official image from the internet
       (brand site / press kit), uploaded to Canva, Background Remover if needed, then
       recorded in the image library so it is reused next time.
-6. **Always on every design:** logo, struck price + main price, warranty, location.
+6. **Always on every design:** logo, struck price + main price + "Save X", warranty, location (Combo Deals excepted, §7.1).
    Plus, per country file: contact number (UAE: WhatsApp; Qatar: none) and payment
    (UAE with Installment = Yes: 4/6/8/12-month boxes + tabby + tamara + 0% down payment;
    Qatar: PayLater).
