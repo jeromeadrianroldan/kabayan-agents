@@ -9,6 +9,7 @@
 | Category | File | ID | Pages | Built |
 |---|---|---|---|---|
 | Brand New Samsung Android Phone | UAE – Brand New Samsung Android Phone – 2026-11-22 – v1 | DAHbov9Lxwk | 49 (sheet order 001–049) | 2026-11-22 |
+| Brand New Windows Laptop | UAE – Brand New Windows Laptop – 2026-11-24 – v1 | DAHb1YGoLSM | 11 (sheet order 001–011) | 2026-11-24 |
 
 ### Autofill fit rules (Samsung template)
 - Name ≤ 24 chars fits at 92px; "SAMSUNG GALAXY Z FOLD8 ULTRA" needs 80px.
@@ -21,6 +22,11 @@
 - Make it big: fit the product's real outline into max 470 high × 440 wide, centred at x=540, bottom resting on the podium at y≈815 (owner's page 006 is the reference).
 - Set the frame to the product's own outline (measured from the cut-out's transparent edges) and crop only the empty transparent padding.
 - After building, check every page thumbnail; fix any product that is small or cut off.
+
+### Windows Laptop fit rules (2026-11-24)
+- Title box 448 px wide at 65 px fits 2 lines (~22 chars). Longer names ("Dell Inspiron 14 5440 – Ice Blue") → 52 px.
+- Duplicating a page: `merge-designs` insert_pages with the same page number repeated (one operation per request), then edit each copy.
+- Photos from old owner designs have white backgrounds → run Canva `remove-background` before using them on this light template.
 
 ## Theme kits
 
