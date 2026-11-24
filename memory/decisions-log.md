@@ -82,3 +82,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-24 — owner — UAE: HP 250R G10, Dell Pro 15 Essential i7, Lenovo IdeaPad Slim 3 (256/512) all have Windows 11; Lenovo is 15.6".
 - 2026-11-24 — Designer — UAE: Windows Laptop build plan for pages 2–11 saved in memory/design-specs/uae-windows-laptop-v1.md (to be built in a new session).
 - 2026-11-24 — Designer — UAE: Windows Laptop pages 2–11 built in DAHb1YGoLSM (now 11 pages, renamed 'UAE – Brand New Windows Laptop – 2026-11-24 – v1'). Old-design photos had white boxes → background removed. Page 11 title at 52 px. Awaiting owner check; not exported or scheduled.
+- 2026-11-24 — owner — UAE: Windows Laptop price row (struck / SAVE / cash price) 'doesn't look good' → redesign. Designer sample on page 1 of DAHb1YGoLSM: one white price card (blue #1D4ED8 border) holding struck price, SAVE pill and a blue CASH PRICE block, all centred on one line. Awaiting owner approval before applying to pages 2–11.
