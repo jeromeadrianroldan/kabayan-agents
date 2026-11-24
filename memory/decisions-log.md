@@ -85,3 +85,7 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-24 — owner — UAE: Windows Laptop price row (struck / SAVE / cash price) 'doesn't look good' → redesign. Designer sample on page 1 of DAHb1YGoLSM: one white price card (blue #1D4ED8 border) holding struck price, SAVE pill and a blue CASH PRICE block, all centred on one line. Awaiting owner approval before applying to pages 2–11.
 - 2026-11-24 — owner — UAE: Windows Laptop price card APPROVED ("yes this is good approve") and applied to all 11 pages of DAHb1YGoLSM. Use this price card for future UAE laptop posts. Not exported or scheduled yet.
 - 2026-11-24 — owner — ALL: Every design must show BOTH the struck price and "Save X" (Save = struck − main price). Exception kept: Combo Deals (no struck price, per 2026-11-21 rule). Saved in BLUEPRINT §6.2/§7 and Designer skill.
+- 2026-11-24 — owner — ALL: Copywriter captions are SHORT. Owner will paste previous captions as the style reference (Copywriter may enhance them).
+- 2026-11-24 — owner — ALL: Captions are written in natural mixed Taglish (English + Tagalog in the same sentences), not separate English/Tagalog blocks.
+- 2026-11-24 — owner — ALL: Captions have NO product list and NO prices — prices are only on the images.
+- 2026-11-24 — owner — ALL: Hashtags = 3–5 per caption: a few fixed brand/country tags + one category tag.
