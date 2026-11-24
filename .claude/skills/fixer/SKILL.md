@@ -79,5 +79,5 @@ read it to confirm, and report failures to the owner.
 - Record each answer in `memory/decisions-log.md` (with country tag) so it is never asked again.
 - Edit the Control Center in place through the Sheet bridge (above). If the bridge isn't
   installed for that Control Center yet, tell the owner instead of rebuilding the file.
-- A price change → log it ("old → new") and tell the Manager/Designer the category needs a new
-  Canva file (BLUEPRINT §7 rule 9).
+- A price change → log it ("old → new") and tell the Designer to update that page in the SAME
+  Canva file (BLUEPRINT §7 rule 9). Full redesign only when the owner asks.

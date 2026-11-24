@@ -71,3 +71,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-24 — owner — UAE: Samsung open questions (S26/S26+ chip, Fold8/Flip8/Fold8 Ultra RAM, photo colour mismatches) dropped — Samsung is done and approved, no further checks.
 - 2026-11-24 — owner — ALL: Export designs as high-quality JPG, NOT PNG. (To do later — export not run yet.) Overrides BLUEPRINT §7 rule 7 "PNG".
 - 2026-11-24 — owner — ALL: REMOVED the "new file on every price change" rule (replaces the 2026-11-21 entry). Price changes and fixes go in the SAME category file. Redesign a whole category (new file) ONLY when the owner says so. BLUEPRINT §7 rule 9 and §10.3 updated.
+- 2026-11-24 — Fixer + Researcher — UAE: 'Brand New Windows Laptop' tab created (11 products, IDs UAE-BN-WIN-001..011, Installment Yes). 4 questions in Fixer Report #22-25 (OS for HP 250R/Dell Pro i7/Lenovo, Lenovo screen size, show DOS?, show keyboard language?). Specs library: memory/specs/laptops.md.
