@@ -224,9 +224,11 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
 7. **Output:** 1080 × 1080 high-quality JPG (Facebook feed). (Owner, 2026-11-24: JPG, not PNG.)
 8. **One Canva file per category.** Each category gets its **own new Canva design file**,
    one page per product (the pages become the album images).
-9. **New file on every price change.** Any price change in a category → the Designer creates
-    a **brand-new file** and redesigns the **whole category** from the approved master
-    template. Old files are never edited; they are moved to the Archive folder.
+9. **Changes stay in the same file (owner, 2026-11-24).** Price changes and other fixes are made
+    in the **existing** category file: edit the page, or add a new page there. The Designer does
+    **not** create a new file or redesign the category on its own. A **full redesign** (new file,
+    new look) happens **only when the owner says** that category needs redesigning; the old file
+    then moves to the Archive folder.
 10. **Naming & folders in Canva:**
     - File name: `<Country> – <Category> – <YYYY-MM-DD> – v<N>`
       e.g. `UAE – Brand New iPhone 18 – 2026-11-24 – v2`
@@ -251,7 +253,7 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
 4. Anything to emphasise (e.g. "Save X AED", a badge)?
 
 **Every version is unique.**
-- Each new version (new file, BLUEPRINT §7 rule 9) gets a **new background** and **new decorative
+- Each redesign the owner asks for (BLUEPRINT §7 rule 9) gets a **new background** and **new decorative
   elements** (3D titles like "Brand New Samsung Android Phone", badges, shapes).
 - **Never copy-paste** backgrounds or decorative elements from previous designs.
 - What may be reused from old designs: **product photos** (credit saving, §7 rule 5) and **logos**.
@@ -354,9 +356,10 @@ owner approves → Designer makes the rest → **Checker** → **Copywriter** �
 10:00 AM → owner approves → **Scheduler** schedules.
 
 ### 10.3 Price change mid-cycle
-Owner sends the change → **Fixer** updates the Control Center → **Designer** creates a
-**new Canva file** for the **whole category** (next version) and archives the old file → **Checker** → owner approval (shows the whole new category file) → **Scheduler** deletes **all**
-remaining scheduled posts of that category and schedules the new version in the same slots → **Manager** reports.
+Owner sends the change → **Fixer** updates the Control Center → **Designer** updates the
+affected page(s) **in the same Canva file** (no new file, no redesign unless the owner asks) →
+**Checker** → owner approval (shows the changed pages) → **Scheduler** replaces the scheduled
+posts of the changed products in the same slots → **Manager** reports.
 
 ---
 

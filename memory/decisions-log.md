@@ -70,3 +70,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-22 — owner — UAE: Brand New Samsung (DAHbov9Lxwk, 49 posts) approved — "good now and no changes". Next: re-test Fixer + Researcher before building the other agents.
 - 2026-11-24 — owner — UAE: Samsung open questions (S26/S26+ chip, Fold8/Flip8/Fold8 Ultra RAM, photo colour mismatches) dropped — Samsung is done and approved, no further checks.
 - 2026-11-24 — owner — ALL: Export designs as high-quality JPG, NOT PNG. (To do later — export not run yet.) Overrides BLUEPRINT §7 rule 7 "PNG".
+- 2026-11-24 — owner — ALL: REMOVED the "new file on every price change" rule (replaces the 2026-11-21 entry). Price changes and fixes go in the SAME category file. Redesign a whole category (new file) ONLY when the owner says so. BLUEPRINT §7 rule 9 and §10.3 updated.
