@@ -95,3 +95,9 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-24 — owner — QATAR: Caption call-to-action = "Message us here on our Page or visit our shop" + Doha address + PayLater. No phone number.
 - 2026-11-24 — owner — ALL: Checker plan approved: checks every page + caption against the Control Center, only reports (Designer / Copywriter / Fixer fixes), one failing page holds back the whole album post.
 - 2026-11-24 — Claude — ALL: Copywriter + Checker skills added (.claude/skills/copywriter, .claude/skills/checker). Pending owner: "interest-free" wording (left out — installment total = cash × 1.10) and the proposed hashtags (#KabayanDeals #KabayanDealsUAE #DubaiDeals / #KabayanDealsQatar #DohaDeals + one category tag).
+- 2026-11-24 — owner — ALL: Captions leave out "interest-free" (installment total = cash × 1.10). Proposed hashtags accepted (#KabayanDeals #KabayanDealsUAE #DubaiDeals / #KabayanDeals #KabayanDealsQatar #DohaDeals + one category tag).
+- 2026-11-24 — owner — ALL: First 2-week cycle = Mon 30 Nov 2026 – Sat 12 Dec 2026; approval report Sun 29 Nov 10:00 AM, then every other Sunday.
+- 2026-11-24 — owner — UAE: Group A/B split = balanced by posts (equal categories per group, even out images), shown in the report.
+- 2026-11-24 — owner — ALL: Approval report = private web page (Approve / Edit / Reject) + push notification to the owner's phone.
+- 2026-11-24 — owner — ALL: Big categories: 30+ products → split into 3 posts (evenly, e.g. Samsung 49 → 17+16+16). 16–29 → 2 posts, 1–15 → 1 post. Replaces "parts of at most 15" (BLUEPRINT §8.4).
+- 2026-11-24 — Claude — ALL: Scheduler + Manager skills added (.claude/skills/scheduler, .claude/skills/manager). Not yet run: Meta developer app, graph.facebook.com network access and the token (secure form) still to set up; Manager timer not created yet.

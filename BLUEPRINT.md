@@ -141,8 +141,8 @@ Columns:
 | 3 | **Designer** | Builds posts in Canva from templates and theme kits. Approval flow in §7. |
 | 4 | **Copywriter** | Writes captions in **English + Tagalog together** (natural Taglish) in every caption, with WhatsApp number, location, tabby/tamara, call-to-action. Short, no product list, no prices, real max-% discount only, 3–5 hashtags. Rules: `.claude/skills/copywriter/SKILL.md`. |
 | 5 | **Checker** | Before anything is scheduled: compares every price, struck price, Save, installment, phone number and spec on the design (and the caption) against the sheet. Blocks the whole album post on any mismatch; only reports, never fixes. Rules: `.claude/skills/checker/SKILL.md`. |
-| 6 | **Scheduler** | Schedules, unschedules and reschedules Facebook posts via Meta Graph API. Rules in §8. Facebook only — no Instagram. |
-| 7 | **Manager** | Plans the 2-week cycle, runs the others in order, sends the owner the approval report, handles mid-cycle changes. Runs on a timer. |
+| 6 | **Scheduler** | Schedules, unschedules and reschedules Facebook posts via Meta Graph API. Rules in §8. Facebook only — no Instagram. Only approved + checked posts; token only via the secure credential form. Rules: `.claude/skills/scheduler/SKILL.md`. |
+| 7 | **Manager** | Plans the 2-week cycle, runs the others in order, sends the owner the approval report, handles mid-cycle changes. Runs on a timer. First cycle Mon 2026-11-30. Rules: `.claude/skills/manager/SKILL.md`. |
 
 Optional later: **Reporter** — weekly reach / messages summary from Page insights.
 
@@ -323,8 +323,9 @@ alternate day by day. Same 2-week cycle and Sunday report.
 ### 8.4 Post size (album posts)
 - Each product = its own image, all from the category's one approved template.
 - **1–15 products → 1 Facebook post** with all images (album / multi-photo post).
-- **16+ products → split evenly into parts of at most 15**, on different group days
-  (16–20 → 2 parts, e.g. 18 → 9 + 9; 31 → 11 + 10 + 10).
+- **16–29 products → 2 parts**, split evenly (e.g. 18 → 9 + 9; 29 → 15 + 14).
+- **30+ products → 3 parts**, split evenly (e.g. 31 → 11 + 10 + 10; 49 → 17 + 16 + 16)
+  (owner, 2026-11-24 — replaces "parts of at most 15").
   Parts rotate across the category's group days (Part 1 on day 1, Part 2 on day 2, …).
 
 ### 8.5 Scheduling / unscheduling

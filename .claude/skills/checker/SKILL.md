@@ -52,7 +52,7 @@ appear twice with different prices.
 - Phone/link, address and hashtags belong to the right country. Qatar: no phone number.
 
 ## Post-level checks
-- Album size ≤ 15 images; split parts follow BLUEPRINT §8.4.
+- Split follows BLUEPRINT §8.4: 1–15 → 1 post, 16–29 → 2 parts, 30+ → 3 parts, split evenly.
 - **One failing page holds back that whole album post** (owner, 2026-11-24).
 
 ## Output
