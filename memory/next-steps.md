@@ -20,7 +20,8 @@ Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, f
 1. ✅ Times confirmed + 12 rows written to Schedule (Planned). Still open: check vs other people's scheduled posts on the UAE Page (≥ 30 min) — needs the cloud Scheduler.
 2. ✅ Approval report page built 2026-11-25: https://claude.ai/artifact/HG7BUugg8jyvBPFwhJUy4t (private). Answers in its db collection `decisions`, doc ids `uae-c1-01` … `uae-c1-12` (fields answer approve/edit/reject, comment, at). Read with ArtifactData; write Approvals tab + Schedule Status from them. Thumbnails: Laptop all 11 pages, Samsung first 4 pages of each part.
 3. ✅ Timer set 2026-11-25 on the owner's computer (Claude desktop app, task `kabayan-manager-sunday`): Sundays 06:00 prep · 10:00 report link + phone alert · 14:00/18:00/22:00 read answers. Runs only while the app is open (missed runs start on next launch). Plus `kabayan-manager-monday`: Mondays ~07:00 (app adds a small delay, e.g. 07:14) — on cycle start days records late answers and alerts the owner to start the cloud Scheduler.
-4. After owner approval → Scheduler: export JPGs fresh, schedule on UAE Page (ID in `countries/uae.md`).
+4. ✅ Owner APPROVED all 12 cycle-1 posts on the report page (2026-11-25 21:57 UAE). Schedule tab rebuilt with an `ID` column (uae-c1-01…12), Status `Approved`; old tab kept as "Schedule old 2026-11-25" (owner may delete it). Approvals tab filled.
+5. **NEXT: Scheduler in a cloud session (kabayan-agents environment)** — check other people's scheduled posts (≥ 30 min), export JPGs fresh, schedule the 12 Approved rows on the UAE Page, write Meta post ID + Status `Scheduled` back by ID. Must be done before Mon 30 Nov 20:00 UAE.
 
 ## Where things run
 - **Rule/skill edits:** owner's local computer (Claude desktop app) → push to GitHub when owner says.

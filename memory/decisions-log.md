@@ -129,3 +129,5 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-25 — Manager — ALL: Cycle 1 approval report published (private Artifact HG7BUugg8jyvBPFwhJUy4t). Answers stored in db collection 'decisions' (one doc per post, uae-c1-01…12); only owner/editors can write. Push alert + Approvals tab rows still to do (Sunday timer).
 - 2026-11-25 — Manager — ALL: Sunday timer created locally (scheduled task kabayan-manager-sunday, cron 0 6,10,14,18,22 * * 0, computer on UAE time). Monday 07:00 check task not created (blocked by auto-mode safety check).
 - 2026-11-25 — Manager — ALL: Monday check task created (kabayan-manager-monday, cron 0 7 * * 1; runs ~07:14 because of the app's load delay).
+- 2026-11-25 — owner — UAE: All 12 cycle 1 posts APPROVED on the report page (Approve all, 21:57 UAE).
+- 2026-11-25 — Manager — UAE: Schedule tab rebuilt with an ID column (uae-c1-01…12) so agents can update rows by ID (bridge needs ID); old tab renamed 'Schedule old 2026-11-25'. Status Approved; Approvals tab filled.
