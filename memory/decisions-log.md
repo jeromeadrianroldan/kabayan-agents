@@ -122,3 +122,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-25 — owner — ALL: Brand New units: captions (and designs) say just "With Warranty" — no months/years — unless the owner states the warranty duration.
 - 2026-11-25 — Checker — UAE: Samsung DAHbov9Lxwk (49 pages) PASS — all cash / installment (struck) / Save / 4-6-8-12M match the sheet; warranty already "WITH WARRANTY" (no badge fix needed); struck text #64748b on white = 4.76:1 (passes). 'Needs check' specs (S26/S26+ chip, Fold8/Flip8/Fold8 Ultra RAM) accepted per owner 2026-11-24. Approved short forms: "DIMENSITY 6300", "SD 8 ELITE GEN 5", "GALAXY AI" (S26/S26+).
 - 2026-11-25 — Copywriter — UAE: Samsung caption draft (one for all 3 posts, max real save 9%) saved in Designs tab; awaiting owner approval.
+- 2026-11-25 — owner — UAE: Samsung caption APPROVED (one caption for all 3 posts). Both cycle-1 categories (Samsung, Windows Laptop) are Checked + captioned.
