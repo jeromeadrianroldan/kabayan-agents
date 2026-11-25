@@ -47,7 +47,7 @@ appear twice with different prices.
 
 ## Caption checks (each post)
 - No product list, **no prices**, no monthly amounts.
-- Discount line = `floor(max (struck − main) ÷ struck × 100)` over that album's products; Combo → none.
+- Discount line = `floor(max (struck − main) ÷ struck × 100)` over all of that category's products; Combo → none.
 - Payment lines match country + Installment (UAE Yes: tabby + tamara + 0% down; UAE No: none; Qatar: PayLater).
 - Phone/link, address and hashtags belong to the right country. Qatar: no phone number.
 

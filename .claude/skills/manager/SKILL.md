@@ -35,7 +35,7 @@ countries**, but every step is done per country and never mixes them.
    - Only categories with an approved master template and built pages; skip the rest and say why.
 3. **Designer** — any missing/changed pages (same Canva file, BLUEPRINT §7 rule 9). New categories
    need the owner's sample approval first — never in the cycle report.
-4. **Checker** on designs → **Copywriter** captions (one per post, hooks rotated) → **Checker** on
+4. **Checker** on designs → **Copywriter** captions (one per category, reused for all its posts — owner 2026-11-25) → **Checker** on
    captions. Blocked posts stay out of the report (listed with the reason).
 5. **Approval report** at 10:00 (below).
 6. After approval → **Scheduler** with the approved rows only → report the result.

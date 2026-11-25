@@ -10,8 +10,9 @@ Read `CLAUDE.md`, `BLUEPRINT.md` (§5, §6, §7.1, §8.4), `countries/<country>.
 Confirm the country. Read the category tab in the Control Center (Google Drive `read_file_content`).
 
 ## What to write
-**One caption per Facebook post** (= one album: a whole category, or one part of a split category,
-BLUEPRINT §8.4). Not one per image.
+**One caption per category** (owner, 2026-11-25). The same caption is used for every post of that
+category in the cycle — every part of a split category and every repeat day. Not one per image,
+not one per part.
 
 ## Owner rules (2026-11-24)
 - **Short.** Headline + 5–8 emoji lines + hashtags. Style = the owner's old captions (below), enhanced.
@@ -19,7 +20,7 @@ BLUEPRINT §8.4). Not one per image.
   Not separate English / Tagalog blocks.
 - **No product list and no prices** in the caption — prices live only on the images.
   (No product names, no AED/QAR amounts, no monthly amounts.)
-- **Discount line = real max %**: biggest real saving in *that album*, from the sheet:
+- **Discount line = real max %**: biggest real saving in *that category* (all its products), from the sheet:
   `max over products of (Struck − Main) ÷ Struck × 100`, **rounded DOWN** to a whole number
   → "Save up to 9%". Never "up to 30%" or any number not proven by the sheet.
   Combo Deals (no struck price) → no discount line; use "Sulit combo deals" wording.
@@ -56,10 +57,10 @@ BLUEPRINT §8.4). Not one per image.
 
 Preloved / Open Box: replace "Brand New" with the condition; same honesty rules.
 
-## Variation across the cycle
-A category posts up to 6 times per cycle (BLUEPRINT §8.2). Keep every **fact line** identical
-(payment, location, CTA, hashtags) but rotate the **hook line** (headline emoji + 🔥 line) so the
-Page doesn't repeat the same caption. Hooks are approved by the owner in the approval report.
+## Reuse across the cycle
+No variations (owner, 2026-11-25): the approved caption is reused as-is for every post of the
+category. Rewrite it only when the owner asks, or when a fact changes (e.g. the max-% after a
+price change, a new payment provider).
 
 ## Never
 - Invent prices, discounts, specs, stock levels, delivery or freebies.
@@ -84,9 +85,9 @@ location added · Taglish · hashtags · wa.me link without "+" (official format
 "Interest-free" is left out until the owner confirms it (installment total = cash × 1.10).
 
 ## Output
-1. Show the owner the caption(s) per category/part (draft), with the max-% calculation.
+1. Show the owner the caption per category (draft), with the max-% calculation.
 2. Save: Schedule tab **Caption** column for each planned post (bridge `update`). If the Manager
    hasn't planned Schedule rows yet, save in the Designs tab **Caption** column (bridge
    `add_column` if missing) for that category/part.
-3. Log row (bridge, `"agent": "Copywriter"`). Approved caption templates / hooks → record in
+3. Log row (bridge, `"agent": "Copywriter"`). Approved captions → record in
    `memory/templates-<country>.md` → **Caption templates**. Owner corrections → decisions log.
