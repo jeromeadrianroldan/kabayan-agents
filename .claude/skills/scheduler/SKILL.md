@@ -33,7 +33,7 @@ Owner-facing steps: `memory/meta-app-setup.md`.
 `GET https://graph.facebook.com/<ver>/me/accounts?fields=id,name,access_token` → pick the row whose
 `id` = the country's Page ID. Keep the Page token **only inside the same shell command** that uses
 it (e.g. `PT=$(curl … | jq -r …)`), never echo it, never write it to a file, sheet or log.
-Use the current Graph API version (check the changelog once; note it in this file when it changes).
+Graph API version: **v27.0** (seen in Graph API Explorer, 2026-11-25). Update here when Meta moves on.
 
 ## Schedule one album post
 1. Photos: for each image of the post (in page order; parts per BLUEPRINT §8.4 — up to ~25 images when a big category is split in 3) — Canva `export-design` JPG of that page,
