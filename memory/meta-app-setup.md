@@ -26,11 +26,14 @@ differs, look for the closest match.
 4. **Generate Access Token** → Facebook asks which Pages → tick **Kabayan Deals UAE** and
    **Kabayan Deals Qatar** → Continue / Save.
 5. This token lasts ~1–2 hours. Make it long-lived: click the **ⓘ** next to the token → **Open in
-   Access Token Tool** → **Extend Access Token** → copy the new token (lasts ~60 days).
+   Access Token Tool** → **Extend Access Token** → copy the **new** token shown *below* the button (lasts ~60 days).
+   **Check it:** click **Debug** on the new token — "Expires" must be ~2 months away, not ~1 hour.
+   (2026-11-25: the short 1–2 h token was saved by mistake and expired the same day.)
 6. **Do not paste it in chat, email or the sheet.** Tell the agent "token ready" → the agent opens
    the **secure credential form** (host `graph.facebook.com`) → paste it there only.
 
 ## D. After saving (agent)
+- Sessions must run in the **kabayan-agents** environment — the credential is saved there, not on Default.
 - Agent asks to add `graph.facebook.com` to the environment network (owner approves).
 - Agent calls `/me/accounts` → records each Page **ID** (never the token) in `countries/<country>.md`.
 - Test: schedule one dummy post far in the future, check it in Meta Business Suite → Planner,
