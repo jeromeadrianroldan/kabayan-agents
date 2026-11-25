@@ -105,3 +105,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-25 — Scheduler — QATAR: Page ID 116150171361083 — Page token works, scheduled posts readable (1 already scheduled by the owner). UAE: 119285711046440 is the Business Portfolio ID, not the Page ID — UAE Page ID still needed.
 - 2026-11-25 — Scheduler — UAE: Page ID 117354351239576 — Page token works, scheduled posts readable (0 scheduled). Both Pages connected; dummy post test still to do.
 - 2026-11-25 — Scheduler — UAE: Owner-approved dummy test post scheduled: 117354351239576_1205117599142019 ('TEST – please ignore', Sun 2026-12-20 03:00 GST). MUST be deleted after the owner checks the Planner.
+- 2026-11-25 — Scheduler — UAE: Test passed — dummy post seen by owner in Planner, then deleted via API (success, 0 scheduled posts left). Schedule + delete both work. Scheduler is ready.
