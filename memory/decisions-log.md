@@ -112,3 +112,7 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-25 — owner — ALL: Warranty badge on designs = "WITH WARRANTY" (no "1 Year"). Windows Laptop badge graphic replaced with text (page 1 preview, rest pending).
 - 2026-11-25 — owner — ALL: "0% down payment" is NOT needed on designs (overrides BLUEPRINT §7 rule 6). Captions keep the "0% Down Payment" line.
 - 2026-11-25 — owner — UAE: Colours confirmed: Dell 15 DC15250 = Black (UAE-BN-WIN-009), Dell Inspiron 14 5440 = Ice Blue (UAE-BN-WIN-011). Fixer added them to the sheet.
+- 2026-11-25 — owner — UAE: Short display names on designs APPROVED (option A): "Dell Pro 15 Essential" (PV15250), "HP OmniBook 3 14" (14-hz0015dx), "HP Laptop 15" (15-fd0183wm), "HP Laptop AI 15" (15-fd2050wm). Sheet keeps full names; Checker accepts these short forms.
+- 2026-11-25 — owner — UAE: Windows Laptop caption APPROVED (see memory/templates-uae.md → Caption templates).
+- 2026-11-25 — Designer — UAE: DAHb1YGoLSM all 11 pages: '1 YEAR WARRANTY' graphic replaced by text "WITH WARRANTY" (white bold 26px, centred in the blue pill). Saved.
+- 2026-11-25 — Checker — UAE: Windows Laptop re-check PASS (11/11). Designs status = Checked. Ready for JPG export + cycle 1 report.
