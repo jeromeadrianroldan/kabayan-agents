@@ -124,3 +124,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-25 — Copywriter — UAE: Samsung caption draft (one for all 3 posts, max real save 9%) saved in Designs tab; awaiting owner approval.
 - 2026-11-25 — owner — UAE: Samsung caption APPROVED (one caption for all 3 posts). Both cycle-1 categories (Samsung, Windows Laptop) are Checked + captioned.
 - 2026-11-25 — owner — ALL: Git workflow added to CLAUDE.md — pull before work, commit after, push only when the owner says; cloud branches merged by the owner via pull request.
+- 2026-11-25 — owner — ALL: Post on public holidays as normal (e.g. Wed 2 Dec UAE National Day stays in cycle 1).

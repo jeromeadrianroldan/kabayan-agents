@@ -28,7 +28,7 @@ countries**, but every step is done per country and never mixes them.
    - **Times** — UAE window 08:00–24:00: `step = 960 ÷ posts that day` minutes, slots
      08:00, 08:00+step, … rounded to 5 min. Qatar window 08:00–18:00 (`600 ÷ posts`), every
      category every day Mon–Sat, parts alternate day by day. Rotate the category order each day so
-     **no category gets the same time as its previous post**. No Sunday posts.
+     **no category gets the same time as its previous post**. No Sunday posts. Public holidays post as normal (owner).
    - **Other people's posts:** read the Page's scheduled posts (Scheduler) and keep our slots
      **≥ 30 minutes away** from them; list them in the report as "Other scheduled posts (not ours)".
      Never move or delete them.

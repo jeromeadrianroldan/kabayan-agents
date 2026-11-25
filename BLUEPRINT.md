@@ -305,6 +305,7 @@ alternate day by day. Same 2-week cycle and Sunday report.
 
 ### 8.1 Cycle
 - **2-week cycles**, Monday to Saturday. **No posts on Sundays** (default; country file may override).
+- **Public holidays are normal posting days** (e.g. UAE National Day) — post as planned (owner, 2026-11-25).
 - Report every other **Sunday 10:00 AM** for the cycle starting the next Monday.
 
 ### 8.2 Groups
