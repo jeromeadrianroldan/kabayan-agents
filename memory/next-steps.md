@@ -14,7 +14,7 @@ Group A = Samsung (Mon/Wed/Fri), Group B = Windows Laptop (Tue/Thu/Sat). UAE tim
 Mon 30 Nov Samsung P1 20:00 · Tue 1 Dec Laptop 19:00 · Wed 2 Dec Samsung P2 12:00 · Thu 3 Dec Laptop 12:30 ·
 Fri 4 Dec Samsung P3 18:00 · Sat 5 Dec Laptop 20:30 · Mon 7 Dec Samsung P1 21:00 · Tue 8 Dec Laptop 11:00 ·
 Wed 9 Dec Samsung P2 13:00 · Thu 10 Dec Laptop 18:30 · Fri 11 Dec Samsung P3 19:00 · Sat 12 Dec Laptop 21:30.
-Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, full approved caption in each row; command `UAE_20261125-2130_schedule-cycle1.txt`). Check the Done folder result if unsure.
+Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, full approved caption in each row; command `UAE_20261125-2130_schedule-cycle1.txt`). Bridge result OK (rows 2–13 added, 17:09 UTC).
 
 ## Next steps
 1. ✅ Times confirmed + 12 rows written to Schedule (Planned). Still open: check vs other people's scheduled posts on the UAE Page (≥ 30 min) — needs the cloud Scheduler.
