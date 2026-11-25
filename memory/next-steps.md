@@ -19,7 +19,7 @@ Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, f
 ## Next steps
 1. ✅ Times confirmed + 12 rows written to Schedule (Planned). Still open: check vs other people's scheduled posts on the UAE Page (≥ 30 min) — needs the cloud Scheduler.
 2. ✅ Approval report page built 2026-11-25: https://claude.ai/artifact/HG7BUugg8jyvBPFwhJUy4t (private). Answers in its db collection `decisions`, doc ids `uae-c1-01` … `uae-c1-12` (fields answer approve/edit/reject, comment, at). Read with ArtifactData; write Approvals tab + Schedule Status from them. Thumbnails: Laptop all 11 pages, Samsung first 4 pages of each part.
-3. Weekly timer (scheduled task, Sundays 06:00 Asia/Dubai) → report + phone alert at 10:00 on Sun 29 Nov.
+3. ✅ Timer set 2026-11-25 on the owner's computer (Claude desktop app, task `kabayan-manager-sunday`): Sundays 06:00 prep · 10:00 report link + phone alert · 14:00/18:00/22:00 read answers. Runs only while the app is open (missed runs start on next launch). Monday 07:00 final check NOT created (blocked by the app's safety check) — owner to add it or approve it.
 4. After owner approval → Scheduler: export JPGs fresh, schedule on UAE Page (ID in `countries/uae.md`).
 
 ## Where things run
