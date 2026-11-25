@@ -4,7 +4,7 @@
 |---|---|
 | Currency | AED |
 | Time zone | Asia/Dubai (GST, UTC+4) |
-| Facebook Page | Kabayan Deals UAE |
+| Facebook Page | Kabayan Deals UAE — Page ID: (still needed). Business Portfolio ID `119285711046440` (not the Page ID) |
 | Owner's Page access | Content ✅, Community activity, Creator content/management. No Insights. |
 | Shop address (on designs) | M01 Hadi Plaza Building, Al Rigga (Same building of WestZone) |
 | WhatsApp (on designs) | +971-5643-82017 |

@@ -30,8 +30,9 @@ Owner-facing steps: `memory/meta-app-setup.md`.
 4. Record in `countries/<country>.md`: Page ID (not the token).
 
 ## Getting the Page token (every run)
-`GET https://graph.facebook.com/<ver>/me/accounts?fields=id,name,access_token` → pick the row whose
-`id` = the country's Page ID. Keep the Page token **only inside the same shell command** that uses
+`GET https://graph.facebook.com/<ver>/<page-id>?fields=access_token` with the Page ID from
+`countries/<country>.md` (`/me/accounts` returns nothing for this owner — the Pages are reached through
+the Business Portfolio). Keep the Page token **only inside the same shell command** that uses
 it (e.g. `PT=$(curl … | jq -r …)`), never echo it, never write it to a file, sheet or log.
 Graph API version: **v27.0** (seen in Graph API Explorer, 2026-11-25). Update here when Meta moves on.
 
