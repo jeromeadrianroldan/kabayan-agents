@@ -118,3 +118,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-25 — Checker — UAE: Windows Laptop re-check PASS (11/11). Designs status = Checked. Ready for JPG export + cycle 1 report.
 - 2026-11-25 — owner — ALL: ONE caption per category — the same approved caption is reused for every post/part of that category (no per-post or per-part variations, no hook rotation). Discount % = max over the whole category.
 - 2026-11-25 — Scheduler — ALL: Saved Meta token was the short-lived one (expired 25 Nov 03:00 PST). Owner to save a new EXTENDED token; setup steps now include checking the expiry in the Debugger. Scheduler sessions must use the kabayan-agents environment.
+- 2026-11-25 — Scheduler — ALL: Long-lived Meta token saved (user token expires 24 Jan 2027). Page tokens for UAE + Qatar verified: expires NEVER. Renew the user token before 24 Jan 2027 (memory/meta-app-setup.md step C).
