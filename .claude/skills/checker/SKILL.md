@@ -28,11 +28,11 @@ edits a design, caption or sheet. Each failure names who fixes it: **Designer** 
 | Main price | = Cash Price, correct currency (AED for UAE, QAR for Qatar) |
 | Struck price | Present; real (Installment = Yes: `round(cash × 1.10)`; else Retail Price from the sheet); **> main price** |
 | Save | Present; **= struck − main** |
-| Installments | Installment = Yes (UAE only): 4/6/8/12 boxes = `round(cash × 1.10 ÷ n)`, tabby + tamara logos, "0% down payment". Installment = No or Qatar: **no** boxes, **no** tabby/tamara |
+| Installments | Installment = Yes (UAE only): 4/6/8/12 boxes = `round(cash × 1.10 ÷ n)`, tabby + tamara logos ("0% down payment" not required on designs — owner 2026-11-25). Installment = No or Qatar: **no** boxes, **no** tabby/tamara |
 | Contact | UAE: WhatsApp +971-5643-82017. Qatar: **no** phone/contact line |
 | Location | Country's address, word for word (country file) |
 | Logos / payment | That country's logo + payment logos only (`memory/logos.md`); Qatar = PayLater logo, no amounts |
-| Warranty / extras | "With Warranty"; extras like "With Adapter" only where the sheet Notes say so |
+| Warranty / extras | "With Warranty" (badge too — never "1 Year Warranty"); extras like "With Adapter" only where the sheet Notes say so |
 | Stock | Out-of-stock products must not be in the post |
 | AI images | No prices or phone numbers inside generated backgrounds |
 | Contrast | Every text vs what's behind it: ≥ 4.5 : 1 normal, ≥ 3 : 1 big bold (check hex with the WCAG formula, look at the thumbnail) |

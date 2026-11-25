@@ -223,7 +223,7 @@ real or ≤ the main price, or Save ≠ struck − main.
       recorded in the image library so it is reused next time.
 6. **Always on every design:** logo, struck price + main price + "Save X", warranty, location (Combo Deals excepted, §7.1).
    Plus, per country file: contact number (UAE: WhatsApp; Qatar: none) and payment
-   (UAE with Installment = Yes: 4/6/8/12-month boxes + tabby + tamara + 0% down payment;
+   (UAE with Installment = Yes: 4/6/8/12-month boxes + tabby + tamara — "0% down payment" not needed on designs, owner 2026-11-25, only in captions;
    Qatar: PayLater).
 7. **Output:** 1080 × 1080 high-quality JPG (Facebook feed). (Owner, 2026-11-24: JPG, not PNG.)
 8. **One Canva file per category.** Each category gets its **own new Canva design file**,
