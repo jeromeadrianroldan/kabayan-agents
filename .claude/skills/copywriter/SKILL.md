@@ -25,7 +25,9 @@ not one per part.
   → "Save up to 9%". Never "up to 30%" or any number not proven by the sheet.
   Combo Deals (no struck price) → no discount line; use "Sulit combo deals" wording.
 - **Hashtags**: 3–5 = fixed country tags + one category tag (see table). No other hashtags.
-- Warranty wording = **"With Warranty"** (no duration — decisions log 2026-11-21).
+- Warranty wording = **"With Warranty"** for all Brand New units — never a duration ("1 Year", "6 Months") unless the
+  owner states the duration for that category/product (owner, 2026-11-25). Owner-given durations are recorded in
+  the decisions log and only then used.
 - Bold headings use Unicode bold (𝗕𝗿𝗮𝗻𝗱 𝗡𝗲𝘄 …) like the owner's posts. Keep the phone number,
   link and address in **plain** text so Facebook makes them clickable/searchable.
 
