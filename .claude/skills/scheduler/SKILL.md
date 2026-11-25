@@ -14,6 +14,11 @@ Read `CLAUDE.md`, `BLUEPRINT.md` (§8, §9, §11), `countries/<country>.md` and
 - **Never ask for, accept, print, log or save** a token or key. Access comes only from the
   saved network credential (below). If a token is pasted in chat, don't use it — tell the owner
   to revoke it and save a new one through the form.
+- **Other people post on the Pages too.** The Scheduler only touches posts whose Meta post ID is in
+  that country's Schedule tab (posts it created). **Never edit, delete or reschedule any other post**
+  — scheduled or published — even if it looks like a duplicate or a mistake; report it instead.
+  Before scheduling, read `GET /<page-id>/scheduled_posts` and tell the Manager about other people's
+  posts so slots don't clash.
 - Each country posts only to **its own Page** in **its own local time**
   (UAE Asia/Dubai UTC+4, Qatar Asia/Qatar UTC+3). Never mix Pages.
 

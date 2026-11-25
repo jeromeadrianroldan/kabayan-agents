@@ -106,3 +106,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-25 — Scheduler — UAE: Page ID 117354351239576 — Page token works, scheduled posts readable (0 scheduled). Both Pages connected; dummy post test still to do.
 - 2026-11-25 — Scheduler — UAE: Owner-approved dummy test post scheduled: 117354351239576_1205117599142019 ('TEST – please ignore', Sun 2026-12-20 03:00 GST). MUST be deleted after the owner checks the Planner.
 - 2026-11-25 — Scheduler — UAE: Test passed — dummy post seen by owner in Planner, then deleted via API (success, 0 scheduled posts left). Schedule + delete both work. Scheduler is ready.
+- 2026-11-25 — owner — ALL: Other people also post on the Pages. Scheduler only touches posts it created (ID in the Schedule tab) — never edits/deletes anyone else's post. Manager keeps our slots ≥ 30 min away from other people's scheduled posts and lists them in the report (30 min = Claude's default, owner may change).

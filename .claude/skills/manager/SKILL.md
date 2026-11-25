@@ -29,6 +29,9 @@ countries**, but every step is done per country and never mixes them.
      08:00, 08:00+step, … rounded to 5 min. Qatar window 08:00–18:00 (`600 ÷ posts`), every
      category every day Mon–Sat, parts alternate day by day. Rotate the category order each day so
      **no category gets the same time as its previous post**. No Sunday posts.
+   - **Other people's posts:** read the Page's scheduled posts (Scheduler) and keep our slots
+     **≥ 30 minutes away** from them; list them in the report as "Other scheduled posts (not ours)".
+     Never move or delete them.
    - Only categories with an approved master template and built pages; skip the rest and say why.
 3. **Designer** — any missing/changed pages (same Canva file, BLUEPRINT §7 rule 9). New categories
    need the owner's sample approval first — never in the cycle report.
