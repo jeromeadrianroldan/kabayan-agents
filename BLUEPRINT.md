@@ -139,7 +139,7 @@ Columns:
 | 1 | **Researcher** | Owner sends a short list (name, RAM, ROM, price) → creates a new category tab, fills chip / camera / battery / key specs from official sources, finds a high-quality official product image. Marks anything unconfirmed as "Needs check". |
 | 2 | **Fixer** | Cleans messy lists into category tabs (e.g. "fix the iPhone pricing, split into Preloved / Open Box / Brand New"). Normalises names, moves notes out of price cells, removes junk. Detects price changes vs the last version and logs them. Asks the owner instead of guessing. |
 | 3 | **Designer** | Builds posts in Canva from templates and theme kits. Approval flow in §7. |
-| 4 | **Copywriter** | Writes captions in **English + Tagalog together** in every caption, with WhatsApp number, location, tabby/tamara, call-to-action. |
+| 4 | **Copywriter** | Writes captions in **English + Tagalog together** in every caption, with WhatsApp number, location, tabby/tamara, call-to-action. **Brand New units: write only "With Warranty"** — never a duration (months/years) unless the owner states one for that product/category. |
 | 5 | **Checker** | Before anything is scheduled: compares every price, struck price, installment, phone number and spec on the design against the sheet. Blocks the post on any mismatch. |
 | 6 | **Scheduler** | Schedules, unschedules and reschedules Facebook posts via Meta Graph API. Rules in §8. Facebook only — no Instagram. |
 | 7 | **Manager** | Plans the 2-week cycle, runs the others in order, sends the owner the approval report, handles mid-cycle changes. Runs on a timer. |

@@ -81,3 +81,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-24 — owner — UAE: Windows Laptop sample background approved ("this is good"). Contrast fix applied: ribbon #C2410C, WhatsApp pill #15803D. Next: build the other 10 laptop pages in DAHb1YGoLSM.
 - 2026-11-24 — owner — UAE: HP 250R G10, Dell Pro 15 Essential i7, Lenovo IdeaPad Slim 3 (256/512) all have Windows 11; Lenovo is 15.6".
 - 2026-11-24 — Designer — UAE: Windows Laptop build plan for pages 2–11 saved in memory/design-specs/uae-windows-laptop-v1.md (to be built in a new session).
+- 2026-11-25 — owner — ALL: Brand New units — Copywriter (captions) and designs say only "With Warranty". Never add months/years unless the owner states the warranty duration for that product/category. Updates BLUEPRINT §Copywriter row.
