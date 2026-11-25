@@ -126,3 +126,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-25 — owner — ALL: Git workflow added to CLAUDE.md — pull before work, commit after, push only when the owner says; cloud branches merged by the owner via pull request.
 - 2026-11-25 — owner — ALL: Post on public holidays as normal (e.g. Wed 2 Dec UAE National Day stays in cycle 1).
 - 2026-11-25 — owner — UAE: Cycle 1 posting times CONFIRMED (12 slots as in memory/next-steps.md). Manager wrote them to the Schedule tab, Status Planned.
+- 2026-11-25 — Manager — ALL: Cycle 1 approval report published (private Artifact HG7BUugg8jyvBPFwhJUy4t). Answers stored in db collection 'decisions' (one doc per post, uae-c1-01…12); only owner/editors can write. Push alert + Approvals tab rows still to do (Sunday timer).

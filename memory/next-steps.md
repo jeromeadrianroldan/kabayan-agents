@@ -18,7 +18,7 @@ Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, f
 
 ## Next steps
 1. ✅ Times confirmed + 12 rows written to Schedule (Planned). Still open: check vs other people's scheduled posts on the UAE Page (≥ 30 min) — needs the cloud Scheduler.
-2. Build the approval report page (Artifact, Approve/Edit/Reject, one section per country) — see Manager skill.
+2. ✅ Approval report page built 2026-11-25: https://claude.ai/artifact/HG7BUugg8jyvBPFwhJUy4t (private). Answers in its db collection `decisions`, doc ids `uae-c1-01` … `uae-c1-12` (fields answer approve/edit/reject, comment, at). Read with ArtifactData; write Approvals tab + Schedule Status from them. Thumbnails: Laptop all 11 pages, Samsung first 4 pages of each part.
 3. Weekly timer (scheduled task, Sundays 06:00 Asia/Dubai) → report + phone alert at 10:00 on Sun 29 Nov.
 4. After owner approval → Scheduler: export JPGs fresh, schedule on UAE Page (ID in `countries/uae.md`).
 
