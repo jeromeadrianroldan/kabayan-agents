@@ -9,6 +9,8 @@
 | Category | File | ID | Pages | Built |
 |---|---|---|---|---|
 | Brand New Samsung Android Phone | UAE – Brand New Samsung Android Phone – 2026-11-22 – v1 | DAHbov9Lxwk | 49 (sheet order 001–049) | 2026-11-22 |
+| Brand New Windows Laptop | UAE – Brand New Windows Laptop – 2026-11-24 – v1 | DAHb1YGoLSM | 11 (sheet order 001–011) | 2026-11-24 |
+| Brand New Samsung Android Phone | 📱𝗕𝗿𝗮𝗻𝗱 𝗡𝗲𝘄 𝗦𝗮𝗺𝘀𝘂𝗻𝗴 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 𝗣𝗵𝗼𝗻𝗲📱<br>🔥 Galaxy upgrade na, kabayan! Save up to 9%<br>🟢 Pay with 𝗧𝗔𝗕𝗕𝗬 or 𝗧𝗔𝗠𝗔𝗥𝗔 — 4, 6, 8 or 12 months<br>🟢 0% Down Payment<br>🟢 Tabby Card accepted din!<br>✅ Brand New · With Warranty<br>📍 Limited stocks lang — order na bago maubos!<br>📍 M01 Hadi Plaza Building, Al Rigga (same building of WestZone)<br>🎯 WhatsApp us to order 👉 https://wa.me/971564382017<br>#KabayanDeals #KabayanDealsUAE #DubaiDeals #SamsungUAE | 2026-11-25 |
 
 ### Autofill fit rules (Samsung template)
 - Name ≤ 24 chars fits at 92px; "SAMSUNG GALAXY Z FOLD8 ULTRA" needs 80px.
@@ -21,6 +23,22 @@
 - Make it big: fit the product's real outline into max 470 high × 440 wide, centred at x=540, bottom resting on the podium at y≈815 (owner's page 006 is the reference).
 - Set the frame to the product's own outline (measured from the cut-out's transparent edges) and crop only the empty transparent padding.
 - After building, check every page thumbnail; fix any product that is small or cut off.
+
+### Approved short display names (owner, 2026-11-25) — Checker accepts these
+| Sheet Display Name | Design name |
+|---|---|
+| Dell Pro 15 Essential PV15250 | Dell Pro 15 Essential |
+| HP OmniBook 3 14 (14-hz0015dx) | HP OmniBook 3 14 |
+| HP Laptop 15 (15-fd0183wm) | HP Laptop 15 |
+| HP Laptop AI 15 (15-fd2050wm) | HP Laptop AI 15 |
+Rule: model codes in brackets / series codes may be dropped to fit the title (2 lines). Brand + model family must stay. New short forms still need owner OK.
+
+### Windows Laptop fit rules (2026-11-24)
+- Warranty badge = text "WITH WARRANTY" (white bold 26px, 2 lines) in the blue pill top-right — no "1 Year" graphic (owner, 2026-11-25).
+- Price row = one white price card (blue border): struck price, SAVE pill and blue CASH PRICE block on one line. Approved 2026-11-24; spec in memory/design-specs/uae-windows-laptop-v1.md.
+- Title box 448 px wide at 65 px fits 2 lines (~22 chars). Longer names ("Dell Inspiron 14 5440 – Ice Blue") → 52 px.
+- Duplicating a page: `merge-designs` insert_pages with the same page number repeated (one operation per request), then edit each copy.
+- Photos from old owner designs have white backgrounds → run Canva `remove-background` before using them on this light template.
 
 ## Theme kits
 
@@ -49,3 +67,11 @@
 | Brand New iPhone (price list) | Brand New iPhone Pricelist | DAHTvsB7DWk | 1 |
 
 Country of each still to be confirmed by the owner (assumed UAE unless the title says Qatar).
+
+## Caption templates
+
+| Category | Caption / hook | Approved on |
+|---|---|---|
+| Brand New Windows Laptop | 💻𝗕𝗿𝗮𝗻𝗱 𝗡𝗲𝘄 𝗪𝗶𝗻𝗱𝗼𝘄𝘀 𝗟𝗮𝗽𝘁𝗼𝗽💻<br>🔥 Back to work & study na, kabayan! Save up to 9%<br>🟢 Pay with 𝗧𝗔𝗕𝗕𝗬 or 𝗧𝗔𝗠𝗔𝗥𝗔 — 4, 6, 8 or 12 months<br>🟢 0% Down Payment<br>🟢 Tabby Card accepted din!<br>✅ Brand New · With Warranty<br>📍 Limited stocks lang — order na bago maubos!<br>📍 M01 Hadi Plaza Building, Al Rigga (same building of WestZone)<br>🎯 WhatsApp us to order 👉 https://wa.me/971564382017<br>#KabayanDeals #KabayanDealsUAE #DubaiDeals #WindowsLaptopUAE | 2026-11-25 |
+
+Draft shape: `.claude/skills/copywriter/SKILL.md`. Add rows only after the owner approves a caption.

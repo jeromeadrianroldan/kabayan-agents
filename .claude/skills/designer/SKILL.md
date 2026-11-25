@@ -22,6 +22,10 @@ Read `CLAUDE.md`, `BLUEPRINT.md` (§6.2, §7, §7.0, §9), `countries/<country>.
 Stage-style prompt formula, category palettes, never-list, self-check. Generate with Canva AI
 (`generate-image`); OpenAI only if the owner has added a key. Max 3 tries, then show best 2.
 
+## Price rule (owner, 2026-11-24)
+- **Every design shows the struck price AND "Save X"** (Save = struck − main). Only exception: Combo Deals.
+- Never invent a struck price — if there is no real one, mark "Needs check" and ask the owner.
+
 ## Contrast (owner rule, 2026-11-24) — check EVERY text element against what is behind it
 - Normal text needs contrast ≥ **4.5 : 1**, big text (≥ 40 px bold) ≥ **3 : 1**.
 - Light background → dark text (navy `#0B1F4D` or darker). Dark background → white text.

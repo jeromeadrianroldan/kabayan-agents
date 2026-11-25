@@ -28,4 +28,14 @@ Reuse these before searching the internet (saves credits). Filled by the Designe
 | Galaxy S26+ | Pink gold | MAHbojZT99E | DAHWHU_IYhQ p70 | cut-out of MAHSvgzWtMg |
 | Galaxy S26 Ultra | Black | MAHbogeIuUM | DAHWHU_IYhQ p72 | cut-out of MAHRov2pCQ4 |
 
+| ASUS Vivobook 14 X1404VA | Black | MAHRsJ_QDpE | DAHb1YGoLSM p1 | (as used on approved sample) |
+| HP 250R G10 | Silver | MAHb1kWegFg | DAHRpBBlVtY p2 | cut-out of MAHY56ctapA |
+| Dell Pro 15 Essential (PV15250) | Black | MAHb1gWumnE | DAHRpBBlVtY p3 | cut-out of MAHY55D4pCo (also used p10: MAHb1uc2pg4 from MAHY6FjcNvU) |
+| HP OmniBook 3 14 | Blue | MAHb1rTEgIo | DAHRpBBlVtY p4 | cut-out of MAHY57iBSIc |
+| HP Laptop 15 (fd0183wm) | Silver | MAHb1uk_Gok | DAHRpBBlVtY p5 | cut-out of MAHY6KWB57I |
+| HP Laptop AI 15 (fd2050wm) | Silver | MAHb1iZrqpA | DAHRpBBlVtY p6 | cut-out of MAHY6FTDAyg |
+| Lenovo IdeaPad Slim 3 | Grey | MAHb1sVjMpA | DAHRpBBlVtY p7/p8 | cut-out of MAHY6CXjtOE |
+| Dell 15 DC15250 | Black | MAHb1iMXvd8 | DAHRpBBlVtY p9 | cut-out of MAHY6K5RDYI |
+| Dell Inspiron 14 5440 | Ice Blue | MAHb1lg73i8 | DAHRpBBlVtY p11 | cut-out of MAHY6Py-hsE |
+
 All IDs above are background-removed (transparent) versions, made 2026-11-22 — use these, not the originals, on light templates.

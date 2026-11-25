@@ -17,3 +17,10 @@ No templates approved yet.
 | Combo Deals | Qatar Combo Deals | DAHZaI2Pgfg | 49 |
 | MacBook Combo Deals | Qatar Mackbook Combo Deals | DAHZaCQw50g | 2 |
 | Brand New Android | Qatar Brand New Android | DAHZg7cjXyE | 16 |
+
+## Caption templates
+
+| Category | Caption / hook | Approved on |
+|---|---|---|
+
+Draft shape: `.claude/skills/copywriter/SKILL.md`. Add rows only after the owner approves a caption.

@@ -139,10 +139,10 @@ Columns:
 | 1 | **Researcher** | Owner sends a short list (name, RAM, ROM, price) → creates a new category tab, fills chip / camera / battery / key specs from official sources, finds a high-quality official product image. Marks anything unconfirmed as "Needs check". |
 | 2 | **Fixer** | Cleans messy lists into category tabs (e.g. "fix the iPhone pricing, split into Preloved / Open Box / Brand New"). Normalises names, moves notes out of price cells, removes junk. Detects price changes vs the last version and logs them. Asks the owner instead of guessing. |
 | 3 | **Designer** | Builds posts in Canva from templates and theme kits. Approval flow in §7. |
-| 4 | **Copywriter** | Writes captions in **English + Tagalog together** in every caption, with WhatsApp number, location, tabby/tamara, call-to-action. |
-| 5 | **Checker** | Before anything is scheduled: compares every price, struck price, installment, phone number and spec on the design against the sheet. Blocks the post on any mismatch. |
-| 6 | **Scheduler** | Schedules, unschedules and reschedules Facebook posts via Meta Graph API. Rules in §8. Facebook only — no Instagram. |
-| 7 | **Manager** | Plans the 2-week cycle, runs the others in order, sends the owner the approval report, handles mid-cycle changes. Runs on a timer. |
+| 4 | **Copywriter** | Writes captions in **English + Tagalog together** (natural Taglish) in every caption, with WhatsApp number, location, tabby/tamara, call-to-action. Short, no product list, no prices, real max-% discount only, 3–5 hashtags. Rules: `.claude/skills/copywriter/SKILL.md`. |
+| 5 | **Checker** | Before anything is scheduled: compares every price, struck price, Save, installment, phone number and spec on the design (and the caption) against the sheet. Blocks the whole album post on any mismatch; only reports, never fixes. Rules: `.claude/skills/checker/SKILL.md`. |
+| 6 | **Scheduler** | Schedules, unschedules and reschedules Facebook posts via Meta Graph API. Rules in §8. Facebook only — no Instagram. Only approved + checked posts; token only via the secure credential form. Rules: `.claude/skills/scheduler/SKILL.md`. |
+| 7 | **Manager** | Plans the 2-week cycle, runs the others in order, sends the owner the approval report, handles mid-cycle changes. Runs on a timer. First cycle Mon 2026-11-30. Rules: `.claude/skills/manager/SKILL.md`. |
 
 Optional later: **Reporter** — weekly reach / messages summary from Page insights.
 
@@ -176,7 +176,10 @@ Check against real posters:
 ⚠ Open question: the raw sheet's "TABBY LINK PRICE" shows 1,999 → 2,462/2,463 (≈ +23%).
 Owner to confirm whether tabby/tamara link prices differ from the +10% poster rule.
 
-### 6.2 Struck-through price (always shown)
+### 6.2 Struck-through price + Save (always shown)
+
+**Owner rule (2026-11-24): every design shows BOTH the struck price AND a "Save X" line**
+(Save = struck − main price, same currency). Only exception: Combo Deals (§7.1).
 
 The struck price must be a **real** price (UAE consumer-protection rules prohibit
 invented "was" prices; Dubai DET can fine fake discounts). Approved approach:
@@ -184,15 +187,16 @@ invented "was" prices; Dubai DET can fine fake discounts). Approved approach:
 | Case | Struck price | Main price | Example |
 |---|---|---|---|
 | Brand New **with installment** (UAE) | ~~Installment Price~~ (Cash × 1.10) | **Cash Price** + "Save X" | ~~6,159 AED~~ → **5,599 AED** · Save 560 AED |
-| Brand New **without installment** (UAE or Qatar) | ~~Official retail price~~ (from Researcher) | **Our price** | ~~Retail: 3,999 QAR~~ → **3,599 QAR** |
-| Preloved / Open Box (any country) | ~~Brand-new retail price~~ (from Researcher) | **Our price** | ~~Brand New: 4,299~~ → **2,699** |
+| Brand New **without installment** (UAE or Qatar) | ~~Official retail price~~ (from Researcher) | **Our price** + "Save X" | ~~Retail: 3,999 QAR~~ → **3,599 QAR** · Save 400 QAR |
+| Preloved / Open Box (any country) | ~~Brand-new retail price~~ (from Researcher) | **Our price** + "Save X" | ~~Brand New: 4,299~~ → **2,699** · Save 1,600 |
 
 If no real reference price can be found, the Researcher marks it "Needs check" and the
 owner supplies a real one — the agents never make one up.
 
 When the owner actually lowers a price, the previous real price may be shown instead.
 
-Checker blocks a post if the struck price is missing, not real, or ≤ the main price.
+Checker blocks a post if the struck price or the Save line is missing, the struck price is not
+real or ≤ the main price, or Save ≠ struck − main.
 
 ---
 
@@ -217,9 +221,9 @@ Checker blocks a post if the struck price is missing, not real, or ≤ the main 
    2. **Only for new models** with no previous design → official image from the internet
       (brand site / press kit), uploaded to Canva, Background Remover if needed, then
       recorded in the image library so it is reused next time.
-6. **Always on every design:** logo, struck price + main price, warranty, location.
+6. **Always on every design:** logo, struck price + main price + "Save X", warranty, location (Combo Deals excepted, §7.1).
    Plus, per country file: contact number (UAE: WhatsApp; Qatar: none) and payment
-   (UAE with Installment = Yes: 4/6/8/12-month boxes + tabby + tamara + 0% down payment;
+   (UAE with Installment = Yes: 4/6/8/12-month boxes + tabby + tamara — "0% down payment" not needed on designs, owner 2026-11-25, only in captions;
    Qatar: PayLater).
 7. **Output:** 1080 × 1080 high-quality JPG (Facebook feed). (Owner, 2026-11-24: JPG, not PNG.)
 8. **One Canva file per category.** Each category gets its **own new Canva design file**,
@@ -301,6 +305,7 @@ alternate day by day. Same 2-week cycle and Sunday report.
 
 ### 8.1 Cycle
 - **2-week cycles**, Monday to Saturday. **No posts on Sundays** (default; country file may override).
+- **Public holidays are normal posting days** (e.g. UAE National Day) — post as planned (owner, 2026-11-25).
 - Report every other **Sunday 10:00 AM** for the cycle starting the next Monday.
 
 ### 8.2 Groups
@@ -319,8 +324,9 @@ alternate day by day. Same 2-week cycle and Sunday report.
 ### 8.4 Post size (album posts)
 - Each product = its own image, all from the category's one approved template.
 - **1–15 products → 1 Facebook post** with all images (album / multi-photo post).
-- **16+ products → split evenly into parts of at most 15**, on different group days
-  (16–20 → 2 parts, e.g. 18 → 9 + 9; 31 → 11 + 10 + 10).
+- **16–29 products → 2 parts**, split evenly (e.g. 18 → 9 + 9; 29 → 15 + 14).
+- **30+ products → 3 parts**, split evenly (e.g. 31 → 11 + 10 + 10; 49 → 17 + 16 + 16)
+  (owner, 2026-11-24 — replaces "parts of at most 15").
   Parts rotate across the category's group days (Part 1 on day 1, Part 2 on day 2, …).
 
 ### 8.5 Scheduling / unscheduling

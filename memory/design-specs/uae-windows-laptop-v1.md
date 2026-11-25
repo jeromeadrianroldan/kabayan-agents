@@ -23,3 +23,15 @@ Per page: duplicate the sample page layout, swap product photo from DAHRpBBlVtY 
 | 11 | Dell Inspiron 14 5440 – Ice Blue | Intel Core 5 120U | 8GB | 1TB | 2,699 | 2,969 | 270 | 742/495/371/247 |
 
 Then: check every thumbnail (photo size, contrast), save, rename file to "UAE – Brand New Windows Laptop – 2026-11-24 – v1", add Designs-tab row + Log row via bridge, show owner.
+
+## Build done 2026-11-24
+- Pages 2–11 built in DAHb1YGoLSM, all 11 pages saved, file renamed "UAE – Brand New Windows Laptop – 2026-11-24 – v1".
+- Photos: old-design images had white backgrounds → background removed (IDs in memory/images-uae.md); frame size/crop kept from the old design.
+- Page 11 title shrunk to 52 px to fit 2 lines.
+- Designs-tab row + Log row sent via bridge. Not exported (JPG) and not scheduled — awaiting owner check.
+
+## Price card (approved 2026-11-24, on all 11 pages)
+- White card: top 634, left 40, 1000×100, corner 26, border #1D4ED8 3 px.
+- Struck price: top 662 / left 72. SAVE pill: top 656 / left 304 (text top 666).
+- Blue cash block #1D4ED8: 436×80 at top 644 / left 594. "CASH PRICE" 30 px bold white at top 666 / left 620; "AED " top 662 / left 776; price number top 649 / left 844.
+- Layer order (front): card → bar → label → AED → price → struck → pill → SAVE text.
