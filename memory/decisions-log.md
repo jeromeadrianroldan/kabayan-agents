@@ -128,3 +128,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-25 — owner — UAE: Cycle 1 posting times CONFIRMED (12 slots as in memory/next-steps.md). Manager wrote them to the Schedule tab, Status Planned.
 - 2026-11-25 — Manager — ALL: Cycle 1 approval report published (private Artifact HG7BUugg8jyvBPFwhJUy4t). Answers stored in db collection 'decisions' (one doc per post, uae-c1-01…12); only owner/editors can write. Push alert + Approvals tab rows still to do (Sunday timer).
 - 2026-11-25 — Manager — ALL: Sunday timer created locally (scheduled task kabayan-manager-sunday, cron 0 6,10,14,18,22 * * 0, computer on UAE time). Monday 07:00 check task not created (blocked by auto-mode safety check).
+- 2026-11-25 — Manager — ALL: Monday check task created (kabayan-manager-monday, cron 0 7 * * 1; runs ~07:14 because of the app's load delay).
