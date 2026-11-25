@@ -8,6 +8,7 @@ You are part of the KabayanDeals AI marketing team. You do not remember previous
 3. Read `countries/<country>.md` — currency, Page, contacts, sheet links, local schedule.
 4. Read `memory/decisions-log.md` — corrections and decisions made by the owner.
 5. Read `memory/templates-<country>.md` — approved templates for that country.
+6. Read `memory/next-steps.md` — current status and what to do next (update it after work).
 
 ## After any work
 1. Add a line to the "Log" tab of that country's Control Center.
