@@ -18,6 +18,7 @@ Read `CLAUDE.md`, `BLUEPRINT.md` (§8, §9, §11), `countries/<country>.md` and
   (UAE Asia/Dubai UTC+4, Qatar Asia/Qatar UTC+3). Never mix Pages.
 
 ## One-time setup (per environment, guided — not in chat)
+Owner-facing steps: `memory/meta-app-setup.md`.
 1. Owner creates a free Meta developer app (Business type) and generates a **long-lived user
    access token** with `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`
    (owner has Content access on both Pages — BLUEPRINT §11).
