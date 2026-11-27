@@ -28,3 +28,8 @@ Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, f
 - **Scheduling on Facebook:** cloud environment **kabayan-agents** (holds the Meta token, valid to 24 Jan 2027).
   A local session has no Facebook key — run the Scheduler in a cloud session on that environment, or set up a key locally.
 - **Canva / Google Drive:** connect them in the Claude desktop app if working on designs/sheets locally.
+
+
+## 2026-11-27 — UAE existing-design reuse (new owner price sheet)
+Tabs built in Control Center – UAE for all 13 categories (iPhone 17, iPads, Apple Watch, MacBook, Preloved iPhones, POCO, Honor, Redmi, Oppo, Realme, Infinix, Vivo, Speakers & Headphones). Open: Speakers/Headphones structure uses struck = cash×1.10 (owner). Researcher specs still empty for all but iPhone 17.
+iPhone 17: old design copied + fixed + Checker PASS (DAHcFz1NWew). NEXT: caption (Copywriter), JPG export, owner approval; then repeat Fix→Check for the other 12 categories (old Canva files listed in templates-uae.md).
