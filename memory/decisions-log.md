@@ -136,3 +136,6 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-27 — owner — UAE: iPhone 17 designs show origin (UAE/India/Japan Version) and SIM type (E-SIM Only / 1 eSIM + 1 Physical SIM). "17E" = iPhone 17e. Same model with different origin = separate products.
 - 2026-11-27 — owner — UAE: Speaker rows with similar names (e.g. Partybox Stage 320 vs 320 Black) are different products. Prices not ending in 9 → ...99 below (confirmed again). Redmi and Xiaomi = one category (Redmi file); Poco and Infinix are separate brands. Fixer may suggest clear names for vague Apple Watch / iPad rows (owner approves).
 - 2026-11-27 — Fixer — UAE: Stage 1: tab 'Brand New iPhone 17' (27 raw rows → 18 products, UAE-BN-IP17-001..018) sent via bridge (UAE_20261127-1200_iphone17-tab.txt). Question #26: 'iPhone Air' name.
+- 2026-11-27 — owner — UAE: ALL Preloved iPhones are Installment = Yes for now (owner still checking which others can be installment).
+- 2026-11-27 — owner — UAE: Display name "Apple iPhone 17 Air" (owner's choice, not Apple's "iPhone Air").
+- 2026-11-27 — Fixer — UAE: Stage 2 sent via bridge (UAE_20261127-1300_apple-tabs.txt): tabs Brand New iPads (7), Brand New Apple Watch (7), Brand New MacBook (7), Preloved iPhones (44 from 46 raw rows) + iPhone 17 Air rename. Fixer Report #27–30 (suggested names; preloved ...50 prices round down by up to 51).
