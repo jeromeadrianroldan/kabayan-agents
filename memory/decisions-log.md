@@ -143,3 +143,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-27 — owner — UAE: Approved suggested names: iPad (A16) 11-inch Wi-Fi ("MIX" = mixed colours); Apple Watch names (GREY = Space Gray, TDRA 46mm = GPS only); "Apple MacBook Neo".
 - 2026-11-27 — owner — UAE: MacBook Neo shows NO version (no TDRA / India Version on designs).
 - 2026-11-27 — Fixer — UAE: Answers applied via bridge (UAE_20261127-1400_apple-answers.txt): Preloved 550/650/750/850/1050 → -1; Watch 1650 → 1649; Neo version cleared; Apple flags cleared.
+- 2026-11-27 — Fixer — UAE: Stage 3 sent via bridge (UAE_20261127-1500_android-tabs.txt): tabs Brand New POCO (7), Honor (11), Redmi (15, incl. Xiaomi 15T/17T + Pad 2), Oppo (14), Realme (4), Infinix (5), Vivo (8) = 64 products. Vivo 1148/1748/2748 → 1099/1699/2699. Fixer Report #31–33 (POCO "GL", Oppo A6c/x, Vivo FE names). Apple stage 2 + owner answers confirmed applied. Branch pushed to GitHub (owner said so).
