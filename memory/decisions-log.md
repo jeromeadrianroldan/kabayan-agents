@@ -139,3 +139,7 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-27 — owner — UAE: ALL Preloved iPhones are Installment = Yes for now (owner still checking which others can be installment).
 - 2026-11-27 — owner — UAE: Display name "Apple iPhone 17 Air" (owner's choice, not Apple's "iPhone Air").
 - 2026-11-27 — Fixer — UAE: Stage 2 sent via bridge (UAE_20261127-1300_apple-tabs.txt): tabs Brand New iPads (7), Brand New Apple Watch (7), Brand New MacBook (7), Preloved iPhones (44 from 46 raw rows) + iPhone 17 Air rename. Fixer Report #27–30 (suggested names; preloved ...50 prices round down by up to 51).
+- 2026-11-27 — owner — ALL: Prices ending in 50 → decrease by 1 (550 → 549), not down to ...99. (Round numbers like 2,800 / 2,500 still go to ...99 just below.)
+- 2026-11-27 — owner — UAE: Approved suggested names: iPad (A16) 11-inch Wi-Fi ("MIX" = mixed colours); Apple Watch names (GREY = Space Gray, TDRA 46mm = GPS only); "Apple MacBook Neo".
+- 2026-11-27 — owner — UAE: MacBook Neo shows NO version (no TDRA / India Version on designs).
+- 2026-11-27 — Fixer — UAE: Answers applied via bridge (UAE_20261127-1400_apple-answers.txt): Preloved 550/650/750/850/1050 → -1; Watch 1650 → 1649; Neo version cleared; Apple flags cleared.
