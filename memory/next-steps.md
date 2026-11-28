@@ -34,3 +34,10 @@ Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, f
 Owner approved design + caption + times. Group B, Schedule rows uae-c1-13…18 (Approved):
 Tue 1 Dec 12:00 P1 · Thu 3 Dec 19:30 P2 · Sat 5 Dec 14:00 P1 · Tue 8 Dec 20:00 P2 · Thu 10 Dec 11:30 P1 · Sat 12 Dec 15:00 P2.
 NEXT: cloud Scheduler schedules these 6 too (pages 1–8 / 9–16 of DAHbq5LapKE) and writes Meta post IDs back.
+
+## 2026-11-27 — UAE existing-design reuse (new owner price sheet)
+Tabs built in Control Center – UAE for all 13 categories (iPhone 17, iPads, Apple Watch, MacBook, Preloved iPhones, POCO, Honor, Redmi, Oppo, Realme, Infinix, Vivo, Speakers & Headphones). Open: Speakers/Headphones structure uses struck = cash×1.10 (owner). Researcher specs still empty for all but iPhone 17.
+iPhone 17: old design copied + fixed + Checker PASS (DAHcFz1NWew). NEXT: caption (Copywriter), JPG export, owner approval; then repeat Fix→Check for the other 12 categories (old Canva files listed in templates-uae.md).
+Preloved iPhones: old design copied + fixed + Checker PASS (DAHcGVknHQ8, 44 products). Open for owner: keep or remove the 'FREE iPhone Case / Tempered Glass' promo (not in sheet).
+Owner 2026-11-27: NO captions until ALL categories are fixed (one caption per category at the end). NEXT: Fix→Check for iPads (DAHSjuHFQ9o), Apple Watch (DAHUZYWeXlk), MacBook (DAHRtNsfOC8), POCO (DAHR5gR6OhA), Honor (DAHRo8GqM50), Redmi (DAHVpXbkV3E), Oppo (DAHSFvtLrFk), Realme (DAHVn1WPymQ), Infinix (DAHRiJQMtQc), Vivo (DAHVoVJjIrw), Speakers (DAHVYiJ_evo); Researcher specs for all except iPhone 17; then captions, JPG export, owner approval.
+iPads: old design copied + fixed (DAHcGVqB_74, 7 pages), Checker pending. NEXT: Apple Watch (DAHUZYWeXlk).
