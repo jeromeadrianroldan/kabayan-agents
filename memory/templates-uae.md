@@ -42,6 +42,9 @@
 | HP OmniBook 3 14 (14-hz0015dx) | HP OmniBook 3 14 |
 | HP Laptop 15 (15-fd0183wm) | HP Laptop 15 |
 | HP Laptop AI 15 (15-fd2050wm) | HP Laptop AI 15 |
+| Apple Watch Series 11 42mm | Apple Watch 11 - 42mm (owner, 2026-11-28) |
+| Apple Watch Series 11 46mm (+ GPS / Cellular / TDRA / colour) | Apple Watch 11 - 46mm … (owner, 2026-11-28; "Series" may be dropped) |
+| Apple Watch Ultra 3 49mm | Apple Watch Ultra 3 - 49mm (2026-11-28) |
 Rule: model codes in brackets / series codes may be dropped to fit the title (2 lines). Brand + model family must stay. New short forms still need owner OK.
 
 ### Windows Laptop fit rules (2026-11-24)
