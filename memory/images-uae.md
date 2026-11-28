@@ -59,3 +59,5 @@ All IDs above are background-removed (transparent) versions, made 2026-11-22 —
 | MacBook Pro Touch Bar (13", silver) | Silver | MAHbq_pkjCc | DAHTN01MHpc p17 | cut-out of MAHTXDR0yk8 (top view) |
 
 Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pages 2–17) — cut out and record here when used.
+
+| iPad (A16) 11-inch | Pink | MAHcL0qA8cI | Apple Newsroom press image (10th-gen pink 2up, same body), bg removed 2026-11-28 | used in DAHcGVqB_74 p1 |
