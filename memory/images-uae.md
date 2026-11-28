@@ -61,3 +61,5 @@ All IDs above are background-removed (transparent) versions, made 2026-11-22 —
 Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pages 2–17) — cut out and record here when used.
 
 | iPad (A16) 11-inch | Pink | MAHcL0qA8cI | Apple Newsroom press image (10th-gen pink 2up, same body), bg removed 2026-11-28 | used in DAHcGVqB_74 p1 |
+| POCO F8 Pro (blue, front+back) | Canva MAHcMa4lICU (bg removed; original MAHcMY7zCeo) | mi.com/ae-en POCO F8 Pro buy page, official render | 2026-11-28 |
+| POCO F8 Ultra (Denim Blue, front+back) | Canva MAHcMeSHq-o (bg removed; original MAHcMQ6OyAs) | mi.com/my POCO F8 Ultra buy page, official render | 2026-11-28 |
