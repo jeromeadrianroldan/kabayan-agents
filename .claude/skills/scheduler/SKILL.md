@@ -44,7 +44,9 @@ Graph API version: **v27.0** (seen in Graph API Explorer, 2026-11-25). Update he
 ## Schedule one album post
 1. Photos: for each image of the post (in page order; parts per BLUEPRINT §8.4 — up to ~25 images when a big category is split in 3) — Canva `export-design` JPG of that page,
    then `POST /<page-id>/photos` with `url=<jpg url>`, `published=false`, `temporary=true`
-   → photo IDs.
+   → photo IDs. Canva export links expire after a few hours — export right before scheduling (re-export if a run is
+   resumed later). Meta fetches the URL itself (the cloud container cannot download from Canva). Use `curl -g`
+   when Graph field expansions contain `{}`.
 2. Post: `POST /<page-id>/feed` with `message=<caption>`, `attached_media[i]={"media_fbid":"<id>"}`,
    `published=false`, `scheduled_publish_time=<unix time of the slot in the country's time zone>`.
    Slot must be ≥ 10 minutes ahead (and within Meta's maximum, ~30 days).

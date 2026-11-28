@@ -1,13 +1,22 @@
 # Where we are / next steps (handoff)
 
+<<<<<<< HEAD
 Last updated: 2026-11-26 (local session — Manager). Read this after `CLAUDE.md`, `BLUEPRINT.md` and the decisions log.
+=======
+Last updated: 2026-11-26 (cloud session — Scheduler). Read this after `CLAUDE.md`, `BLUEPRINT.md` and the decisions log.
+>>>>>>> origin/claude/trusting-brown-iaaz52
 
 ## Status — UAE cycle 1 (Mon 30 Nov – Sat 12 Dec 2026)
 | Category | Canva file | Pages / posts | Checker | Caption | JPG export |
 |---|---|---|---|---|---|
+<<<<<<< HEAD
 | Brand New Samsung Android Phone | DAHbov9Lxwk | 49 → 3 posts (17+16+16) | ✅ PASS 2026-11-25 | ✅ approved | ⏳ not yet |
 | Brand New Windows Laptop | DAHb1YGoLSM | 11 → 1 post | ✅ PASS 2026-11-25 | ✅ approved | ⏳ not yet |
 | Preloved MacBook | DAHbq5LapKE | 16 → 2 posts (8+8) | ✅ PASS 2026-11-26 | ✅ approved 2026-11-26 | ⏳ not yet |
+=======
+| Brand New Samsung Android Phone | DAHbov9Lxwk | 49 → 3 posts (17+16+16) | ✅ PASS 2026-11-25 | ✅ approved | ✅ exported + scheduled 2026-11-26 |
+| Brand New Windows Laptop | DAHb1YGoLSM | 11 → 1 post | ✅ PASS 2026-11-25 | ✅ approved | ✅ exported + scheduled 2026-11-26 |
+>>>>>>> origin/claude/trusting-brown-iaaz52
 Approved captions: `memory/templates-uae.md` → Caption templates. Qatar: no designs yet → cycle 1 is UAE only.
 
 ## Plan cycle 1 — times CONFIRMED by owner 2026-11-25
@@ -22,7 +31,8 @@ Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, f
 2. ✅ Approval report page built 2026-11-25: https://claude.ai/artifact/HG7BUugg8jyvBPFwhJUy4t (private). Answers in its db collection `decisions`, doc ids `uae-c1-01` … `uae-c1-12` (fields answer approve/edit/reject, comment, at). Read with ArtifactData; write Approvals tab + Schedule Status from them. Thumbnails: Laptop all 11 pages, Samsung first 4 pages of each part.
 3. ✅ Timer set 2026-11-25 on the owner's computer (Claude desktop app, task `kabayan-manager-sunday`): Sundays 06:00 prep · 10:00 report link + phone alert · 14:00/18:00/22:00 read answers. Runs only while the app is open (missed runs start on next launch). Plus `kabayan-manager-monday`: Mondays ~07:00 (app adds a small delay, e.g. 07:14) — on cycle start days records late answers and alerts the owner to start the cloud Scheduler.
 4. ✅ Owner APPROVED all 12 cycle-1 posts on the report page (2026-11-25 21:57 UAE). Schedule tab rebuilt with an `ID` column (uae-c1-01…12), Status `Approved`; old tab kept as "Schedule old 2026-11-25" (owner may delete it). Approvals tab filled.
-5. **NEXT: Scheduler in a cloud session (kabayan-agents environment)** — check other people's scheduled posts (≥ 30 min), export JPGs fresh, schedule the 12 Approved rows on the UAE Page, write Meta post ID + Status `Scheduled` back by ID. Must be done before Mon 30 Nov 20:00 UAE.
+5. ✅ 2026-11-26 cloud Scheduler: all 12 UAE cycle-1 posts SCHEDULED (Meta post IDs in the Schedule tab, Status `Scheduled`). No clashes (no other scheduled posts on the UAE Page). Owner checked uae-c1-01 in the Planner.
+6. **NEXT:** after each post goes live, Status → `Posted` (Manager/Scheduler). Next cycle (cycle 2, from Mon 14 Dec): approval report Sun 13 Dec 10:00. Any mid-cycle price change → BLUEPRINT §10.3 (delete + re-schedule in the same slot, record old + new IDs).
 
 ## Where things run
 - **Rule/skill edits:** owner's local computer (Claude desktop app) → push to GitHub when owner says.
