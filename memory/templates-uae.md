@@ -2,6 +2,7 @@
 
 | Category | Template name | Canva link | Theme | Approved on |
 |---|---|---|---|---|
+| Preloved MacBook | UAE – Preloved MacBook – MASTER TEMPLATE v1 | design DAHbqhLv6wY (approved sample = master; the copy DAHbqzwzkac went missing in Canva 2026-11-23) — no brand template; build by copying pages | General, light lavender | 2026-11-22 |
 | Brand New Samsung Android Phone | UAE – Brand New Samsung Android Phone – MASTER TEMPLATE v1 | design DAHbosuD1uM · brand template EAHbompCr2M (autofill fields: name, subtitle, cash_price, installment_price, save, specs, m4, m6, m8, m12, phone_image) | General, light | 2026-11-22 |
 
 ### Built category files
@@ -10,7 +11,7 @@
 |---|---|---|---|---|
 | Brand New Samsung Android Phone | UAE – Brand New Samsung Android Phone – 2026-11-22 – v1 | DAHbov9Lxwk | 49 (sheet order 001–049) | 2026-11-22 |
 | Brand New Windows Laptop | UAE – Brand New Windows Laptop – 2026-11-24 – v1 | DAHb1YGoLSM | 11 (sheet order 001–011) | 2026-11-24 |
-| Preloved MacBook | UAE – Preloved MacBook – 2026-11-22 – v1 | DAHbq5LapKE | 16 (sheet order 001–016) | 2026-11-22 (owner approved 2026-11-26) |
+| Preloved MacBook | UAE – Preloved MacBook – 2026-11-22 – v1 | DAHbq5LapKE | 16 (MAC-001 to 016, sheet order) — complete | 2026-11-23 (owner approved 2026-11-26) |
 | Brand New Samsung Android Phone | 📱𝗕𝗿𝗮𝗻𝗱 𝗡𝗲𝘄 𝗦𝗮𝗺𝘀𝘂𝗻𝗴 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 𝗣𝗵𝗼𝗻𝗲📱<br>🔥 Galaxy upgrade na, kabayan! Save up to 9%<br>🟢 Pay with 𝗧𝗔𝗕𝗕𝗬 or 𝗧𝗔𝗠𝗔𝗥𝗔 — 4, 6, 8 or 12 months<br>🟢 0% Down Payment<br>🟢 Tabby Card accepted din!<br>✅ Brand New · With Warranty<br>📍 Limited stocks lang — order na bago maubos!<br>📍 M01 Hadi Plaza Building, Al Rigga (same building of WestZone)<br>🎯 WhatsApp us to order 👉 https://wa.me/971564382017<br>#KabayanDeals #KabayanDealsUAE #DubaiDeals #SamsungUAE | 2026-11-25 |
 
 ### Autofill fit rules (Samsung template)
@@ -18,6 +19,15 @@
 - Subtitle ≤ 51 chars fits at 34px; 53 chars → 32px; 69 chars → 25px.
 - Specs line ≤ 18 chars; write "SD 8 ELITE GEN 5" for Snapdragon 8 Elite Gen 5 (line height can't go above 2.5, so the font can't shrink without breaking icon alignment).
 - Use background-removed photos (memory/images-uae.md).
+
+### Preloved MacBook fit rules
+- Title ≤ 30 chars at 56px; longer → 56×30/len (33 chars = 50px, 36 = 46px).
+- Spec line ≤ 75 chars at 26px; longer → 26×75/len (min ~21px; shorten "SSD Storage" → "SSD" first).
+- Laptop: measure the cut-out's transparent outline; centre x=540, bottom y≈855–870 (on the podium top). Shadow stays BEHIND the laptop.
+  - Top-view laptops (keyboard visible): 460 wide × ~430 high (owner kept these).
+  - Front-view laptops (Air, screen facing): **630–720 wide × ~400 high**, top ≈445–475 (owner resized them to this on 2026-11-23 — 480 wide was TOO SMALL).
+  - The laptop may run a little under the price card on the left (owner OK with a small overlap) — but the card must never cover the screen's main area, and nothing may cover the product heavily.
+- Space Gray text → use a Space Gray photo (Air 2020 uses the Air 2018 gray photo MAHbq6iEMHY).
 
 ### Product photo sizing rule (owner, 2026-11-22)
 - Always show the WHOLE product. Never crop into the phone/fold itself.
@@ -40,6 +50,12 @@ Rule: model codes in brackets / series codes may be dropped to fit the title (2 
 - Title box 448 px wide at 65 px fits 2 lines (~22 chars). Longer names ("Dell Inspiron 14 5440 – Ice Blue") → 52 px.
 - Duplicating a page: `merge-designs` insert_pages with the same page number repeated (one operation per request), then edit each copy.
 - Photos from old owner designs have white backgrounds → run Canva `remove-background` before using them on this light template.
+
+### Samples waiting for approval
+
+| Category | Sample | ID | Theme | Spec |
+|---|---|---|---|---|
+| Preloved MacBook (rejected) | v1 dark | DAHbqtaNVQQ | dark | rejected 2026-11-22 — owner prefers light + old layout |
 
 ## Theme kits
 
@@ -66,6 +82,7 @@ Rule: model codes in brackets / series codes may be dropped to fit the title (2 
 | Brand New Samsung (price list) | Brand New Samsung  Pricelist | DAHRs9Mpyf0 | 3 |
 | Preloved Samsung | Preloved Samsung Android | DAHSpsmvBU0 | 33 |
 | Brand New iPhone (price list) | Brand New iPhone Pricelist | DAHTvsB7DWk | 1 |
+| Preloved MacBook | Preloved Macbook | DAHTN01MHpc | 17 |
 
 Country of each still to be confirmed by the owner (assumed UAE unless the title says Qatar).
 

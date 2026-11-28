@@ -171,3 +171,25 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-11-26 — Scheduler — UAE: uae-c1-01 (Samsung 1/3, 17 photos, Mon 30 Nov 20:00 GST) scheduled = 117354351239576_1206545578999221. Verified: 17 photos, caption identical to the Schedule row. Waiting for owner to confirm in Planner before the other 11.
 - 2026-11-26 — owner — UAE: uae-c1-01 confirmed in the Planner ("looks good") → go for the other 11.
 - 2026-11-26 — Scheduler — UAE: All 12 cycle-1 posts scheduled on Kabayan Deals UAE (Samsung 17/16/16 photos, Laptop 11 photos each) and verified via scheduled_posts: times GST correct, photo counts match, captions identical to the Schedule rows. Meta post IDs + Status Scheduled written via bridge (UAE_20261126-1500_schedule-c1-01, UAE_20261126-1700_schedule-c1-02to12). Only our 12 posts are scheduled on the Page.
+- 2026-11-22 — owner — UAE: New raw tab "Preloved MacBook / Installment" → Installment = Yes for all MacBooks.
+- 2026-11-22 — owner — UAE: Preloved MacBook design brief: dark, premium Apple look; follow the old Preloved MacBook design (DAHTN01MHpc) plus price card, specs card, 4/6/8/12 boxes, tabby/tamara, footer; emphasise PRE-LOVED badge, Save X AED, 0% down payment. Owner approves only after the Designer's sample is done.
+- 2026-11-22 — Fixer — UAE: Preloved MacBook tab created (17 raw rows → 16 products; identical Air Retina 2020 rows merged; 2,100 → 2,099). Questions P1–P8 in Fixer Report.
+- 2026-11-22 — Designer — UAE: Preloved MacBook sample v1 saved in Canva DAHbqtaNVQQ (awaiting approval). Struck price = installment price pending owner answer P1.
+- 2026-11-22 — owner — UAE: Preloved MacBook dark sample v1 REJECTED. Owner prefers LIGHT theme; price, specs and installment placement must follow the last Preloved MacBook template (DAHTN01MHpc) with small enhancements.
+- 2026-11-22 — owner — ALL: The product must sit right ON the podium. If it can't sit properly, don't put a podium in the design.
+- 2026-11-22 — Designer — UAE: Preloved MacBook sample v2 (light) saved in Canva DAHbqhLv6wY, awaiting approval.
+- 2026-11-22 — owner — UAE: Preloved MacBook — price goes on the SIDE in a price card (CASH PRICE / price / struck installment / SAVE pill), same as Brand New Samsung. Applied in the same file DAHbqhLv6wY.
+- 2026-11-22 — owner — UAE: Preloved MacBook — enhance tabby/tamara header → white pill with bigger logos, "0% DOWNPAYMENT" + "PAY IN 4, 6, 8 OR 12 MONTHS". Same file DAHbqhLv6wY.
+- 2026-11-22 — owner — ALL: Product shadow must be BEHIND the product, never drawn on top of it. Check layer order after adding shapes.
+- 2026-11-22 — owner — UAE: Preloved MacBook header pill — no empty space after the text; pill fits its content (right-aligned to the margin).
+- 2026-11-22 — owner — UAE: Preloved MacBook template APPROVED (master DAHbqzwzkac).
+- 2026-11-22 — owner — UAE: Preloved + Installment categories: struck price = installment price (cash × 1.10) + "Save X AED" — approved (Fixer Report P1). Applies to Preloved categories that have installments.
+- 2026-11-23 — Designer — UAE: 10 Preloved MacBook posts built in DAHbq5LapKE. MAC-001–005 and 015 held until owner answers P2–P7.
+- 2026-11-23 — owner — UAE: "Go with recommendations" for Preloved MacBook: MACBOOK AIR MINI = Apple MacBook Air 11" (i5 5th Gen, 4GB/128GB from old post); Air 2015/2017 use Apple wording "Intel HD Graphics 6000" + "macOS Mojave"; identical Air Retina 2020 rows stay merged; Pro Touch Bar i7 posted without year/size.
+- 2026-11-23 — owner — UAE: Air 2013/2014 → base 4GB/128GB + 4th Gen i5, screen size from supplier (pending). Air M1 2020 → 256GB once supplier confirms (pending).
+- 2026-11-23 — Designer — UAE: Air 11", Air 2015, Air 13" 2017 added to DAHbq5LapKE (13 posts). Owner's old Air Mini post used an M1 Air photo; replaced with the real 11" Air photo.
+- 2026-11-23 — owner — ALL: Researcher may read our own Facebook Page posts (via the Meta Graph API Page key) to fill spec gaps. Official specs win on conflict; prices always from the sheet.
+- 2026-11-23 — owner — ALL: No Meta developer app (owner has no access, boss declined). Researcher uses old Canva designs + owner-sent Facebook screenshots/captions instead. Scheduler's Graph API plan is blocked — needs a new plan.
+- 2026-11-23 — owner — UAE: Air 2013 and Air 2014 are 13" (4GB/128GB; 2013 ships with macOS High Sierra per old FB post). Air M1 2020 is 256GB. Freebies/MS Office/"Openline" from old posts not shown (not in sheet).
+- 2026-11-23 — Designer — UAE: Preloved MacBook complete — 16 posts in DAHbq5LapKE. Master copy DAHbqzwzkac missing in Canva; approved sample DAHbqhLv6wY is the master now.
+- 2026-11-23 — owner — ALL: Products must be BIG. The owner had to resize the front-view MacBook Airs (480 wide was too small) to ~630–720 wide × ~400 high. A side card (e.g. price card) may cover the product's edge a little, but never cover it heavily. Designer must size like this from the start.
