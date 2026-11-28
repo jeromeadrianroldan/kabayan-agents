@@ -46,7 +46,8 @@ Read `CLAUDE.md`, `BLUEPRINT.md` (§4, §6, §7.1, §14), `countries/<country>.m
 - Prices not ending in 9 (e.g. 3,200) → change to the ...99 just below (3,199) and log it.
 - Display name always includes the brand: "Samsung Galaxy S26 Ultra".
   The Fold 8 Ultra is **"Samsung Galaxy Fold 8 Ultra"** (owner's name).
-- Warranty text: **"With Warranty"** (no duration).
+- Warranty text: **"With Warranty"** (no duration). For Brand New units this applies to captions
+  and designs — add a duration only when the owner states it for that product/category.
 - Merge colour variants that have the same price.
 
 ## Sheet bridge protocol (in-place edits)
