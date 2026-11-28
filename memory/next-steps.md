@@ -1,22 +1,13 @@
 # Where we are / next steps (handoff)
 
-<<<<<<< HEAD
-Last updated: 2026-11-26 (local session — Manager). Read this after `CLAUDE.md`, `BLUEPRINT.md` and the decisions log.
-=======
-Last updated: 2026-11-26 (cloud session — Scheduler). Read this after `CLAUDE.md`, `BLUEPRINT.md` and the decisions log.
->>>>>>> origin/claude/trusting-brown-iaaz52
+Last updated: 2026-11-28 (local session — merged all claude/* branches into main). Read this after `CLAUDE.md`, `BLUEPRINT.md` and the decisions log.
 
 ## Status — UAE cycle 1 (Mon 30 Nov – Sat 12 Dec 2026)
 | Category | Canva file | Pages / posts | Checker | Caption | JPG export |
 |---|---|---|---|---|---|
-<<<<<<< HEAD
-| Brand New Samsung Android Phone | DAHbov9Lxwk | 49 → 3 posts (17+16+16) | ✅ PASS 2026-11-25 | ✅ approved | ⏳ not yet |
-| Brand New Windows Laptop | DAHb1YGoLSM | 11 → 1 post | ✅ PASS 2026-11-25 | ✅ approved | ⏳ not yet |
-| Preloved MacBook | DAHbq5LapKE | 16 → 2 posts (8+8) | ✅ PASS 2026-11-26 | ✅ approved 2026-11-26 | ⏳ not yet |
-=======
 | Brand New Samsung Android Phone | DAHbov9Lxwk | 49 → 3 posts (17+16+16) | ✅ PASS 2026-11-25 | ✅ approved | ✅ exported + scheduled 2026-11-26 |
 | Brand New Windows Laptop | DAHb1YGoLSM | 11 → 1 post | ✅ PASS 2026-11-25 | ✅ approved | ✅ exported + scheduled 2026-11-26 |
->>>>>>> origin/claude/trusting-brown-iaaz52
+| Preloved MacBook | DAHbq5LapKE | 16 → 2 posts (8+8) | ✅ PASS 2026-11-26 | ✅ approved 2026-11-26 | ✅ exported + scheduled 2026-11-26 |
 Approved captions: `memory/templates-uae.md` → Caption templates. Qatar: no designs yet → cycle 1 is UAE only.
 
 ## Plan cycle 1 — times CONFIRMED by owner 2026-11-25
@@ -43,7 +34,7 @@ Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, f
 ## Added 2026-11-26 — Preloved MacBook in cycle 1
 Owner approved design + caption + times. Group B, Schedule rows uae-c1-13…18 (Approved):
 Tue 1 Dec 12:00 P1 · Thu 3 Dec 19:30 P2 · Sat 5 Dec 14:00 P1 · Tue 8 Dec 20:00 P2 · Thu 10 Dec 11:30 P1 · Sat 12 Dec 15:00 P2.
-NEXT: cloud Scheduler schedules these 6 too (pages 1–8 / 9–16 of DAHbq5LapKE) and writes Meta post IDs back.
+✅ 2026-11-26 cloud Scheduler: all 6 scheduled (pages 1–8 / 9–16 of DAHbq5LapKE), Meta post IDs written to the Schedule tab (see decisions log). The UAE Page now has 18 scheduled cycle-1 posts.
 
 ## 2026-11-27 — UAE existing-design reuse (new owner price sheet)
 Tabs built in Control Center – UAE for all 13 categories (iPhone 17, iPads, Apple Watch, MacBook, Preloved iPhones, POCO, Honor, Redmi, Oppo, Realme, Infinix, Vivo, Speakers & Headphones). Open: Speakers/Headphones structure uses struck = cash×1.10 (owner). Researcher specs still empty for all but iPhone 17.
