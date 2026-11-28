@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | Brand New Samsung Android Phone | UAE – Brand New Samsung Android Phone – 2026-11-22 – v1 | DAHbov9Lxwk | 49 (sheet order 001–049) | 2026-11-22 |
 | Brand New Windows Laptop | UAE – Brand New Windows Laptop – 2026-11-24 – v1 | DAHb1YGoLSM | 11 (sheet order 001–011) | 2026-11-24 |
+| Preloved MacBook | UAE – Preloved MacBook – 2026-11-22 – v1 | DAHbq5LapKE | 16 (sheet order 001–016) | 2026-11-22 (owner approved 2026-11-26) |
 | Brand New Samsung Android Phone | 📱𝗕𝗿𝗮𝗻𝗱 𝗡𝗲𝘄 𝗦𝗮𝗺𝘀𝘂𝗻𝗴 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 𝗣𝗵𝗼𝗻𝗲📱<br>🔥 Galaxy upgrade na, kabayan! Save up to 9%<br>🟢 Pay with 𝗧𝗔𝗕𝗕𝗬 or 𝗧𝗔𝗠𝗔𝗥𝗔 — 4, 6, 8 or 12 months<br>🟢 0% Down Payment<br>🟢 Tabby Card accepted din!<br>✅ Brand New · With Warranty<br>📍 Limited stocks lang — order na bago maubos!<br>📍 M01 Hadi Plaza Building, Al Rigga (same building of WestZone)<br>🎯 WhatsApp us to order 👉 https://wa.me/971564382017<br>#KabayanDeals #KabayanDealsUAE #DubaiDeals #SamsungUAE | 2026-11-25 |
 
 ### Autofill fit rules (Samsung template)
@@ -73,5 +74,6 @@ Country of each still to be confirmed by the owner (assumed UAE unless the title
 | Category | Caption / hook | Approved on |
 |---|---|---|
 | Brand New Windows Laptop | 💻𝗕𝗿𝗮𝗻𝗱 𝗡𝗲𝘄 𝗪𝗶𝗻𝗱𝗼𝘄𝘀 𝗟𝗮𝗽𝘁𝗼𝗽💻<br>🔥 Back to work & study na, kabayan! Save up to 9%<br>🟢 Pay with 𝗧𝗔𝗕𝗕𝗬 or 𝗧𝗔𝗠𝗔𝗥𝗔 — 4, 6, 8 or 12 months<br>🟢 0% Down Payment<br>🟢 Tabby Card accepted din!<br>✅ Brand New · With Warranty<br>📍 Limited stocks lang — order na bago maubos!<br>📍 M01 Hadi Plaza Building, Al Rigga (same building of WestZone)<br>🎯 WhatsApp us to order 👉 https://wa.me/971564382017<br>#KabayanDeals #KabayanDealsUAE #DubaiDeals #WindowsLaptopUAE | 2026-11-25 |
+| Preloved MacBook | 💻𝗣𝗿𝗲𝗹𝗼𝘃𝗲𝗱 𝗠𝗮𝗰𝗕𝗼𝗼𝗸💻<br>🔥 MacBook na abot-kaya, kabayan! Save up to 9%<br>🟢 Pay with 𝗧𝗔𝗕𝗕𝗬 or 𝗧𝗔𝗠𝗔𝗥𝗔 — 4, 6, 8 or 12 months<br>🟢 0% Down Payment<br>🟢 Tabby Card accepted din!<br>✅ Preloved · With Warranty<br>📍 Limited stocks lang — order na bago maubos!<br>📍 M01 Hadi Plaza Building, Al Rigga (same building of WestZone)<br>🎯 WhatsApp us to order 👉 https://wa.me/971564382017<br>#KabayanDeals #KabayanDealsUAE #DubaiDeals #MacBookUAE | 2026-11-26 |
 
 Draft shape: `.claude/skills/copywriter/SKILL.md`. Add rows only after the owner approves a caption.

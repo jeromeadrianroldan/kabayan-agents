@@ -1,12 +1,13 @@
 # Where we are / next steps (handoff)
 
-Last updated: 2026-11-25 (local session — Manager). Read this after `CLAUDE.md`, `BLUEPRINT.md` and the decisions log.
+Last updated: 2026-11-26 (local session — Manager). Read this after `CLAUDE.md`, `BLUEPRINT.md` and the decisions log.
 
 ## Status — UAE cycle 1 (Mon 30 Nov – Sat 12 Dec 2026)
 | Category | Canva file | Pages / posts | Checker | Caption | JPG export |
 |---|---|---|---|---|---|
 | Brand New Samsung Android Phone | DAHbov9Lxwk | 49 → 3 posts (17+16+16) | ✅ PASS 2026-11-25 | ✅ approved | ⏳ not yet |
 | Brand New Windows Laptop | DAHb1YGoLSM | 11 → 1 post | ✅ PASS 2026-11-25 | ✅ approved | ⏳ not yet |
+| Preloved MacBook | DAHbq5LapKE | 16 → 2 posts (8+8) | ✅ PASS 2026-11-26 | ✅ approved 2026-11-26 | ⏳ not yet |
 Approved captions: `memory/templates-uae.md` → Caption templates. Qatar: no designs yet → cycle 1 is UAE only.
 
 ## Plan cycle 1 — times CONFIRMED by owner 2026-11-25
@@ -28,3 +29,8 @@ Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, f
 - **Scheduling on Facebook:** cloud environment **kabayan-agents** (holds the Meta token, valid to 24 Jan 2027).
   A local session has no Facebook key — run the Scheduler in a cloud session on that environment, or set up a key locally.
 - **Canva / Google Drive:** connect them in the Claude desktop app if working on designs/sheets locally.
+
+## Added 2026-11-26 — Preloved MacBook in cycle 1
+Owner approved design + caption + times. Group B, Schedule rows uae-c1-13…18 (Approved):
+Tue 1 Dec 12:00 P1 · Thu 3 Dec 19:30 P2 · Sat 5 Dec 14:00 P1 · Tue 8 Dec 20:00 P2 · Thu 10 Dec 11:30 P1 · Sat 12 Dec 15:00 P2.
+NEXT: cloud Scheduler schedules these 6 too (pages 1–8 / 9–16 of DAHbq5LapKE) and writes Meta post IDs back.
