@@ -42,3 +42,6 @@ iPhone 17: old design copied + fixed + Checker PASS (DAHcFz1NWew). NEXT: caption
 Preloved iPhones: old design copied + fixed + Checker PASS (DAHcGVknHQ8, 44 products). Open for owner: keep or remove the 'FREE iPhone Case / Tempered Glass' promo (not in sheet).
 Owner 2026-11-27: NO captions until ALL categories are fixed (one caption per category at the end). NEXT: Fix→Check for iPads (DAHSjuHFQ9o), Apple Watch (DAHUZYWeXlk), MacBook (DAHRtNsfOC8), POCO (DAHR5gR6OhA), Honor (DAHRo8GqM50), Redmi (DAHVpXbkV3E), Oppo (DAHSFvtLrFk), Realme (DAHVn1WPymQ), Infinix (DAHRiJQMtQc), Vivo (DAHVoVJjIrw), Speakers (DAHVYiJ_evo); Researcher specs for all except iPhone 17; then captions, JPG export, owner approval.
 iPads: old design copied + fixed (DAHcGVqB_74, 7 pages), Checker pending. NEXT: Apple Watch (DAHUZYWeXlk).
+
+## 2026-11-29 — UAE cycle 2 SCHEDULED
+All 96 cycle-2 posts (Mon 14 – Sat 26 Dec, 8/day 08:00–22:00 GST) scheduled on Kabayan Deals UAE by the cloud Scheduler; Meta post IDs in the Schedule tab (Status `Scheduled`). Verified times, photo counts, captions. NEXT: mark `Posted` as they go live; any change → delete + re-schedule in the same slot (record old + new IDs). Next approval report: cycle 3 (from Mon 28 Dec).
