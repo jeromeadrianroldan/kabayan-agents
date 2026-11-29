@@ -45,3 +45,6 @@ iPads: old design copied + fixed (DAHcGVqB_74, 7 pages), Checker pending. NEXT: 
 
 ## 2026-11-29 — UAE cycle 2 SCHEDULED
 All 96 cycle-2 posts (Mon 14 – Sat 26 Dec, 8/day 08:00–22:00 GST) scheduled on Kabayan Deals UAE by the cloud Scheduler; Meta post IDs in the Schedule tab (Status `Scheduled`). Verified times, photo counts, captions. NEXT: mark `Posted` as they go live; any change → delete + re-schedule in the same slot (record old + new IDs). Next approval report: cycle 3 (from Mon 28 Dec).
+
+## 2026-11-29 — UAE cycle 1 extended to all 16 categories
+Owner approved adding the 13 new categories to cycle 1 (Mon 30 Nov – Sat 12 Dec): 78 posts uae-c1-19…96 scheduled, 8 posts/day. All 16 categories now run in cycles 1 and 2; Page has 192 scheduled posts. NEXT: mark `Posted` as posts go live; cycle 3 (from Mon 28 Dec) approval report.
