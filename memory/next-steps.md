@@ -53,7 +53,7 @@ Realme copy (DAHcNmkUzQw, original DAHVn1WPymQ): ✅ Checker PASS 4/4 2026-11-28
 Infinix copy (DAHcOjXVCYk, original DAHRiJQMtQc): ✅ Checker PASS 5/5 2026-11-28 (7 → 5 pages: Smart 20 4/64 + GT 60 Ultra removed, not on sheet; struck = sheet; green "SAVE N AED" circle; "With Warranty" pill; Hot 70 Pro prices fixed; GT 50 Pro title). Not exported, no caption yet. Vivo done (below).
 Vivo copy (DAHcO_qXqEo, original DAHVoVJjIrw): ✅ Checker PASS 8/8 2026-11-28 (9 → 8 pages: Y05 removed; X300 Pro page → X300 FE with official vivo photo; struck = sheet; yellow SAVE pill; TDRA on Y31s/V70 FE). Not exported, no caption yet. Speakers & Headphones done (below).
 Speakers copy (DAHcO2_CppA, original DAHVYiJ_evo): ✅ Checker PASS 22/22 2026-11-28 (25 → 22 pages, sheet order 001–022; struck = cash×1.10, yellow SAVE pill, red With Warranty pill). Open for owner: PartyBox 320 Black page photo may be a Stage 320 box. Not exported, no caption yet.
-ALL 13 UAE categories now fixed + checked. Owner answered all open questions 2026-11-29 (see decisions log): nothing left to change except Oppo p13 photo (owner does it himself); Redmi row 015 left out (supplier error). NEXT: captions (one per category, Copywriter), JPG export, owner approval.
+ALL 13 UAE categories fixed + checked; owner answered all open questions 2026-11-29 (Oppo p13 photo: owner changes it himself; Redmi row 015 left out). ✅ 13 captions APPROVED 2026-11-29 (templates-uae.md, Designs tab). NEXT: JPG export (1080×1080, split big categories into albums), plan times + owner approval report for cycle 2, then Scheduler.
 
 ## 2026-11-29 — report Sunday, cycle 1 (Manager timer)
 - 10:00 run: report page HG7BUugg8jyvBPFwhJUy4t unchanged — 12/12 answers `approve` (25 Nov), no new answers. All 18 UAE cycle-1 posts Approved + Scheduled (incl. 6 Preloved MacBook approved 26 Nov). No 06:00 commit found for today (that run may not have run/committed).
@@ -61,4 +61,4 @@ ALL 13 UAE categories now fixed + checked. Owner answered all open questions 202
 - Approvals tab: row "Cycle 1 report" (sent 2026-11-29 10:15) + Log row via bridge `UAE_20261129-1015_cycle1-report-sent.txt` — still in Inbox at end of run (bridge not yet processed); 14:00 run must confirm the `.result.txt` in Done.
 - Qatar: no Control Center / designs → nothing for cycle 1.
 - 14:00/18:00/22:00 runs: nothing pending for cycle 1 unless the owner changes an answer on the page.
-- NEXT: posts go live from Mon 30 Nov 20:00 → Status `Posted` (cloud Scheduler). Cycle 2 (Mon 14 Dec – Sat 26 Dec): prep Sun 13 Dec 06:00, new report page, alert 10:00. Before that: one caption per re-used category (design questions answered 2026-11-29).
+- NEXT: posts go live from Mon 30 Nov 20:00 → Status `Posted` (cloud Scheduler). Cycle 2 (Mon 14 Dec – Sat 26 Dec): prep Sun 13 Dec 06:00, new report page, alert 10:00. Captions for re-used categories approved 2026-11-29; next = JPG export + cycle-2 plan.
