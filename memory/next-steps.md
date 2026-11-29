@@ -61,4 +61,4 @@ ALL 13 UAE categories now fixed + checked. Owner answered all open questions 202
 - Approvals tab: row "Cycle 1 report" (sent 2026-11-29 10:15) + Log row via bridge `UAE_20261129-1015_cycle1-report-sent.txt` — still in Inbox at end of run (bridge not yet processed); 14:00 run must confirm the `.result.txt` in Done.
 - Qatar: no Control Center / designs → nothing for cycle 1.
 - 14:00/18:00/22:00 runs: nothing pending for cycle 1 unless the owner changes an answer on the page.
-- NEXT: posts go live from Mon 30 Nov 20:00 → Status `Posted` (cloud Scheduler). Cycle 2 (Mon 14 Dec – Sat 26 Dec): prep Sun 13 Dec 06:00, new report page, alert 10:00. Before that: owner answers on the open design questions + one caption per re-used category.
+- NEXT: posts go live from Mon 30 Nov 20:00 → Status `Posted` (cloud Scheduler). Cycle 2 (Mon 14 Dec – Sat 26 Dec): prep Sun 13 Dec 06:00, new report page, alert 10:00. Before that: one caption per re-used category (design questions answered 2026-11-29).
