@@ -62,3 +62,10 @@ ALL 13 UAE categories fixed + checked; owner answered all open questions 2026-11
 - Qatar: no Control Center / designs → nothing for cycle 1.
 - 14:00/18:00/22:00 runs: nothing pending for cycle 1 unless the owner changes an answer on the page.
 - NEXT: posts go live from Mon 30 Nov 20:00 → Status `Posted` (cloud Scheduler). Cycle 2 (Mon 14 Dec – Sat 26 Dec): prep Sun 13 Dec 06:00, new report page, alert 10:00. Captions for re-used categories approved 2026-11-29; next = JPG export + cycle-2 plan.
+
+## 2026-11-29 — UAE cycle 2 plan APPROVED (Mon 14 – Sat 26 Dec)
+Owner approved in chat: 16 categories, 96 posts, Status **Approved** (rows uae-c2-01…96 in the Schedule tab via bridge `UAE_20261129-1130_schedule-cycle2-week1/-week2`; Approvals + Log via `UAE_20261129-1040_cycle2-approved`).
+- Group A (Mon/Wed/Fri): Samsung (3 parts), iPhone 17 (2: p1–9 / p10–18), POCO, Apple Watch, Honor, MacBook, Oppo, Vivo.
+- Group B (Tue/Thu/Sat): Windows Laptop, Preloved iPhones (3: cover + 2–16 / cover + 17–31 / cover + 32–45), Redmi, Speakers & Headphones (2: p1–11 / p12–22), Preloved MacBook (2: p1–8 / p9–16), iPads, Realme, Infinix.
+- Times: 08:00, 10:00 … 22:00 UAE; each category moves +6 h per group day (no repeated time). Mon 14 Dec order: Samsung 08:00, iPhone 17 10:00, POCO 12:00, Watch 14:00, Honor 16:00, MacBook 18:00, Oppo 20:00, Vivo 22:00; Tue 15 Dec: Laptop 08:00, Preloved iPhones 10:00, Redmi 12:00, Speakers 14:00, Preloved MacBook 16:00, iPads 18:00, Realme 20:00, Infinix 22:00.
+**NEXT:** (1) confirm both bridge `.result.txt` files in Done (OK); (2) cloud Scheduler (environment kabayan-agents) schedules the 96 Approved rows: fresh 1080×1080 JPG export per post from the Canva file/pages in the row, check other scheduled posts on the Page (≥ 30 min), write Meta post IDs + Status Scheduled. Oppo p13 photo: owner said he changes it himself — check before export. 13 Dec Sunday report: cycle 2 already approved → reminder/status only.
