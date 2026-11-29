@@ -1,6 +1,6 @@
 # Where we are / next steps (handoff)
 
-Last updated: 2026-11-28 (local session — merged all claude/* branches into main). Read this after `CLAUDE.md`, `BLUEPRINT.md` and the decisions log.
+Last updated: 2026-11-29 10:15 UAE (Manager Sunday 10:00 timer run). Read this after `CLAUDE.md`, `BLUEPRINT.md` and the decisions log.
 
 ## Status — UAE cycle 1 (Mon 30 Nov – Sat 12 Dec 2026)
 | Category | Canva file | Pages / posts | Checker | Caption | JPG export |
@@ -54,3 +54,11 @@ Infinix copy (DAHcOjXVCYk, original DAHRiJQMtQc): ✅ Checker PASS 5/5 2026-11-2
 Vivo copy (DAHcO_qXqEo, original DAHVoVJjIrw): ✅ Checker PASS 8/8 2026-11-28 (9 → 8 pages: Y05 removed; X300 Pro page → X300 FE with official vivo photo; struck = sheet; yellow SAVE pill; TDRA on Y31s/V70 FE). Not exported, no caption yet. Speakers & Headphones done (below).
 Speakers copy (DAHcO2_CppA, original DAHVYiJ_evo): ✅ Checker PASS 22/22 2026-11-28 (25 → 22 pages, sheet order 001–022; struck = cash×1.10, yellow SAVE pill, red With Warranty pill). Open for owner: PartyBox 320 Black page photo may be a Stage 320 box. Not exported, no caption yet.
 ALL 13 UAE categories now fixed + checked. NEXT: open owner questions (Redmi row 015, Oppo p13 photo, Honor photos, MacBook Neo, Preloved promo, Speakers PartyBox 320 photo); then captions (one per category), JPG export, owner approval.
+
+## 2026-11-29 — report Sunday, cycle 1 (Manager timer)
+- 10:00 run: report page HG7BUugg8jyvBPFwhJUy4t unchanged — 12/12 answers `approve` (25 Nov), no new answers. All 18 UAE cycle-1 posts Approved + Scheduled (incl. 6 Preloved MacBook approved 26 Nov). No 06:00 commit found for today (that run may not have run/committed).
+- Phone alert: PushNotification tried; mobile push NOT delivered (Remote Control inactive) — desktop notice only.
+- Approvals tab: row "Cycle 1 report" (sent 2026-11-29 10:15) + Log row via bridge `UAE_20261129-1015_cycle1-report-sent.txt`.
+- Qatar: no Control Center / designs → nothing for cycle 1.
+- 14:00/18:00/22:00 runs: nothing pending for cycle 1 unless the owner changes an answer on the page.
+- NEXT: posts go live from Mon 30 Nov 20:00 → Status `Posted` (cloud Scheduler). Cycle 2 (Mon 14 Dec – Sat 26 Dec): prep Sun 13 Dec 06:00, new report page, alert 10:00. Before that: owner answers on the open design questions + one caption per re-used category.
