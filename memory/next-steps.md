@@ -73,3 +73,9 @@ Owner approved in chat: 16 categories, 96 posts, Status **Approved** (rows uae-c
 
 ## 2026-11-29 — caption hook edit (owner, after seeing scheduled posts)
 Hook line no longer repeats the headline (13 re-used categories). Schedule Caption column updated on the 78 affected cycle-2 rows (bridge `UAE_20261129-1100_caption-hooks-edited`). **NEXT:** the cloud Scheduler must fix posts it already scheduled with the old caption (edit the scheduled post's message, or delete + re-schedule in the same slot and record old + new IDs), and use the sheet's new Caption for the rest. Samsung, Windows Laptop, Preloved MacBook captions unchanged.
+
+## 2026-11-29 22:47 UAE — Manager 22:00 timer run (report Sunday, cycle 1)
+- Report page HG7BUugg8jyvBPFwhJUy4t: still 12/12 `approve` (25 Nov), no new or changed answers → no sheet changes, no phone alert (nothing waiting).
+- ✅ Bridge `UAE_20261129-1015_cycle1-report-sent` confirmed OK (Done result 06:19 UTC: Approvals row 15, Log row 77).
+- No 14:00 / 18:00 commits found today (those runs may not have run; nothing was missed — no new answers).
+- NEXT: first cycle-1 post goes live Mon 30 Nov 20:00 UAE (already Scheduled) → Status `Posted` via cloud Scheduler. Cycle 2's 96 Approved rows still need the cloud Scheduler (kabayan-agents env), incl. caption-hook fixes on any already-scheduled posts.
