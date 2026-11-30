@@ -86,3 +86,7 @@ Hook line no longer repeats the headline (13 re-used categories). Schedule Capti
 - All 18 UAE cycle-1 posts already Approved + Scheduled (cloud Scheduler 26 Nov) → nothing approved-but-unscheduled, nothing waiting → no push notification.
 - First post uae-c1-01 was due Mon 30 Nov 20:00 UAE → cloud Scheduler to confirm it went live and set Status `Posted`.
 - Still open: cycle 2's 96 Approved rows (uae-c2-01…96, from Mon 14 Dec) need the cloud Scheduler (kabayan-agents env), incl. caption-hook fixes.
+
+## 2026-11-30 — UAE: 5 new categories, Christmas samples APPROVED
+Open Box iPhone (22 rows, DAHca7UZPUQ), Preloved Samsung (27, DAHca-6IlJw), Preloved iPad (53, cash only, DAHca91dEm4), Brand New iPad (10, full redesign, DAHca7aI14I), Brand New iPhone 18 (42, one page per row, dark, DAHca1xhsRM). Each has its own background (templates-uae.md). Struck = cash×1.10.
+NEXT: Fixer builds Control Center tabs (rounding: …00 → …99 below, …50 → −1; duplicates/odd prices per owner answers) → Researcher specs + official photos per model/colour → Designer builds all pages in the same files (duplicate p1) → Checker → Copywriter (one caption per category) → plan into a cycle.
