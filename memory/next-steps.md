@@ -79,3 +79,10 @@ Hook line no longer repeats the headline (13 re-used categories). Schedule Capti
 - ✅ Bridge `UAE_20261129-1015_cycle1-report-sent` confirmed OK (Done result 06:19 UTC: Approvals row 15, Log row 77).
 - No 14:00 / 18:00 commits found today (those runs may not have run; nothing was missed — no new answers).
 - NEXT: first cycle-1 post goes live Mon 30 Nov 20:00 UAE (already Scheduled) → Status `Posted` via cloud Scheduler. Cycle 2's 96 Approved rows still need the cloud Scheduler (kabayan-agents env), incl. caption-hook fixes on any already-scheduled posts.
+
+## 2026-11-30 22:14 UAE — Manager Monday timer (cycle 1 start)
+- Ran late (22:14, not 07:00; the app was probably closed in the morning). `git pull`: already up to date.
+- Report page HG7BUugg8jyvBPFwhJUy4t: still 12/12 `approve` (25 Nov), no new or changed answers → no sheet/bridge changes.
+- All 18 UAE cycle-1 posts already Approved + Scheduled (cloud Scheduler 26 Nov) → nothing approved-but-unscheduled, nothing waiting → no push notification.
+- First post uae-c1-01 was due Mon 30 Nov 20:00 UAE → cloud Scheduler to confirm it went live and set Status `Posted`.
+- Still open: cycle 2's 96 Approved rows (uae-c2-01…96, from Mon 14 Dec) need the cloud Scheduler (kabayan-agents env), incl. caption-hook fixes.
