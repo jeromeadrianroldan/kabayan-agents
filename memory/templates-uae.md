@@ -60,9 +60,9 @@ Rule: model codes in brackets / series codes may be dropped to fit the title (2 
 |---|---|---|---|---|
 | Preloved MacBook (rejected) | v1 dark | DAHbqtaNVQQ | dark | rejected 2026-11-22 — owner prefers light + old layout |
 | Open Box iPhone (Christmas) | sample p1 iPhone 13 Pro Max 128GB | DAHca7UZPUQ | light Christmas (bg MAHca6kc_-M), red/green | waiting 2026-11-30 |
-| Preloved Samsung (Christmas) | sample p1 Z Flip7 256GB | DAHca-6IlJw | light Christmas, green | waiting 2026-11-30 |
-| Preloved iPad (Christmas, cash only) | sample p1 iPad 10th gen 64GB | DAHca91dEm4 | light Christmas, red; no tabby/tamara row | waiting 2026-11-30 |
-| Brand New iPad (Christmas, full redesign) | sample p1 iPad Air 11 M4 128GB | DAHca7aI14I | light Christmas, gold/red | waiting 2026-11-30 |
+| Preloved Samsung (Christmas) | sample p1 Z Flip7 256GB | DAHca-6IlJw | light Christmas, mint + pine branches (bg MAHca_glL5o), green | waiting 2026-11-30 |
+| Preloved iPad (Christmas, cash only) | sample p1 iPad 10th gen 64GB | DAHca91dEm4 | light Christmas, cream + red gift boxes (bg MAHca9528Zc), red; no tabby/tamara row | waiting 2026-11-30 |
+| Brand New iPad (Christmas, full redesign) | sample p1 iPad Air 11 M4 128GB | DAHca7aI14I | light Christmas, champagne + hanging gold balls (bg MAHca85iwWg), gold/red | waiting 2026-11-30 |
 | Brand New iPhone 18 (Christmas) | sample p1 18 Pro 256GB Burgundy TDRA | DAHca1xhsRM | dark premium Christmas (bg MAHca5u1-2k), gold/burgundy | waiting 2026-11-30 |
 
 ## Theme kits
