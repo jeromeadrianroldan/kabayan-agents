@@ -89,4 +89,4 @@ Hook line no longer repeats the headline (13 re-used categories). Schedule Capti
 
 ## 2026-11-30 — UAE: 5 new categories, Christmas samples APPROVED
 Open Box iPhone (22 rows, DAHca7UZPUQ), Preloved Samsung (27, DAHca-6IlJw), Preloved iPad (53, cash only, DAHca91dEm4), Brand New iPad (10, full redesign, DAHca7aI14I), Brand New iPhone 18 (42, one page per row, dark, DAHca1xhsRM). Each has its own background (templates-uae.md). Struck = cash×1.10.
-NEXT: Fixer builds Control Center tabs (rounding: …00 → …99 below, …50 → −1; duplicates/odd prices per owner answers) → Researcher specs + official photos per model/colour → Designer builds all pages in the same files (duplicate p1) → Checker → Copywriter (one caption per category) → plan into a cycle.
+Stage 1 (Control Center tabs) sent via bridge 2026-12-01 19:27 UAE — confirm the 5 .result.txt files in Done. NEXT: Researcher specs + official photos per model/colour → Designer builds all pages in the same files (duplicate p1) → Checker → Copywriter (one caption per category) → plan into a cycle. Open owner questions: Fixer Report #37, #38.
