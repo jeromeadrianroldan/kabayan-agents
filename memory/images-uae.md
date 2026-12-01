@@ -63,3 +63,21 @@ Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pa
 | iPad (A16) 11-inch | Pink | MAHcL0qA8cI | Apple Newsroom press image (10th-gen pink 2up, same body), bg removed 2026-11-28 | used in DAHcGVqB_74 p1 |
 | POCO F8 Pro (blue, front+back) | Canva MAHcMa4lICU (bg removed; original MAHcMY7zCeo) | mi.com/ae-en POCO F8 Pro buy page, official render | 2026-11-28 |
 | POCO F8 Ultra (Denim Blue, front+back) | Canva MAHcMeSHq-o (bg removed; original MAHcMQ6OyAs) | mi.com/my POCO F8 Ultra buy page, official render | 2026-11-28 |
+
+## Added 2026-12-01 — photos for the 5 new categories
+Cut-outs (transparent) made 2026-11-30/12-01:
+| Model | Colour | Canva asset ID | Source |
+|---|---|---|---|
+| iPhone 18 Pro / Pro Max | Burgundy | MAHca2R0NA0 | cut-out of MAHWfkxur_s (DAHWfm2cRBI p1) |
+| iPhone 18 Pro / Pro Max | Glacier | MAHchHFstaM | cut-out of MAHXbuuPIrI (DAHWfm2cRBI p2) |
+| iPhone 18 Pro / Pro Max | Black | MAHchBejg4o | cut-out of MAHXbnCCeic (DAHWfm2cRBI p3) |
+| iPhone 18 Pro / Pro Max | Silver | MAHchELGWmw | cut-out of MAHXbujwBtI (DAHWfm2cRBI p7) |
+| iPhone 13 Pro Max | Silver | MAHca4GhVA4 | cut-out of MAHR0A4KMT0 |
+| iPad (10th gen) / iPad (A16) | Blue | MAHca2gfpQQ | cut-out of MAHSkYO3a6k |
+| iPad Air 11-inch (M4) | Purple | MAHca0WItDY | cut-out of MAHSkY5kt9Q |
+Owner's iPhone 18 design uses the same photo for Pro and Pro Max (owner choice) — reuse that way.
+
+Originals to cut out at build time (from owner designs; run remove-background first):
+- iPhones (Preloved iPhones DAHcGVknHQ8, page = model): XR MAHRzcD8bjw · 11 Pro MAHR0NO-tbc · 11 Pro Max MAHR0IBO6yQ · 12 MAHR0NJUHDc · 12 Pro MAHR0FmI9QE · 12 Pro Max MAHR0CmKLHM · 13 MAHR0GcdxpE · 13 Pro MAHR0NqrTgE · 14 MAHR0ONJhMk · 14 Pro MAHR0MQ80xs · 14 Pro Max MAHR0KyAxVI · 15 Pro MAHR0NMMqVY · 15 Pro Max MAHR0CPFCEE · 16 Pro MAHR0ANsRrw
+- Samsung (Preloved Samsung Android DAHSpsmvBU0): Z Flip4 MAHSqPIQ7hw · Z Flip5 MAHSqNyC7pg · Z Flip6 MAHSqGC8BMc · Note10 MAHSqKYluNY · Note10+ MAHSqGM-Fjg · Note20 5G MAHSqP21hdw · Note20 Ultra MAHSqNzRMBo · S10 MAHSqMN5KoE · S10 5G MAHSqExXJxY · S10e MAHSqKGwPzY · S10+ MAHSqDNm_vE · S20 MAHSqC7e8G0 · S20+ MAHSqC9vYAA · S20 Ultra MAHSqM-Ypgk · S21 MAHSqNIogvc · S21+ MAHSqNxHX2c · S21 Ultra MAHSqNqf8XA · S22 MAHSqJutrQo · S22+ MAHSqA9UDPc · S23 MAHSqNkWdBc · S23+ MAHSqKEF5GA · S24 MAHSqG0AiLg · S24+ MAHSqD7_gr4 · S25 MAHSqMP1qZU · S25+ MAHSqFrQV9E · Z Flip7 = MAHboqzQXlo (already cut out)
+- STILL MISSING (need official Apple images): Preloved iPads — iPad 2, mini 1/2/4/5, iPad 4th–9th gen, Air 1/2/3, Pro 9.7, Pro 10.5, Pro 12.9 1st/2nd gen (iPad 10th gen = MAHca2gfpQQ). Brand New iPad mini (A17 Pro). Owner's old iPads design DAHSjuHFQ9o covers A16 + Air M4 only.
