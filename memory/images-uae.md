@@ -87,3 +87,7 @@ Originals to cut out at build time (from owner designs; run remove-background fi
 ## Preloved Samsung cut-outs (2026-12-03, DAHca-6IlJw)
 Flip4 MAHchaqowKE · Flip5 MAHchdhG8Ok · Flip6 MAHchRsGtEM · Flip7 MAHboqzQXlo · Note10 MAHchfk2cmM · Note10+ MAHchfVnrvE · Note20 5G MAHchYmBrSw · Note20 Ultra MAHchYZ4uDs · S10 MAHchZZAb1Q · S10 5G MAHchZ8-mDg · S10e MAHchZ5dRtE · S10+ MAHchR5HHGU · S20 MAHchRcukSo · S20+ MAHchTD27cI · S20 Ultra MAHchTNVapI · S21 MAHchYJ27XQ · S21+ MAHchQMySFc · S21 Ultra MAHchTAQp6E · S22 & S22+ MAHchYR_uFY (S22+ photo; S22 original MAHSqJutrQo was an S22 Ultra — Needs check) · S23 MAHchZd3Lqg · S23+ MAHchfEmvrQ · S24 MAHchdt56aU · S24+ MAHchTH6yo4 · S25 MAHchSWFaJI · S25+ MAHchY6wtg4.
 Frame: height 470, top 345, centred; zoom crop (-60/-60/590) only for padded square cut-outs (Flip6, S20 Ultra, S23+, S25). S24 and S25+ fill the frame — no zoom.
+
+## Preloved iPad cut-outs (2026-12-03, official Apple images from support.apple.com/en-us/108043 → Canva bg removed)
+iPad 2 MAHcr7OYCrk · iPad 4 MAHcr15T8KM · iPad 5 MAHcr9urTik · iPad 6 MAHcr1eZJ8U · iPad 7 MAHcr5EtRFQ · iPad 8 MAHcrwpbByQ · iPad 9 MAHcr_oV6pw · iPad mini (1st gen) MAHcr_0mepc · mini 2 MAHcr1oTLUc · mini 4 MAHcr-mremA · mini 5 MAHcr3m8ovo · Air MAHcr99BMI0 · Air 2 MAHcr6b6G60 · Air 3 MAHcr62usrQ · Pro 9.7 MAHcr9tGZ-8 · Pro 10.5 MAHcrxT3KZE · Pro 12.9 1st gen MAHcr94hNv8 · Pro 12.9 2nd gen MAHcr80hF7o. (iPad 10th gen = MAHca2gfpQQ.) Images show the colour line-up side by side (Apple's own layout).
+Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
