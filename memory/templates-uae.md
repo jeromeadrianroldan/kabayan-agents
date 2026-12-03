@@ -61,7 +61,7 @@ Rule: model codes in brackets / series codes may be dropped to fit the title (2 
 | Preloved MacBook (rejected) | v1 dark | DAHbqtaNVQQ | dark | rejected 2026-11-22 — owner prefers light + old layout |
 | Open Box iPhone (Christmas) | sample p1 iPhone 13 Pro Max 128GB | DAHca7UZPUQ | light Christmas (bg MAHca6kc_-M), red/green | APPROVED by owner 2026-11-30 — all 22 pages built 2026-12-02 |
 | Preloved Samsung (Christmas) | sample p1 Z Flip7 256GB | DAHca-6IlJw | light Christmas, mint + pine branches (bg MAHca_glL5o), green | APPROVED by owner 2026-11-30 |
-| Preloved iPad (Christmas, cash only) | sample p1 iPad 10th gen 64GB | DAHca91dEm4 | light Christmas, cream + red gift boxes (bg MAHca9528Zc), red; no tabby/tamara row | APPROVED by owner 2026-11-30 |
+| Preloved iPad (Christmas, cash only) | sample p1 iPad 10th gen 64GB | DAHca91dEm4 | light Christmas, cream + red gift boxes (bg MAHca9528Zc), red; no tabby/tamara row | APPROVED by owner 2026-11-30; all 50 pages built 2026-12-03 (photo fit 470×470, bottom y=810; SIM price in banner; titles >22 chars shrunk) |
 | Brand New iPad (Christmas, full redesign) | sample p1 iPad Air 11 M4 128GB | DAHca7aI14I | light Christmas, champagne + hanging gold balls (bg MAHca85iwWg), gold/red | APPROVED 2026-11-30 — all 10 pages built 2026-12-02 |
 | Brand New iPhone 18 (Christmas) | sample p1 18 Pro 256GB Burgundy TDRA | DAHca1xhsRM | dark premium Christmas (bg MAHca5u1-2k), gold/burgundy | APPROVED 2026-11-30 — all 42 pages built 2026-12-02 |
 
