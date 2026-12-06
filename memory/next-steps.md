@@ -109,3 +109,8 @@ Open Box iPhone (22 rows, DAHca7UZPUQ), Preloved Samsung (27, DAHca-6IlJw), Prel
 ## 2026-12-06 — Christmas status (7 UAE categories)
 Checker PASS: Brand New iPad DAHca7aI14I (10), iPhone 18 DAHca1xhsRM (42), Open Box iPhone DAHca7UZPUQ (22), Preloved Samsung DAHca-6IlJw (27), Samsung Pasko DAHcmnf2Svs (49), Laptop Pasko DAHcpxLqqPM (11). BLOCKED: Preloved iPad DAHca91dEm4 (Fixer #37, p42/45/46/48 storage).
 NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Laptop; owner photo flags (Samsung Pasko p35, p49); confirm bridge result in Done.
+
+## 2026-12-06 10:05 UAE — Manager Sunday timer, 10:00 run (NOT a report Sunday)
+- `git pull`: already up to date. Report page HG7BUugg8jyvBPFwhJUy4t: still 12/12 `approve` (25 Nov), no new or changed answers → no sheet/bridge changes, no phone alert.
+- Nothing approved-but-unscheduled for cycle 1 (all 18 Scheduled). Still open: cycle 2's 96 Approved rows (from Mon 14 Dec) need the cloud Scheduler (kabayan-agents env), incl. caption-hook fixes; posted/failed check of cycle-1 posts also needs the cloud Scheduler.
+- NEXT: 14:00/18:00/22:00 runs today — late answers only. Report Sunday 13 Dec (cycle 2).
