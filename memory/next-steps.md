@@ -114,3 +114,9 @@ NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Lapt
 - `git pull`: already up to date. Report page HG7BUugg8jyvBPFwhJUy4t: still 12/12 `approve` (25 Nov), no new or changed answers → no sheet/bridge changes, no phone alert.
 - Nothing approved-but-unscheduled for cycle 1 (all 18 Scheduled). Still open: cycle 2's 96 Approved rows (from Mon 14 Dec) need the cloud Scheduler (kabayan-agents env), incl. caption-hook fixes; posted/failed check of cycle-1 posts also needs the cloud Scheduler.
 - NEXT: 14:00/18:00/22:00 runs today — late answers only. Report Sunday 13 Dec (cycle 2).
+
+## 2026-12-06 23:07 UAE — Manager Sunday timer, 22:00 run (NOT a report Sunday)
+- `git pull`: already up to date. (No 14:00 / 18:00 commits today — those runs may not have run; nothing missed.)
+- Report page HG7BUugg8jyvBPFwhJUy4t: still 12/12 `approve` (25 Nov), no new or changed answers → no sheet/bridge changes, no phone alert.
+- Still open: cycle 2's 96 Approved rows (from Mon 14 Dec) need the cloud Scheduler (kabayan-agents env), incl. caption-hook fixes; posted/failed check of cycle-1 posts also needs the cloud Scheduler.
+- NEXT: Monday 7 Dec timer (not a cycle start). Report Sunday 13 Dec (cycle 2 already approved → status/reminder; Christmas categories need captions + owner approval before they can join a cycle).
