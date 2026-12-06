@@ -98,3 +98,9 @@ Open Box iPhone (22 rows, DAHca7UZPUQ), Preloved Samsung (27, DAHca-6IlJw), Prel
 - Failed/missing posts: NOT checked. The Drive connector returns the Schedule tab without cell values, and this computer has no Facebook key → posted/failed status of cycle-1 posts (uae-c1-01…18, 30 Nov – 12 Dec) must be checked by the cloud Scheduler (kabayan-agents env), which also sets Status `Posted`.
 - No phone alert (06:00 run). Later runs today (10/14/18/22): only late answers on the cycle-1 page.
 - Still open: cycle 2's 96 Approved rows (from Mon 14 Dec) need the cloud Scheduler, incl. caption-hook fixes. Next report Sunday = 13 Dec (cycle 2 already approved → status/reminder; Christmas categories need captions + owner approval before they can join a cycle).
+
+## 2026-12-06 — Christmas "Pasko" files (Samsung + Windows Laptop)
+- Built: Samsung DAHcmnf2Svs (49, Theme A festive red/green/gold) and Laptop DAHcpxLqqPM (11, Theme B minimal navy/gold). Spec: memory/design-specs/uae-pasko-samsung-laptop.md.
+- Not done yet: Checker run, Pasko captions (laptop caption still "Back to work & study"), JPG export, scheduling for cycle 2 (from Mon 14 Dec) — cycle 1 posts already scheduled use the ORIGINAL designs.
+- Owner to decide: make Samsung match the laptop minimal navy/gold theme? Which theme for iPhone 17 (only pipeline category without a Christmas version)? Delete the working part files + unused Samsung copy DAHcmsK39Tk.
+- Control Center "Log" tab not updated for this work (no sheet write from that chat) — add via bridge.

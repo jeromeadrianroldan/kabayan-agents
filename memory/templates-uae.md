@@ -12,6 +12,8 @@
 | Brand New Samsung Android Phone | UAE – Brand New Samsung Android Phone – 2026-11-22 – v1 | DAHbov9Lxwk | 49 (sheet order 001–049) | 2026-11-22 |
 | Brand New Windows Laptop | UAE – Brand New Windows Laptop – 2026-11-24 – v1 | DAHb1YGoLSM | 11 (sheet order 001–011) | 2026-11-24 |
 | Preloved MacBook | UAE – Preloved MacBook – 2026-11-22 – v1 | DAHbq5LapKE | 16 (MAC-001 to 016, sheet order) — complete | 2026-11-23 (owner approved 2026-11-26) |
+| Brand New Samsung Android Phone — Christmas (Pasko) | UAE – Samsung – PASKO – 2026-12-02 | DAHcmnf2Svs | 49 (same order as DAHbov9Lxwk; prices/specs/photos unchanged) | 2026-12-02 |
+| Brand New Windows Laptop — Christmas (Pasko) | UAE – Laptop – PASKO – 2026-12-03 | DAHcpxLqqPM | 11 (same order as DAHb1YGoLSM; prices/specs/photos unchanged) | 2026-12-03 |
 | Brand New Samsung Android Phone | 📱𝗕𝗿𝗮𝗻𝗱 𝗡𝗲𝘄 𝗦𝗮𝗺𝘀𝘂𝗻𝗴 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 𝗣𝗵𝗼𝗻𝗲📱<br>🔥 Galaxy upgrade na, kabayan! Save up to 9%<br>🟢 Pay with 𝗧𝗔𝗕𝗕𝗬 or 𝗧𝗔𝗠𝗔𝗥𝗔 — 4, 6, 8 or 12 months<br>🟢 0% Down Payment<br>🟢 Tabby Card accepted din!<br>✅ Brand New · With Warranty<br>📍 Limited stocks lang — order na bago maubos!<br>📍 M01 Hadi Plaza Building, Al Rigga (same building of WestZone)<br>🎯 WhatsApp us to order 👉 https://wa.me/971564382017<br>#KabayanDeals #KabayanDealsUAE #DubaiDeals #SamsungUAE | 2026-11-25 |
 
 ### Autofill fit rules (Samsung template)
@@ -64,11 +66,15 @@ Rule: model codes in brackets / series codes may be dropped to fit the title (2 
 | Preloved iPad (Christmas, cash only) | sample p1 iPad 10th gen 64GB | DAHca91dEm4 | light Christmas, cream + red gift boxes (bg MAHca9528Zc), red; no tabby/tamara row | APPROVED by owner 2026-11-30; struck = cash×1.10 (owner 2026-12-03); all 50 pages built 2026-12-03 (photo fit 470×470, bottom y=810; SIM price in banner; titles >22 chars shrunk) |
 | Brand New iPad (Christmas, full redesign) | sample p1 iPad Air 11 M4 128GB | DAHca7aI14I | light Christmas, champagne + hanging gold balls (bg MAHca85iwWg), gold/red | APPROVED 2026-11-30 — all 10 pages built 2026-12-02 |
 | Brand New iPhone 18 (Christmas) | sample p1 18 Pro 256GB Burgundy TDRA | DAHca1xhsRM | dark premium Christmas (bg MAHca5u1-2k), gold/burgundy | APPROVED 2026-11-30 — all 42 pages built 2026-12-02 |
+| Brand New Samsung Android Phone (Christmas "Pasko") | sample p1 Galaxy A06 — "UAE – Samsung – PASKO sample – 2026-12-02" | DAHcmUYH0ws | parol + pine garland + warm lights (bg MAHcmcnnOVk), red/green/gold | APPROVED by owner 2026-12-02 — all 49 pages built 2026-12-02 → DAHcmnf2Svs. Spec: memory/design-specs/uae-pasko-samsung-laptop.md |
+| Brand New Windows Laptop (Christmas "Pasko") | sample p1 ASUS Vivobook 14 — "UAE – Laptop – PASKO sample – 2026-12-03" | DAHcmmIAhbQ | minimal cream + one small gold parol + thin gold border (bg MAHcp-iuzE0), navy/gold | APPROVED by owner 2026-12-03 (v1 garland + red/green rejected: "make it minimal", "different colour theme") — all 11 pages built 2026-12-03 → DAHcpxLqqPM. Spec: memory/design-specs/uae-pasko-samsung-laptop.md |
 
 ## Theme kits
 
 | Theme | Canva link | Approved on |
 |---|---|---|
+| Pasko A — festive: parol + pine garland bg MAHcmcnnOVk, red #8b1414 / green #14532d / gold #d4a017, green "★ PASKONG KABAYAN SALE ★" banner, cream panel behind name (Samsung) | sample DAHcmUYH0ws | 2026-12-02 |
+| Pasko B — minimal: cream bg with one small gold parol MAHcp-iuzE0, navy #0b1f4d / gold #b8892b + #c9a227, navy banner with gold "★ PASKONG KABAYAN SALE ★" (Windows Laptop) | sample DAHcmmIAhbQ | 2026-12-03 |
 
 ## Existing owner designs (reference / starting points, not yet approved as master templates)
 
