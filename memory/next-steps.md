@@ -104,3 +104,8 @@ Open Box iPhone (22 rows, DAHca7UZPUQ), Preloved Samsung (27, DAHca-6IlJw), Prel
 - Not done yet: Checker run, Pasko captions (laptop caption still "Back to work & study"), JPG export, scheduling for cycle 2 (from Mon 14 Dec) — cycle 1 posts already scheduled use the ORIGINAL designs.
 - Owner to decide: make Samsung match the laptop minimal navy/gold theme? Which theme for iPhone 17 (only pipeline category without a Christmas version)? Delete the working part files + unused Samsung copy DAHcmsK39Tk.
 - Control Center "Log" tab not updated for this work (no sheet write from that chat) — add via bridge.
+- ✅ 2026-12-06 Checker: Samsung Pasko PASS 49/49, Laptop Pasko PASS 11/11 (bridge UAE_20261206-0358_checker-pasko-samsung-laptop). Branch merged into main locally.
+
+## 2026-12-06 — Christmas status (7 UAE categories)
+Checker PASS: Brand New iPad DAHca7aI14I (10), iPhone 18 DAHca1xhsRM (42), Open Box iPhone DAHca7UZPUQ (22), Preloved Samsung DAHca-6IlJw (27), Samsung Pasko DAHcmnf2Svs (49), Laptop Pasko DAHcpxLqqPM (11). BLOCKED: Preloved iPad DAHca91dEm4 (Fixer #37, p42/45/46/48 storage).
+NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Laptop; owner photo flags (Samsung Pasko p35, p49); confirm bridge result in Done.
