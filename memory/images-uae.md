@@ -106,3 +106,6 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | itel City 200 | Purple (back) | MAHdHxkkElY | DAHdH5XpHe4 p2 | itel-life.com (already transparent) |
 | AirPods Pro 3 | White | MAHdH1R_P4A | DAHdH0vNCEs | cut-out of MAHdH7IjwqQ (apple.com store) |
 | DJI Osmo Mobile 7 | Grey | MAHdH0PDXtw | DAHdH6sX6UM | cut-out of MAHdH5Pv3UQ (store.dji.com/ae) |
+| ASUS TUF Gaming A15 (FA506) front | Eclipse Gray | MAHdID6-_gg | DAHdH_iG0WA p1 | asus.com/au 2021 TUF A15 gallery (gain/c8b73920-…/w1000, already transparent) |
+| ASUS TUF Gaming F16 (2024, FX607) front | Mecha Gray | MAHdIN4lZxM | DAHdH_iG0WA p4 | asus.com/sa-en (gain/eb0e865a-…/w1000) |
+| ASUS TUF Gaming F16 (2025, FX608) front | Gray | MAHdIOmqSGM | DAHdH_iG0WA p5 | asus.com/sa-en (gain/f129eb8a-…/w1000) |
