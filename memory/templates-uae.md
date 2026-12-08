@@ -158,4 +158,4 @@ Title = brand / model on 2 lines; specs: chip, RAM, SSD, "Touch/Non-Touch • Re
 ## Apple Accessories — full build (2026-12-08)
 DAHdJMsc-3M "UAE – Apple Accessories – 2026-12-08 – v1" (copy of approved sample DAHdH0vNCEs), cash only, 15 pages APACC-001..015:
 p1 PBmJ9lGPR8lgLzTS, p2 PBl08F4yf6dMcdkR, p3 PBSXPWDbk7xzB6kR (= sample AirPods Pro 3), p4 PB6C2dsMHybQr8D2, p5 PBzYcCQ4zTwghxl4, p6 PBpDmqlp5sFVwpjz, p7 PBmJl3Zz3s7vgP1K, p8 PBQxPLnhYlscmVb6, p9 PBW7qG5l8YP558Yp, p10 PBdZS2YSvhmMq8qC, p11 PB1mv1Y2F6GFJLTg, p12 PBnQ5BzfTt60FJgb, p13 PBK9wZ23vNt5TtWB, p14 PBQCnSvYw7ZBW6Ny, p15 PBdh6XN6H6hJVJ2C.
-Short one-line titles (AIRPODS 4 ANC, 70W USB-C ADAPTER …); right card = ❄ BRAND NEW ❄ + name-only lines (+ "TDRA VERSION" on TDRA items). Struck = cash × 1.10. 35W adapter not designed (no price). JPGs drafts/apple-accessories/. Status: built, awaiting owner check.
+Short one-line titles (AIRPODS 4 ANC, 70W USB-C ADAPTER …); right card = ❄ BRAND NEW ❄ + name-only lines (+ "TDRA VERSION" on TDRA items). Struck = cash × 1.10. 35W adapter not designed (no price). JPGs drafts/apple-accessories/. Status: APPROVED by owner 2026-12-08 (as built).

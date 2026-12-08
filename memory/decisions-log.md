@@ -263,3 +263,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-08 — owner — UAE: UAE-PL-WIN-034 "HP EliteBook x360 1040 G4" is the HP EliteBook 1040 G4 (clamshell, not x360) — page title + Control Center name to be corrected.
 - 2026-12-08 — owner — UAE: Preloved Windows Laptop (40 pages, DAHdIlWAg9s) APPROVED as built. Pages with the T14 placeholder photo (p1, 2, 3, 10, 14, 15, 17, 30) must not be posted until real photos are added.
 - 2026-12-08 — owner — UAE: Preloved Google Pixel (3 products) does NOT need a full category build (only the approved sample, Pixel 9a on DAHdH0mg2bs p2).
+- 2026-12-08 — owner — UAE: Apple Accessories (15 pages, DAHdJMsc-3M) APPROVED as built, incl. UAE 3-pin adapter photos and the 1m woven USB-C cable photo.
