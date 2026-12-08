@@ -264,3 +264,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-08 — owner — UAE: Preloved Windows Laptop (40 pages, DAHdIlWAg9s) APPROVED as built. Pages with the T14 placeholder photo (p1, 2, 3, 10, 14, 15, 17, 30) must not be posted until real photos are added.
 - 2026-12-08 — owner — UAE: Preloved Google Pixel (3 products) does NOT need a full category build (only the approved sample, Pixel 9a on DAHdH0mg2bs p2).
 - 2026-12-08 — owner — UAE: Apple Accessories (15 pages, DAHdJMsc-3M) APPROVED as built, incl. UAE 3-pin adapter photos and the 1m woven USB-C cable photo.
+- 2026-12-08 — owner — UAE: Combo "HP G6 Non-Touch + iPad 4 16GB + Sumax 18 Pro Max" = AED 529 (UAE-COMBO-001). UAE-COMBO-015 (same items, 599) is a duplicate → not designed; Control Center row marked.

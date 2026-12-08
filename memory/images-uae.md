@@ -143,3 +143,4 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | Apple Pencil (USB-C) | White | MAHdJM7B-X4 | DAHdJMsc-3M p13 | cut-out of MAHdJMpZ07I (MUWA3) |
 | Apple Pencil Pro | White | MAHdJATyYbw | DAHdJMsc-3M p14 | cut-out of MAHdJLwTRaM (MX2D3) |
 | Apple Pencil (2nd gen) | White | MAHdJMlqTH0 | DAHdJMsc-3M p15 | cut-out of MAHdJG8lCLY (MU8F2) |
+| Combo items (cut-outs of owner photos from DAHRsrM4USU) | various | Acer R11 MAHdJFoitsc, Airtab 18 Pro Max MAHdJGP1di8, Airtab 17 Pro Max MAHdJAC9o8g, HP G5 MAHdJEo59PI, iPad 2 MAHdJDWuWVo, iPad Mini 2 MAHdJFLkfD0, iPad Air 2 MAHdJHEKyOM, Airtab Note 60 Ultra MAHdJBc5K-M, MacBook Air 11" MAHdJNxYSA0, Sumax 17 Pro Max MAHdJORA8J0 (HP G6 MAHYeEY7-Ho, iPad 4 MAHRtAnkxF4 already transparent) | DAHdJFHCkSQ | owner photos, backgrounds removed |
