@@ -267,3 +267,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-08 — owner — UAE: Combo "HP G6 Non-Touch + iPad 4 16GB + Sumax 18 Pro Max" = AED 529 (UAE-COMBO-001). UAE-COMBO-015 (same items, 599) is a duplicate → not designed; Control Center row marked.
 - 2026-12-08 — owner — UAE: Combo Deals (20 pages, DAHdJFHCkSQ) APPROVED as built, incl. COMBO-020 shown as MacBook Air 11" 128GB and the owner photos (Airtab Note 60 Ultra, Airtab 18 boxes).
 - 2026-12-08 — owner — UAE: Gadgets Accessories full build — build only the branded items now with official photos; the 17 no-brand items (GAD-007–012, 020, 021, 024–029, 033–035) wait for the owner's photos. UAE-GAD-002 = Anker MagGo Power Bank 10K (10000mAh), use its official photo.
+- 2026-12-08 — owner — UAE: Gadgets Accessories branded part (7 pages, DAHdKR5XRJk) APPROVED as built, incl. the EU 2-pin plug photo on GAD-016, Belkin BPD008 on GAD-003, white Anker 621 on GAD-001.
