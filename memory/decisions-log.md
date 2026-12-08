@@ -262,3 +262,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-08 — owner — UAE: Preloved Windows Laptop UAE-PL-WIN-006 "HP EliteBook 430 G3" is the HP ProBook 430 G3 (page title + Control Center name to be corrected). Acer Spin (015, 017) and Microsoft Surface (030) pages keep a placeholder photo for now.
 - 2026-12-08 — owner — UAE: UAE-PL-WIN-034 "HP EliteBook x360 1040 G4" is the HP EliteBook 1040 G4 (clamshell, not x360) — page title + Control Center name to be corrected.
 - 2026-12-08 — owner — UAE: Preloved Windows Laptop (40 pages, DAHdIlWAg9s) APPROVED as built. Pages with the T14 placeholder photo (p1, 2, 3, 10, 14, 15, 17, 30) must not be posted until real photos are added.
+- 2026-12-08 — owner — UAE: Preloved Google Pixel (3 products) does NOT need a full category build (only the approved sample, Pixel 9a on DAHdH0mg2bs p2).
