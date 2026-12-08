@@ -91,3 +91,18 @@ Frame: height 470, top 345, centred; zoom crop (-60/-60/590) only for padded squ
 ## Preloved iPad cut-outs (2026-12-03, official Apple images from support.apple.com/en-us/108043 → Canva bg removed)
 iPad 2 MAHcr7OYCrk · iPad 4 MAHcr15T8KM · iPad 5 MAHcr9urTik · iPad 6 MAHcr1eZJ8U · iPad 7 MAHcr5EtRFQ · iPad 8 MAHcrwpbByQ · iPad 9 MAHcr_oV6pw · iPad mini (1st gen) MAHcr_0mepc · mini 2 MAHcr1oTLUc · mini 4 MAHcr-mremA · mini 5 MAHcr3m8ovo · Air MAHcr99BMI0 · Air 2 MAHcr6b6G60 · Air 3 MAHcr62usrQ · Pro 9.7 MAHcr9tGZ-8 · Pro 10.5 MAHcrxT3KZE · Pro 12.9 1st gen MAHcr94hNv8 · Pro 12.9 2nd gen MAHcr80hF7o. (iPad 10th gen = MAHca2gfpQQ.) Images show the colour line-up side by side (Apple's own layout).
 Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
+
+## Winter samples (2026-12-08) — new official photos
+| Product | Colour | Cut-out media | Used in | Source |
+|---|---|---|---|---|
+| Lenovo ThinkPad T14 (Gen 1 AMD) | Black | MAHdH1W5alY | DAHdH-0S_-E | cut-out of MAHdH460Zdo (Lenovo PSREF CT1_01) |
+| ASUS TUF Gaming A16 (2025, FA608) front | Grey | MAHdH-qAT3Y | DAHdH_iG0WA | cut-out of MAHdHxoEAs4 (asus.com gallery dlcdnwebimgs.asus.com/gain/d5e3167c-…/w1000) |
+| HP Chromebook x360 11 G1 | Grey | MAHdH73aYgI | DAHdHx_CVQ0 | cut-out of MAHdH2fC8qw (hp.com c05429484, only 573×430) |
+| Galaxy Tab A11+ (SM-X230) | Silver | MAHdHxPcyYw | DAHdHyg0HcA | cut-out of MAHdH26DciY (samsung.com/ae) |
+| Motorola razr 50 ultra | Midnight Blue | MAHdHw3JULQ | DAHdH0mg2bs p1 | cut-out of MAHdH3DNFMQ (motorola.com) |
+| Google Pixel 9a | Iris (front) | MAHdHy9oLEQ | DAHdH0mg2bs p2 | cut-out of MAHdH-AxqBs (store.google.com) |
+| Motorola edge 70 | Gadget Grey | MAHdH7M1_to | DAHdH6Q_3a0 | cut-out of MAHdH9vFGf4 (motorola.com/ae) |
+| Huawei nova 14 | Crystal Blue | MAHdHx_l5EE | DAHdH5XpHe4 p1 | cut-out of MAHdH96ZPZA (consumer.huawei.com) |
+| itel City 200 | Purple (back) | MAHdHxkkElY | DAHdH5XpHe4 p2 | itel-life.com (already transparent) |
+| AirPods Pro 3 | White | MAHdH1R_P4A | DAHdH0vNCEs | cut-out of MAHdH7IjwqQ (apple.com store) |
+| DJI Osmo Mobile 7 | Grey | MAHdH0PDXtw | DAHdH6sX6UM | cut-out of MAHdH5Pv3UQ (store.dji.com/ae) |
