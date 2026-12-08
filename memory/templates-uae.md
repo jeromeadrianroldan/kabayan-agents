@@ -149,4 +149,4 @@ Screen rows use a monitor icon; 3-row spec cards (p7, p12, p15, p16, p17) shrunk
 ## Brand New Motorola — full build (2026-12-08)
 DAHdIYvoGLM "UAE – Brand New Motorola – 2026-12-08 – v1" (copy of approved sample DAHdH6Q_3a0), 14 pages in sheet order MOTO-001..014:
 p1 PBRMw1rtZpgW00qr, p2 PBdnt76QWsnCMJTf, p3 PBVDGpN2h1lGt6xt, p4 PBGp4qp83Zss3jkS, p5 PBBS5vT34kzH4lns, p6 PBXZJKn9PKbXCVKF, p7 PB4LLkHdlqVDPW2m, p8 PB1S3HB6fSyZrJ7b, p9 PBJlqbpXbbH8bk1j, p10 PBgdGTbQF10NGMgR, p11 PBlxNfcDBQnffH4f (= sample Edge 70), p12 PBGPC2TMf360NHlY, p13 PBxxZ9C4ZZWr3b1X, p14 PBPNsLcJsFbgVZBT.
-Spec card = sample's 3 rows (RAM, STORAGE, BRAND NEW); "Dual SIM" not shown. p10 title font 80; 4-month box font 40 on p13/p14. JPGs drafts/brand-new-motorola/. Status: built, awaiting owner check.
+Spec card = sample's 3 rows (RAM, STORAGE, BRAND NEW); "Dual SIM" not shown. p10 title font 80; 4-month box font 40 on p13/p14. JPGs drafts/brand-new-motorola/. Status: APPROVED by owner 2026-12-08 (as built; original "signature" photo, Razr Fold back + open render).

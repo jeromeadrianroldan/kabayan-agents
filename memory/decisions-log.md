@@ -258,3 +258,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-08 — owner — UAE: Brand New Gaming Laptop (5 pages, DAHdH_iG0WA) APPROVED after the A16 photo on pages 2–3 was enlarged to match the other pages. Keep product photos the same visual size across pages of one category.
 - 2026-12-08 — owner — UAE: Brand New Android Tablet (17 pages, DAHdIf7sbus) APPROVED as built, including the photo choices: Honor Pad X9b (13") photo on the "X9b Max" page, Pad 10 photo for PaperMatte, X8b Space Gray (looks silver), Infinix XPad 30E Forest Green, A11 Wi-Fi photo on the 4G pages.
 - 2026-12-08 — owner — UAE: Preloved Motorola does NOT need a full category build (only the approved sample). Build Brand New Motorola (14 products) instead.
+- 2026-12-08 — owner — UAE: Brand New Motorola (14 pages, DAHdIYvoGLM) APPROVED as built, including the photo choices (original Motorola Signature, Razr Fold back + open render, first official colour per model).
