@@ -145,3 +145,8 @@ DAHdH_iG0WA "UAE – Brand New Gaming Laptop – 2026-12-08 – v1", 5 pages in 
 DAHdIf7sbus "UAE – Brand New Android Tablet – 2026-12-08 – v1" (copy of approved sample DAHdHyg0HcA), 17 pages in sheet order ATAB-001..017:
 p1 PBSXPWDbk7xzB6kR, p2 PBglLbHXJyFcmXKZ, p3 PBdDdYyMLYD6PZwy, p4 PBVD0vDJRXZrkgDf, p5 PBM768HD4GRfGFFH, p6 PBlz7YvLznXxJ35T, p7 PBBWp2cCMWFNNtNC, p8 PBdbcWdz90hy71nd, p9 PBkYRd1VQDQQJ92H, p10 PBVWh1TGDRLbj86B, p11 PB9LHMz266vhbZ5K, p12 PBvVBYRwVnY2ZRx9, p13 PBq6zJHxZMzXHK1C, p14 PB3l75yy2vvgbz3v, p15 PBx7M3D3tnlp0JNd, p16 PB9nh4cjfr6CFC3X, p17 PBhQrn1m9Z06gjLj.
 Screen rows use a monitor icon; 3-row spec cards (p7, p12, p15, p16, p17) shrunk. Pad X8b photo on p10/p11 set to 450 wide (bottom on the shadow) so it clears both cards. Lesson: resize image frames with `preserve_aspect_ratio:true` or the photo crops. JPGs drafts/android-tablet/. Status: APPROVED by owner 2026-12-08 (photos as built: X9b 13" photo for "X9b Max", Pad 10 photo for PaperMatte, X8b silver-looking Space Gray, Infinix Forest Green).
+
+## Brand New Motorola — full build (2026-12-08)
+DAHdIYvoGLM "UAE – Brand New Motorola – 2026-12-08 – v1" (copy of approved sample DAHdH6Q_3a0), 14 pages in sheet order MOTO-001..014:
+p1 PBRMw1rtZpgW00qr, p2 PBdnt76QWsnCMJTf, p3 PBVDGpN2h1lGt6xt, p4 PBGp4qp83Zss3jkS, p5 PBBS5vT34kzH4lns, p6 PBXZJKn9PKbXCVKF, p7 PB4LLkHdlqVDPW2m, p8 PB1S3HB6fSyZrJ7b, p9 PBJlqbpXbbH8bk1j, p10 PBgdGTbQF10NGMgR, p11 PBlxNfcDBQnffH4f (= sample Edge 70), p12 PBGPC2TMf360NHlY, p13 PBxxZ9C4ZZWr3b1X, p14 PBPNsLcJsFbgVZBT.
+Spec card = sample's 3 rows (RAM, STORAGE, BRAND NEW); "Dual SIM" not shown. p10 title font 80; 4-month box font 40 on p13/p14. JPGs drafts/brand-new-motorola/. Status: built, awaiting owner check.

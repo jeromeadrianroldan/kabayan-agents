@@ -1,0 +1,14 @@
+1 | UAE-BN-MOTO-001 | Motorola Moto G06 | 4GB/64GB | Dual SIM | 599 | 659 | 60 | 165/110/82/55
+2 | UAE-BN-MOTO-002 | Motorola Moto G06 | 4GB/128GB | Dual SIM | 699 | 769 | 70 | 192/128/96/64
+3 | UAE-BN-MOTO-003 | Motorola Moto G17 | 4GB/256GB | Dual SIM | 849 | 934 | 85 | 233/156/117/78
+4 | UAE-BN-MOTO-004 | Motorola Moto G35 5G | 8GB/128GB |  | 799 | 879 | 80 | 220/146/110/73
+5 | UAE-BN-MOTO-005 | Motorola Moto G37 5G | 4GB/128GB | Dual SIM | 849 | 934 | 85 | 233/156/117/78
+6 | UAE-BN-MOTO-006 | Motorola Moto G56 5G | 12GB/256GB |  | 949 | 1,044 | 95 | 261/174/130/87
+7 | UAE-BN-MOTO-007 | Motorola Moto G77 5G | 8GB/256GB | Dual SIM | 1,099 | 1,209 | 110 | 302/201/151/101
+8 | UAE-BN-MOTO-008 | Motorola Edge 50 5G | 12GB/512GB |  | 1,349 | 1,484 | 135 | 371/247/185/124
+9 | UAE-BN-MOTO-009 | Motorola Edge 60 5G | 12GB/512GB |  | 1,249 | 1,374 | 125 | 343/229/172/114
+10 | UAE-BN-MOTO-010 | Motorola Edge 70 Fusion 5G | 12GB/256GB |  | 1,349 | 1,484 | 135 | 371/247/185/124
+11 | UAE-BN-MOTO-011 | Motorola Edge 70 5G | 12GB/512GB |  | 1,799 | 1,979 | 180 | 495/330/247/165
+12 | UAE-BN-MOTO-012 | Motorola Razr 60 Ultra | 16GB/512GB |  | 3,299 | 3,629 | 330 | 907/605/454/302
+13 | UAE-BN-MOTO-013 | Motorola Signature | 16GB/512GB |  | 3,799 | 4,179 | 380 | 1,045/696/522/348
+14 | UAE-BN-MOTO-014 | Motorola Razr Fold | 16GB/512GB | 4400 → 4399 (owner rule: prices end in 9) | 4,399 | 4,839 | 440 | 1,210/806/605/403

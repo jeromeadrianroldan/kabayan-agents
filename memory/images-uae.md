@@ -117,3 +117,15 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | Honor Pad 10 | Gray | MAHdIXm64G4 | DAHdIf7sbus p14–15 | cut-out of MAHdIR1B2zs (honor.com/ae-en); also used for PaperMatte |
 | Honor MagicPad 4 | Gray | MAHdIS9cjws | DAHdIf7sbus p16 | cut-out of MAHdISDsIo0 (honor.com/ae-en) |
 | Infinix XPad 30E | Forest Green | MAHdIXEkzEc | DAHdIf7sbus p17 | cut-out of MAHdId3qcpA (infinix PH site; no gray found) |
+| Motorola moto g06 | PANTONE Arabesque | MAHdIQhaf3c | DAHdIYvoGLM p1–2 | cut-out of MAHdIdsSsd0 (motorola.com/we) |
+| Motorola moto g17 | PANTONE Alaskan Blue | MAHdIfBLibI | DAHdIYvoGLM p3 | cut-out of MAHdIRS3SJo (motorola.com/we) |
+| Motorola moto g35 5G | Guava Red | MAHdIandr8M | DAHdIYvoGLM p4 | cut-out of MAHdIYGubFQ (motorola.com/we) |
+| Motorola moto g37 5G | PANTONE Fuchsia Red | MAHdIXs6uP4 | DAHdIYvoGLM p5 | cut-out of MAHdIZhdT8w (motorola.com/we) |
+| Motorola moto g56 5G | PANTONE Dazzling Blue | MAHdIc2TZ7Q | DAHdIYvoGLM p6 | cut-out of MAHdIU_PE2w (motorola.com/we) |
+| Motorola moto g77 5G | PANTONE Black Olive | MAHdIVrZWLw | DAHdIYvoGLM p7 | cut-out of MAHdIXXZ4c4 (motorola.com/we) |
+| Motorola edge 50 | Jungle Green | MAHdIR4pdWY | DAHdIYvoGLM p8 | cut-out of MAHdIRVgsoQ (motorola.com/we) |
+| Motorola edge 60 | PANTONE Shamrock | MAHdIUkKq-I | DAHdIYvoGLM p9 | cut-out of MAHdIRb9SHI (motorola.com/we) |
+| Motorola edge 70 fusion | PANTONE Silhouette | MAHdIR16vRI | DAHdIYvoGLM p10 | cut-out of MAHdIX587UQ (motorola.com/we) |
+| Motorola razr 60 ultra | PANTONE Scarab | MAHdIco6tIs | DAHdIYvoGLM p12 | cut-out of MAHdIfwi6uc (motorola.com/we), open + closed |
+| Motorola signature | PANTONE Martini Olive | MAHdIX0Jebc | DAHdIYvoGLM p13 | cut-out of MAHdId4L_L4 (motorola.com/au) |
+| Motorola razr fold | PANTONE Lily White | MAHdIe0-Vvg | DAHdIYvoGLM p14 | cut-out of MAHdIRFcbKQ (motorola.com/us), back + open |
