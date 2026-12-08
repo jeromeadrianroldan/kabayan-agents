@@ -129,3 +129,4 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | Motorola razr 60 ultra | PANTONE Scarab | MAHdIco6tIs | DAHdIYvoGLM p12 | cut-out of MAHdIfwi6uc (motorola.com/we), open + closed |
 | Motorola signature | PANTONE Martini Olive | MAHdIX0Jebc | DAHdIYvoGLM p13 | cut-out of MAHdId4L_L4 (motorola.com/au) |
 | Motorola razr fold | PANTONE Lily White | MAHdIe0-Vvg | DAHdIYvoGLM p14 | cut-out of MAHdIRFcbKQ (motorola.com/us), back + open |
+| Preloved Windows Laptop photos (Dell/HP/Lenovo official, ~30 models) | various | see drafts/preloved-windows-laptop/photos-21-40.md | DAHdIlWAg9s | pages 1–20 photos: 3410, T470, 5490, 5400, 850 G3, 7200 2-in-1, 840 G5 (touch), 845 G7; p6 ProBook 430 G3 MAHdI_OJEYs; p34 EliteBook 1040 G4 MAHdI_AbAA8 |

@@ -259,3 +259,5 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-08 — owner — UAE: Brand New Android Tablet (17 pages, DAHdIf7sbus) APPROVED as built, including the photo choices: Honor Pad X9b (13") photo on the "X9b Max" page, Pad 10 photo for PaperMatte, X8b Space Gray (looks silver), Infinix XPad 30E Forest Green, A11 Wi-Fi photo on the 4G pages.
 - 2026-12-08 — owner — UAE: Preloved Motorola does NOT need a full category build (only the approved sample). Build Brand New Motorola (14 products) instead.
 - 2026-12-08 — owner — UAE: Brand New Motorola (14 pages, DAHdIYvoGLM) APPROVED as built, including the photo choices (original Motorola Signature, Razr Fold back + open render, first official colour per model).
+- 2026-12-08 — owner — UAE: Preloved Windows Laptop UAE-PL-WIN-006 "HP EliteBook 430 G3" is the HP ProBook 430 G3 (page title + Control Center name to be corrected). Acer Spin (015, 017) and Microsoft Surface (030) pages keep a placeholder photo for now.
+- 2026-12-08 — owner — UAE: UAE-PL-WIN-034 "HP EliteBook x360 1040 G4" is the HP EliteBook 1040 G4 (clamshell, not x360) — page title + Control Center name to be corrected.

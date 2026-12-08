@@ -1,0 +1,39 @@
+# Photos p21–40 (UAE Preloved Windows Laptop), official sources only
+
+Every photo below was uploaded to Canva and its background was removed. I checked each cut-out thumbnail: the whole laptop is there, the edges are clean and nothing is cropped. The "Size" column gives the source size in px. Where the source was small, I upscaled it 2× on Dell's server (Scene7), so it may look soft at large sizes.
+
+| Page(s) | Model | Original media id | Cut-out media id | Source URL | Colour shown | Note |
+|---|---|---|---|---|---|---|
+| 21, 31 | Lenovo ThinkPad T14 | — | MAHdH1W5alY (reuse) | — | — | Already done, skipped |
+| 22 | Dell Latitude 5310 | MAHdIg519t4 | MAHdIvQuX5M | https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/latitude-notebooks/13-5310/media-gallery/laptop_latitude_13_5310_gallery_1.psd?fmt=png-alpha&wid=2000 | Grey (titan grey) | Open 3/4 view (left side), 2000×1245. From the Dell product page gallery (spd/latitude-13-5310-laptop) |
+| 23 | Dell Latitude 5420 | MAHdIthWelM | MAHdIo-M_WI | https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/latitude-notebooks/14-5420/media-gallery/la5420nt_cnb_00055lf110_gy_5000x5000_gettyimages-1254825733.psd?fmt=png-alpha&wid=2000 | Grey | Open 3/4 view, non-touch, 2000×1271. Standard 5420 from spd/latitude-5420-laptop. NOT the 5420 Rugged, which uses the slug latitude-14-5420-laptop |
+| 24 | HP Elite Dragonfly (G1) | MAHdIqqLypk | MAHdIqMqrEk | https://hp.widen.net/content/gbndzxjmrx/png/gbndzxjmrx.png?w=2000&dpi=72&color=ffffff00 | Dragonfly Blue | Open, straight FRONT view (no official 3/4 view found for G1), 2000×1700. Image from HP Support for "HP Elite Dragonfly Notebook PC" (series 29734587 / 7WK09AV) |
+| 25 | HP EliteBook x360 1030 G3 | MAHdIqYhD54 | MAHdIk4PCvs | https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c06056915.png | Silver | Laptop mode, open 3/4 view. Small source: 573×430. From hp.com shop gallery (4TB96UT) |
+| 26, 27 | HP ZBook Firefly 14 G7 | MAHdIj0iJKQ | MAHdIqKx7TQ | https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c06659221.png | Grey (silver-grey) | Straight FRONT view, only 400×400 (small). This is the image HP Support uses for this model. HP's image server also has 3/4 shots from the same photo shoot (c06659205–c06659211), but no page labels them, so I could not confirm they are the 14" and not the Firefly 15 G7. Not used |
+| 28 | HP ProBook 640 G4 | MAHdIrmKhmY | MAHdIvTb2LI | https://hp.widen.net/content/jl4gyovnd5/png/jl4gyovnd5.png?w=2000&dpi=72&color=ffffff00 | Silver | Open 3/4 view, 2000×1700. From hp.com shop gallery (3XJ66UT) |
+| 29 | HP ZBook 14u G5 | MAHdIjbRa3w | MAHdIrj8yFQ | https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c05956684.png | Silver-grey | Open 3/4 view. Small source: 573×430. From hp.com shop gallery (hp-zbook-14u-g5-mobile-workstation) |
+| 30 | MICROSOFT SURFACE | — | — | — | — | Skipped. Model unclear, keep placeholder ("Needs check") |
+| 32 | Dell Vostro 5481 | MAHdIuGmFrY | MAHdIq0tHvI | https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/vostro-notebooks/14-5481/global-spi/notebook-vostro-14-5481-ice-gray-campaign-hero-504x350-ng.psd?fmt=png-alpha&wid=1008 | Ice grey (dark lid edge) | Open 3/4 view. Native size is only 504×350 (Dell campaign hero) |
+| 33 | Dell Latitude 7410 | MAHdIqa_7bY | MAHdIqxeGTM | https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/latitude-notebooks/14-7410/global-spi/ng/notebook-latitude-14-7410-campaign-hero-504x350-ng.psd?fmt=png-alpha&wid=1008 | Dark grey | Clamshell, open 3/4 view. Native 504×350. Assumed the clamshell 7410 (the 2-in-1 is a separate model, "14-7410-touch") |
+| 34 | HP EliteBook x360 1040 G4 | — | — | — | — | **Not found. Needs check.** HP never made an "EliteBook x360 1040 G4": the x360 1040 starts at G5 (8th gen). The 1040 G4 is the clamshell "HP EliteBook 1040 G4" (7th/8th gen). Ask the owner which it is (8th-gen i7 fits both). Nothing uploaded |
+| 35 | Dell Latitude 7430 2-in-1 | MAHdIqlLiYw | MAHdIq1P2n4 | https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/latitude-notebooks/14-7430/media-gallery/notebook-latitude-14-7430-t-gray-gallery-5.psd?fmt=png-alpha&wid=2000 | Grey | Laptop mode, open 3/4 view, 2000×1138. From the Dell spd/latitude-14-7430-2-in-1-laptop gallery |
+| 36 | Dell Latitude 7300 | MAHdImmi8GA | MAHdIsUMsdc | https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/latitude-notebooks/13-7300/global-spi/ng/notebook_latitude_13_7300_campaign_hero_504x350_ng.psd?fmt=png-alpha&wid=1008 | Black (carbon) | Open 3/4 view. Native 504×350 |
+| 37 | Dell Latitude 7490 | MAHdIlPq9O8 | MAHdIl9wNOk | https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/latitude-notebooks/14-7490/touch/notebooks-latitude-14-7490t-campaign-hero-504x350-ng.psd?fmt=png-alpha&wid=1008 | Black | Straight FRONT view (no official 3/4 view of a single 7490 found). Native 504×350. Dell file is the touch variant, which looks the same from outside |
+| 38 | Dell Latitude 7470 (E7470) | MAHdIg9wMq8 | MAHdIkOavSQ | https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/latitude-notebooks/14-e7470-non-touch/global-spi/notebook-latitude-14-e7470-non-touch-black-right-hero-504x350.psd?fmt=png-alpha&wid=1008 | Black | Open 3/4 view, non-touch. Native 504×350 |
+| 39 | Dell Latitude 7480 | MAHdIrznmAY | MAHdIn1750Q | https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/latitude-notebooks/14-7480/non-touch/hero/laptop-latitude-14-7480-non-touch-pol-hero-504x350.psd?fmt=png-alpha&wid=1008 | Black | Open 3/4 view, non-touch. Native 504×350. From the Dell spd/latitude-14-7480-laptop page |
+| 40 | Dell Latitude 5401 | MAHdIm32q-k | MAHdImVq02Q | https://i.dell.com/is/image/DellContent/content/dam/images/products/laptops-and-2-in-1s/latitude/14-5401-non-touch/la5401nt-cnb-00055lf110-bk.psd?fmt=png-alpha&wid=2000 | Black | Open 3/4 view, non-touch, 2000×1315. From the Dell spd/latitude-14-5401-laptop gallery |
+
+## Notes for the designer
+- Front views, not 3/4: Dragonfly G1 (p24), Firefly 14 G7 (p26/27) and Latitude 7490 (p37). No official 3/4 shot of the exact model could be confirmed for these.
+- Small sources: every 504×350 Dell hero, the HP 573×430 images (p25, p29) and the Firefly at 400×400 (p26/27). At about 500–540 px wide they are usable, but check for softness on the thumbnail.
+- The cut-outs keep their transparent padding. Dragonfly and ProBook have the most because the HP source canvases were near-square.
+
+## Extra photos (owner corrections, 2026-12-08)
+
+| Page | Model | Canva media id | Source (official) | Notes |
+|---|---|---|---|---|
+| 6 | HP ProBook 430 G3 | MAHdI_OJEYs | https://hp.widen.net/content/joftsxe0zj/png/joftsxe0zj.png (support.hp.com series 7834547) | 2048x1741 transparent PNG, front view; title fixed to "HP / ProBook 430 G3" |
+| 34 | HP EliteBook 1040 G4 | MAHdI_AbAA8 | https://hp.widen.net/content/uxknvpxi6p/png/uxknvpxi6p.png (support.hp.com series 11623738) | 2048 px transparent PNG, front view; title fixed to "HP / EliteBook 1040 G4" |
+| 1, 2, 3, 10 | Dell Latitude 7280 / 5480 / E5450 / 5270 | — (T14 placeholder kept) | Dell support images tried (i.dell.com ...-ss-imperial-500-ng) | Not usable: size badges printed over the screen, 500 px only; E5450 page has no image; 5270 slug invalid. Owner photo needed. |
+
+Laptop size pass (task C): moved photos on pages 4, 5, 11, 12, 25, 39 down/left so all sit near the page-19 baseline (bottom ~560-580, right edge ~1035-1045). Page 19 untouched.
