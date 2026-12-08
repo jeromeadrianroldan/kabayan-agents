@@ -130,3 +130,16 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | Motorola signature | PANTONE Martini Olive | MAHdIX0Jebc | DAHdIYvoGLM p13 | cut-out of MAHdId4L_L4 (motorola.com/au) |
 | Motorola razr fold | PANTONE Lily White | MAHdIe0-Vvg | DAHdIYvoGLM p14 | cut-out of MAHdIRFcbKQ (motorola.com/us), back + open |
 | Preloved Windows Laptop photos (Dell/HP/Lenovo official, ~30 models) | various | see drafts/preloved-windows-laptop/photos-21-40.md | DAHdIlWAg9s | pages 1–20 photos: 3410, T470, 5490, 5400, 850 G3, 7200 2-in-1, 840 G5 (touch), 845 G7; p6 ProBook 430 G3 MAHdI_OJEYs; p34 EliteBook 1040 G4 MAHdI_AbAA8 |
+| Apple AirPods 4 | White | MAHdJGXQlbI | DAHdJMsc-3M p1–2 | cut-out of MAHdJLA2xiY (Apple store MXP63) |
+| Apple AirPods Pro 2 | White | MAHdJPxOqK8 | DAHdJMsc-3M p4 | cut-out of MAHdJPjinjo (Apple store MTJV3) |
+| Apple AirPods 3 (Lightning case) | White | MAHdJFcAl3s | DAHdJMsc-3M p5 | cut-out of MAHdJDWIUU0 (Apple store MPNY3) |
+| Apple 70W USB-C adapter (UAE plug) | White | MAHdJDCsIks | DAHdJMsc-3M p6 | cut-out of MAHdJNuj0Do (MQLN3_GEO_AE) |
+| Apple 140W USB-C adapter (UAE plug) | White | MAHdJOdfY_o | DAHdJMsc-3M p7 | cut-out of MAHdJBgYbDE (MW2M3_GEO_AE) |
+| Apple 20W USB-C adapter (UAE plug) | White | MAHdJAaVsvM | DAHdJMsc-3M p8 | cut-out of MAHdJCD4k0Y (MHJF3) |
+| Apple USB-C to USB-C cable (1m woven) | White | MAHdJMqUudc | DAHdJMsc-3M p9 | cut-out of MAHdJOkWHrE (MW493) |
+| Apple USB-C to Lightning cable | White | MAHdJC86fBI | DAHdJMsc-3M p10 | cut-out of MAHdJAPaMpk (MUQ93) |
+| Apple EarPods (USB-C) | White | MAHdJLlS-90 | DAHdJMsc-3M p11 | cut-out of MAHdJMk5lSM (MTJY3) |
+| Apple EarPods (Lightning) | White | MAHdJNEVEws | DAHdJMsc-3M p12 | cut-out of MAHdJKC4yCg (MMTN2) |
+| Apple Pencil (USB-C) | White | MAHdJM7B-X4 | DAHdJMsc-3M p13 | cut-out of MAHdJMpZ07I (MUWA3) |
+| Apple Pencil Pro | White | MAHdJATyYbw | DAHdJMsc-3M p14 | cut-out of MAHdJLwTRaM (MX2D3) |
+| Apple Pencil (2nd gen) | White | MAHdJMlqTH0 | DAHdJMsc-3M p15 | cut-out of MAHdJG8lCLY (MU8F2) |
