@@ -120,3 +120,9 @@ NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Lapt
 - Report page HG7BUugg8jyvBPFwhJUy4t: still 12/12 `approve` (25 Nov), no new or changed answers → no sheet/bridge changes, no phone alert.
 - Still open: cycle 2's 96 Approved rows (from Mon 14 Dec) need the cloud Scheduler (kabayan-agents env), incl. caption-hook fixes; posted/failed check of cycle-1 posts also needs the cloud Scheduler.
 - NEXT: Monday 7 Dec timer (not a cycle start). Report Sunday 13 Dec (cycle 2 already approved → status/reminder; Christmas categories need captions + owner approval before they can join a cycle).
+
+## 2026-12-08 — UAE new categories from "Dubai Master Price list 2026" (Fixer, local session)
+- Owner approved adding 16 new Control Center – UAE tabs (see decisions log 2026-12-08). Draft ready: `drafts/uae-new-tabs-2026-12-08.md` (195 rows, ~48 flagged "Needs check").
+- BLOCKED: (1) Google Drive connector not connected in the local session → can't read Control Center headers or drop the bridge command; (2) owner answers pending: Installment Yes/No per new tab, warranty text per tab, China phones (Airtab/Sumax/Calus) preloved or new, Combo 018 (449) vs Combo 001 (399) same items, Motorola Edge 70 12/512 listed at 1,749 and 1,799, unclear names (see .md), small prices not ending in 9, Gaming laptops (5 ASUS TUF) as a new tab?
+- Not in scope yet (owner to decide): new rows in existing tabs — Preloved Samsung (~41 in sheet vs 27), Windows Laptop list changed, Speakers +PartyBox Club 120.
+- NEXT: connect Drive → read Control Center headers → build bridge command (create_sheet + append per tab, formulas per BLUEPRINT §6) → Researcher specs/retail prices.
