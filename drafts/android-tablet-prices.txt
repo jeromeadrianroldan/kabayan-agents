@@ -1,0 +1,17 @@
+UAE-BN-ATAB-001 | Samsung Galaxy Tab A11 8.7" Wi-Fi | 4GB/64GB |  | SM-X133 | cash 599 | was 659 | save 60 | 165/110/82/55
+UAE-BN-ATAB-002 | Samsung Galaxy Tab A11 8.7" Wi-Fi | 8GB/128GB |  | SM-X133 | cash 799 | was 879 | save 80 | 220/146/110/73
+UAE-BN-ATAB-003 | Samsung Galaxy Tab A11 8.7" 4G | 4GB/64GB |  | SM-X135 | cash 649 | was 714 | save 65 | 178/119/89/59
+UAE-BN-ATAB-004 | Samsung Galaxy Tab A11 8.7" 4G | 8GB/128GB |  | SM-X135 | cash 799 | was 879 | save 80 | 220/146/110/73
+UAE-BN-ATAB-005 | Samsung Galaxy Tab A11+ Wi-Fi | 6GB/128GB | TDRA | SM-X230 | cash 899 | was 989 | save 90 | 247/165/124/82
+UAE-BN-ATAB-006 | Samsung Galaxy Tab A11+ 5G | 6GB/128GB | TDRA | SM-X236 | cash 1099 | was 1209 | save 110 | 302/201/151/101
+UAE-BN-ATAB-007 | Samsung Galaxy Tab A11+ Wi-Fi | 8GB/256GB |  | SM-X230 | cash 1199 | was 1319 | save 120 | 330/220/165/110
+UAE-BN-ATAB-008 | Honor Pad X7 8.7" Wi-Fi | 4GB/128GB |  |  | cash 599 | was 659 | save 60 | 165/110/82/55
+UAE-BN-ATAB-009 | Honor Pad X7 8.7" 4G | 4GB/128GB |  |  | cash 649 | was 714 | save 65 | 178/119/89/59
+UAE-BN-ATAB-010 | Honor Pad X8b 11" Wi-Fi | 4GB/64GB |  |  | cash 749 | was 824 | save 75 | 206/137/103/69
+UAE-BN-ATAB-011 | Honor Pad X8b 11" Wi-Fi | 4GB/128GB |  |  | cash 799 | was 879 | save 80 | 220/146/110/73
+UAE-BN-ATAB-012 | Honor Pad X9b Max Wi-Fi | 4GB/128GB |  |  | cash 1099 | was 1209 | save 110 | 302/201/151/101
+UAE-BN-ATAB-013 | Honor Pad X9a 11" Wi-Fi | 8GB/128GB |  |  | cash 1149 | was 1264 | save 115 | 316/211/158/105
+UAE-BN-ATAB-014 | Honor Pad 10 12" Wi-Fi | 8GB/256GB |  |  | cash 1449 | was 1594 | save 145 | 398/266/199/133
+UAE-BN-ATAB-015 | Honor Pad 10 PaperMatte Edition Wi-Fi | 8GB/256GB |  |  | cash 1499 | was 1649 | save 150 | 412/275/206/137
+UAE-BN-ATAB-016 | Honor MagicPad 4 Wi-Fi | 12GB/256GB |  |  | cash 3299 | was 3629 | save 330 | 907/605/454/302
+UAE-BN-ATAB-017 | Infinix XPad 30E 4G | 4GB/128GB |  |  | cash 799 | was 879 | save 80 | 220/146/110/73

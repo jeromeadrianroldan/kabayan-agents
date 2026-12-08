@@ -140,3 +140,8 @@ Draft shape: `.claude/skills/copywriter/SKILL.md`. Add rows only after the owner
 
 ## Brand New Gaming Laptop — full build (2026-12-08)
 DAHdH_iG0WA "UAE – Brand New Gaming Laptop – 2026-12-08 – v1", 5 pages in sheet order: p1 GAME-001 (PBB3Cy2Z6c2n380f, no chip row), p2 GAME-002 (PBSXPWDbk7xzB6kR, approved sample), p3 GAME-003 (PBHfBbZ5QF7b6PT7), p4 GAME-004 (PBj4m0XScs2M3L0N), p5 GAME-005 (PBsvHRw5fsJDyzcv). DOS rows use a terminal icon (never the Windows logo). A16 photo (MAHdH-qAT3Y) on p2/p3 enlarged to a 620×620 frame at top 270 / left 230 so it matches p1/p4/p5 (owner 2026-12-08). JPGs drafts/gaming-laptop/. Status: APPROVED by owner 2026-12-08.
+
+## Brand New Android Tablet — full build (2026-12-08)
+DAHdIf7sbus "UAE – Brand New Android Tablet – 2026-12-08 – v1" (copy of approved sample DAHdHyg0HcA), 17 pages in sheet order ATAB-001..017:
+p1 PBSXPWDbk7xzB6kR, p2 PBglLbHXJyFcmXKZ, p3 PBdDdYyMLYD6PZwy, p4 PBVD0vDJRXZrkgDf, p5 PBM768HD4GRfGFFH, p6 PBlz7YvLznXxJ35T, p7 PBBWp2cCMWFNNtNC, p8 PBdbcWdz90hy71nd, p9 PBkYRd1VQDQQJ92H, p10 PBVWh1TGDRLbj86B, p11 PB9LHMz266vhbZ5K, p12 PBvVBYRwVnY2ZRx9, p13 PBq6zJHxZMzXHK1C, p14 PB3l75yy2vvgbz3v, p15 PBx7M3D3tnlp0JNd, p16 PB9nh4cjfr6CFC3X, p17 PBhQrn1m9Z06gjLj.
+Screen rows use a monitor icon; 3-row spec cards (p7, p12, p15, p16, p17) shrunk. Pad X8b photo on p10/p11 set to 450 wide (bottom on the shadow) so it clears both cards. Lesson: resize image frames with `preserve_aspect_ratio:true` or the photo crops. JPGs drafts/android-tablet/. Status: built, awaiting owner check.

@@ -109,3 +109,11 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | ASUS TUF Gaming A15 (FA506) front | Eclipse Gray | MAHdID6-_gg | DAHdH_iG0WA p1 | asus.com/au 2021 TUF A15 gallery (gain/c8b73920-…/w1000, already transparent) |
 | ASUS TUF Gaming F16 (2024, FX607) front | Mecha Gray | MAHdIN4lZxM | DAHdH_iG0WA p4 | asus.com/sa-en (gain/eb0e865a-…/w1000) |
 | ASUS TUF Gaming F16 (2025, FX608) front | Gray | MAHdIOmqSGM | DAHdH_iG0WA p5 | asus.com/sa-en (gain/f129eb8a-…/w1000) |
+| Samsung Galaxy Tab A11 (8.7") | Gray | MAHdIa-fHBo | DAHdIf7sbus p1–4 | cut-out of MAHdIdXQZWQ (samsung.com/ae; Wi-Fi photo also used for 4G pages) |
+| Honor Pad X7 | Gray | MAHdIfxRubE | DAHdIf7sbus p8–9 | cut-out of MAHdIaIjKhI (honor.com/ae-en) |
+| Honor Pad X8b | Space Gray (looks silver) | MAHdIdzqzY8 | DAHdIf7sbus p10–11 | cut-out of MAHdIatmtCc (honor.com/ae-en) |
+| Honor Pad X9b (listed 13") | Silver | MAHdIaVyw1Q | DAHdIf7sbus p12 | cut-out of MAHdIfDZrlg (honor.com/ae-en) — "X9b Max" name needs owner check |
+| Honor Pad X9a | Gray | MAHdIXKS7Vo | DAHdIf7sbus p13 | cut-out of MAHdITyHLCY (honor.com/ae-en) |
+| Honor Pad 10 | Gray | MAHdIXm64G4 | DAHdIf7sbus p14–15 | cut-out of MAHdIR1B2zs (honor.com/ae-en); also used for PaperMatte |
+| Honor MagicPad 4 | Gray | MAHdIS9cjws | DAHdIf7sbus p16 | cut-out of MAHdISDsIo0 (honor.com/ae-en) |
+| Infinix XPad 30E | Forest Green | MAHdIXEkzEc | DAHdIf7sbus p17 | cut-out of MAHdId3qcpA (infinix PH site; no gray found) |
