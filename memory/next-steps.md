@@ -136,4 +136,4 @@ NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Lapt
 - DONE: 11 winter samples APPROVED (memory/templates-uae.md "Winter samples"). Designs tab rows 75–85 CONFIRMED ok.
 - NEXT: build full category files ONE AT A TIME. Ask the owner first which category to build; wait for OK. Chromebook = template only (do not build).
 - Open owner questions: itel City 200 "5G" vs 4.5G; AirPods Pro 3 photo; product colours (Tab A11+ silver, Pixel 9a, Edge 70); Combo podiums + condition wording; 14 new Preloved Samsung pages still to build.
-- DONE 2026-12-08: Brand New Gaming Laptop 5 pages built (DAHdH_iG0WA), checked, Designs row sent (UAE_20261208-1800_designs-gaming-laptop.txt). Awaiting owner check. Then ask owner which category is next.
+- DONE 2026-12-08: Brand New Gaming Laptop 5 pages built (DAHdH_iG0WA) and APPROVED by owner (A16 photo enlarged on p2/p3). Designs rows: 86 (awaiting) + approval row (UAE_20261208-1900_designs-gaming-laptop-approved.txt). NEXT: ask owner which category to build next (one at a time; Chromebook stays template-only).
