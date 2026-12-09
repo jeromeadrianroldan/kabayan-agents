@@ -169,3 +169,20 @@ Photos + spec lines from the owner's original DAHRsrM4USU (read only): HP G6/G5 
 DAHdKR5XRJk "UAE – Gadgets Accessories – 2026-12-08 – v1" (from approved sample DAHdH6sX6UM). Owner built pages for GAD-001, 002, 003, 006, 015, 016, 019 at home (2026-12-08); the other 28 were added 2026-12-09. 35 pages in ID order (page N = UAE-GAD-0NN). Page ids:
 001 PB95NC67DSYG1Bgs, 002 PBXPlLqSXBDgg6Hg, 003 PB3CpbRTmQ7QgwxV, 004 PBmdyRDlDP7fjnV1, 005 PBs3fhCBzmqM5RP0, 006 PBjMSpwgG9tNqDSx, 007 PBJZYwjPQMJF9Pg0, 008 PBPRyz3LSNkq2nRY, 009 PBswtb5FFQb3TxZm, 010 PBrDkh92cQWGpPT6, 011 PBv77rfHmmTfQwwQ, 012 PBLVmssGV376nVnP, 013 PBG36WJJwGTlwlQY, 014 PBplBZ2k2PZhrTg6, 015 PBSTQGjSjc0JgH9R, 016 PBPGjRG71CGXVqgh, 017 PBXzvnpf07p54Hdh, 018 PBfH2fYGb7vRk1Z4, 019 PBltZl1K1gR11mkT, 020 PBX5XSz4sN36SD33, 021 PBYnzhDBYPL873Cf, 022 PB3pmmYDPmJY74np, 023 PBHWxKNDXZMYgdSz, 024 PBP0CXPwh68lQXvC, 025 PBcs0ftXnFNPycKw, 026 PB2L9c8pQdx4Kc0K, 027 PBw9cskqfLhx9Y6y, 028 PBFyj3GgMjz091Dl, 029 PBBXD5DYNfHL0Cqx, 030 PBSCfs7VYYvgCL0X, 031 PB1kK1Ygv2hZv06r, 032 PB0yrLCcYRY02vv3, 033 PB2Ck3HBypknYLSn, 034 PBXPC6YwD06mN0JQ, 035 PBTNk4k3PjV8Bjkv.
 Cash only; WAS = round(cash×1.1), SAVE = WAS − cash. Photos 2026-12-09: 22 former placeholders replaced (Researcher; list + media ids in drafts/gadgets-accessories/photos.md) — 7 exact (008, 012, 017, 018, 021, 023, 028) and 15 REPRESENTATIVE lookalikes (owner OK 2026-12-09) (004, 005, 007, 009, 010, 011, 020, 022, 024, 025, 026, 027, 033, 034, 035). Owner photos 2026-12-09: 029 HainoTeko MK-44 (MAHdNPzinzQ, cut-out MAHdNHlZLVE), 013 Anker 20W UK plug (MAHdNIdBOds, cut-out MAHdNGYvulU). No placeholders left. JPGs drafts/gadgets-accessories/. Status: APPROVED by owner 2026-12-09.
+
+## Winter samples — 12 existing categories (2026-12-09) — WAITING for owner approval
+JPGs drafts/winter-samples-2/ (brief there). Copies only; sources untouched. All keep WITH WARRANTY + tabby/tamara.
+| NN | Category | Sample design | Product | Layout / theme |
+|---|---|---|---|---|
+| 21 | Brand New Honor | DAHdNfbAEEo | HON-007 600 Lite 8/256 1,299 | Honor layout, dark teal aurora (bg MAHdNc3O6ro) |
+| 22 | Brand New Redmi | DAHdNb6V-ug | RDM-010 Note 17 Pro Max 8/256 1,749 | Honor layout, light icy (MAHdNV0enpQ), footer "REDMI" text |
+| 23 | Brand New Oppo | DAHdNQLYJV0 | OPPO-014 Reno16 Pro 12/512 3,399 | Honor layout, dark violet aurora (MAHdNek-zlc), footer "OPPO" |
+| 24 | Brand New Vivo | DAHdNZkYI3Q | VIVO-001 Y21 5G 4/256 1,099 | Honor layout, light frost aqua (MAHdNeAee9M), footer "vivo" |
+| 25 | Brand New POCO | DAHdNVWMaOE | POCO-004 M8 Pro 8/512 1,449 | own, dark navy/teal aurora (MAHdNRxLEHs) |
+| 26 | Brand New Realme | DAHdNdEaZao | RLM-003 C100 5G 4/128 899 | own, light icy (MAHdNVGEUpU) |
+| 27 | Brand New Infinix | DAHdNSoGqok | INF-004 Note 60 Pro 8/256 1,599 | own, dark violet/magenta (MAHdNfLN6jg); photo silver vs CC Black |
+| 28 | Speakers & Headphones | DAHdNYTcnWk | JBL-005 Flip 6 399 | own, light glacier (MAHdNeLXiMg); no installments in layout |
+| 29 | Brand New iPhone 17 | DAHdNfdXVHg | IP17-001 17 Air 256 Blue TDRA 3,599 | own, dark emerald aurora (MAHdNXf1Z8M); new Sky Blue photo MAHdNXeAIh8; "UP TO 30% OFF" removed |
+| 30 | Preloved iPhones | DAHdNXt7UQM | PL-IP-042 16 Pro 256 2,999 | own, light icy silver (MAHdNecpG2A) |
+| 31 | Brand New Apple Watch | DAHdNRuWy7g | AW-007 Ultra 3 49mm 2,699 | own, dark indigo aurora (MAHdNRi27Bg) |
+| 32 | Brand New MacBook | DAHdNU_8rQA | MAC-005 Air 13 M5 16/512 5,399 | own, light frost pines (MAHdNUH9Owg) |
