@@ -146,3 +146,4 @@ NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Lapt
 - 2026-12-09: Gadgets Accessories photos: 22 of 23 placeholders replaced (7 exact, 15 representative lookalikes to confirm); 029 MK44 still placeholder. Awaiting owner check.
 - 2026-12-09: owner OK'd the 15 Gadgets lookalike photos. Open: 029 MK44 photo, 013 plug, Samsung colours; then category approval.
 - 2026-12-09: owner OK'd GAD-013 photo and Samsung watch colours. Open: 029 MK44 photo; category approval.
+- 2026-12-09: Gadgets 013 + 029 owner photos in; all 35 pages have real photos. Awaiting category approval.
