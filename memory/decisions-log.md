@@ -269,3 +269,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-09 — owner — UAE: Gadgets Accessories (DAHdKR5XRJk) — the 15 representative lookalike photos are OK to post (004, 005, 007, 009, 010, 011, 020, 022, 024, 025, 026, 027, 033, 034, 035; list in drafts/gadgets-accessories/photos.md). Still open: 029 MK44 placeholder, 013 plug type, Samsung watch colours 030–032.
 - 2026-12-09 — owner — UAE: Gadgets Accessories — GAD-013 Anker PowerPort III Nano photo (US flat-pin plug) OK as is; Samsung watch colours OK as is (030 SM-R500 black, 031 SM-R860 black, 032 SM-R900 graphite).
 - 2026-12-09 — owner — UAE: Gadgets Accessories — owner sent photos: GAD-029 = HainoTeko MK-44 wireless speaker with mic; GAD-013 = Anker 20W USB-C adapter with UK plug (replaces the US-plug photo).
+- 2026-12-09 — owner — UAE: Gadgets Accessories (35 pages, DAHdKR5XRJk) APPROVED, incl. the 15 representative photos, owner photos on 013 and 029, Samsung watch colours.
