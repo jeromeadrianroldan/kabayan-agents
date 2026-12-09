@@ -154,3 +154,4 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | Samsung Galaxy Watch4 40mm SM-R860 black (GAD-031) | MAHdMymS940 | (transparent) | samsung.com/ae |
 | Samsung Galaxy Watch5 40mm SM-R900 graphite (GAD-032) | MAHdM-jYz-Q | (transparent) | samsung.com/ae |
 | realme Buds T100 (not used — cut-out kept banner stripes) | MAHdMwMzSss | MAHdMy3oplo | realme.com/global |
+| Gadgets photos 2026-12-09 (Researcher) | see drafts/gadgets-accessories/photos.md | cut-outs for GAD-004..035 | exact vs representative marked |
