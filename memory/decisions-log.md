@@ -276,3 +276,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-09 — owner — UAE: winter samples Honor, POCO, Oppo, Redmi, iPhone 17, Apple Watch, Realme — background too bright/busy, text hard to read → change to a much more SIMPLE background (calm, low-detail, muted; nothing bright behind the text).
 - 2026-12-09 — owner — UAE: the simple backgrounds are now TOO plain — keep the calm background but add winter elements from Canva's Elements library (snowflakes, frost, icicles, snowy pine branches etc.) around the edges.
 - 2026-12-09 — owner — UAE: winter elements are good but placement is not good; use DIFFERENT elements per category (not the same set on all).
+- 2026-12-09 — owner — UAE: winter samples: remove Oppo mountains (MAHdNu29O-Q), Honor snow bank under the phone (MAHdNm3LyY8), POCO ice crystals below the phone (MAHdNlROYDA). Redmi hanging snowflakes OK.
