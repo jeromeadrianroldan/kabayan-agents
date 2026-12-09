@@ -273,3 +273,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-09 — owner — UAE: no full winter build for Brand New Huawei, Brand New Itel & Nokia, Brand New China Phones (keep their approved winter samples only).
 - 2026-12-09 — owner — UAE: for the winter designs of the 12 categories without Christmas, use the Honor layout (owner's Honor X6C page: left stack of 4/6/8/12-month pills, red 'New Price' pill, dark struck 'Original Price' pill, red SAVE circle, phone photo right, footer address / brand + WITH WARRANTY / WhatsApp) for about 4 Android phone categories — not all. Which 4: owner to choose.
 - 2026-12-09 — owner — UAE: Honor layout for winter = Brand New Honor, Redmi, Oppo, Vivo.
+- 2026-12-09 — owner — UAE: winter samples Honor, POCO, Oppo, Redmi, iPhone 17, Apple Watch, Realme — background too bright/busy, text hard to read → change to a much more SIMPLE background (calm, low-detail, muted; nothing bright behind the text).

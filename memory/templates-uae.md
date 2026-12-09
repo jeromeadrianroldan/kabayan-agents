@@ -186,3 +186,4 @@ JPGs drafts/winter-samples-2/ (brief there). Copies only; sources untouched. All
 | 30 | Preloved iPhones | DAHdNXt7UQM | PL-IP-042 16 Pro 256 2,999 | own, light icy silver (MAHdNecpG2A) |
 | 31 | Brand New Apple Watch | DAHdNRuWy7g | AW-007 Ultra 3 49mm 2,699 | own, dark indigo aurora (MAHdNRi27Bg) |
 | 32 | Brand New MacBook | DAHdNU_8rQA | MAC-005 Air 13 M5 16/512 5,399 | own, light frost pines (MAHdNUH9Owg) |
+Redo 2026-12-09 (owner: simpler, less bright backgrounds): 21 Honor bg MAHdNS9jeQ8 dark teal · 22 Redmi MAHdNQYHg64 muted grey-blue (photo cut-out MAHdNYJR_4s) · 23 Oppo MAHdNUw-4-M deep indigo · 25 POCO MAHdNUCf8TE deep navy · 26 Realme MAHdNRA15GU pale slate grey-blue · 29 iPhone 17 MAHdNWV3HfA dark teal + logo MAHQ-AGJz04 added, SAVE circle #0369a1 · 31 Apple Watch MAHdNTNZ-dk deep indigo + dark panel behind price. Still waiting for owner approval.
