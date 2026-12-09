@@ -148,3 +148,4 @@ NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Lapt
 - 2026-12-09: owner OK'd GAD-013 photo and Samsung watch colours. Open: 029 MK44 photo; category approval.
 - 2026-12-09: Gadgets 013 + 029 owner photos in; all 35 pages have real photos. Awaiting category approval.
 - DONE 2026-12-09: Gadgets Accessories 35 pages (DAHdKR5XRJk) APPROVED by owner. Bridge UAE_20261209-0800 + approval UAE_20261209-0900. NEXT: ask owner which category next (left: Brand New Huawei, Itel & Nokia, China Phones).
+- DONE 2026-12-09: owner — no full build for Huawei, Itel & Nokia, China Phones. Winter full builds finished (Gaming Laptop, Android Tablet, BN Motorola, PL Windows Laptop, Apple Accessories, Combo Deals, Gadgets Accessories). NEXT: wait for owner (captions / approval report / scheduling only when owner says).

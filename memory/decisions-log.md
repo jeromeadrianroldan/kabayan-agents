@@ -270,3 +270,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-09 — owner — UAE: Gadgets Accessories — GAD-013 Anker PowerPort III Nano photo (US flat-pin plug) OK as is; Samsung watch colours OK as is (030 SM-R500 black, 031 SM-R860 black, 032 SM-R900 graphite).
 - 2026-12-09 — owner — UAE: Gadgets Accessories — owner sent photos: GAD-029 = HainoTeko MK-44 wireless speaker with mic; GAD-013 = Anker 20W USB-C adapter with UK plug (replaces the US-plug photo).
 - 2026-12-09 — owner — UAE: Gadgets Accessories (35 pages, DAHdKR5XRJk) APPROVED, incl. the 15 representative photos, owner photos on 013 and 029, Samsung watch colours.
+- 2026-12-09 — owner — UAE: no full winter build for Brand New Huawei, Brand New Itel & Nokia, Brand New China Phones (keep their approved winter samples only).
