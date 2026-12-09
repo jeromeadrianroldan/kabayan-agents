@@ -193,4 +193,4 @@ Elements v2 2026-12-09 (owner: better placement + different elements per categor
 ## Brand New iPhone 17 — winter full build (2026-12-09)
 DAHdNfdXVHg "UAE – Brand New iPhone 17 – 2026-12-09 – v1" (= approved winter sample file), 18 pages, page N = UAE-BN-IP17-0NN:
 1 PBjMSpwgG9tNqDSx, 2 PBfQLKVcf9xCygY2, 3 PBKXS36HjT0hY6Qb, 4 PB5rNzQvJWwCFcX0, 5 PBt4zZKH752KcS9P, 6 PB1Sh3Cf1KXct3Q9, 7 PBFqjLMSQrLj0gGR, 8 PBb2nL73LnLScnZf, 9 PB7wf06GmG18fzg4, 10 PBg8xFnkJtL2DwG0, 11 PBDfXPSmXQPTyrkL, 12 PB61WQ28Nx4KkLSq, 13 PBYDsZPyJy8sGTxG, 14 PBwXcP8CVmrqBj41, 15 PBZDXy07dZ6B5hpN, 16 PB89cLHhqmNcF3qG, 17 PBCcNHc89wln1PL9, 18 PBhZjznnjY0Qc84S.
-Prices from Control Center 2026-12-09 (struck = cash×1.1, months = cash×1.1/n). Photo = first listed colour; Pro Max pages use 17 Pro photos. 17e: no battery line (unknown). JPGs drafts/brand-new-iphone-17/. Status: built — awaiting owner check.
+Prices from Control Center 2026-12-09 (struck = cash×1.1, months = cash×1.1/n). Photo = first listed colour; Pro Max pages use 17 Pro photos. 17e: no battery line (unknown). JPGs drafts/brand-new-iphone-17/. Status: APPROVED by owner 2026-12-09.
