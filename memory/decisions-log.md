@@ -266,3 +266,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-08 — owner — UAE: Apple Accessories (15 pages, DAHdJMsc-3M) APPROVED as built, incl. UAE 3-pin adapter photos and the 1m woven USB-C cable photo.
 - 2026-12-08 — owner — UAE: Combo "HP G6 Non-Touch + iPad 4 16GB + Sumax 18 Pro Max" = AED 529 (UAE-COMBO-001). UAE-COMBO-015 (same items, 599) is a duplicate → not designed; Control Center row marked.
 - 2026-12-08 — owner — UAE: Combo Deals (20 pages, DAHdJFHCkSQ) APPROVED as built, incl. COMBO-020 shown as MacBook Air 11" 128GB and the owner photos (Airtab Note 60 Ultra, Airtab 18 boxes).
+- 2026-12-09 — owner — UAE: Gadgets Accessories (DAHdKR5XRJk) — the 15 representative lookalike photos are OK to post (004, 005, 007, 009, 010, 011, 020, 022, 024, 025, 026, 027, 033, 034, 035; list in drafts/gadgets-accessories/photos.md). Still open: 029 MK44 placeholder, 013 plug type, Samsung watch colours 030–032.
