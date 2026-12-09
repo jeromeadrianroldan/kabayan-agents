@@ -144,3 +144,13 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | Apple Pencil Pro | White | MAHdJATyYbw | DAHdJMsc-3M p14 | cut-out of MAHdJLwTRaM (MX2D3) |
 | Apple Pencil (2nd gen) | White | MAHdJMlqTH0 | DAHdJMsc-3M p15 | cut-out of MAHdJG8lCLY (MU8F2) |
 | Combo items (cut-outs of owner photos from DAHRsrM4USU) | various | Acer R11 MAHdJFoitsc, Airtab 18 Pro Max MAHdJGP1di8, Airtab 17 Pro Max MAHdJAC9o8g, HP G5 MAHdJEo59PI, iPad 2 MAHdJDWuWVo, iPad Mini 2 MAHdJFLkfD0, iPad Air 2 MAHdJHEKyOM, Airtab Note 60 Ultra MAHdJBc5K-M, MacBook Air 11" MAHdJNxYSA0, Sumax 17 Pro Max MAHdJORA8J0 (HP G6 MAHYeEY7-Ho, iPad 4 MAHRtAnkxF4 already transparent) | DAHdJFHCkSQ | owner photos, backgrounds removed |
+
+## Gadgets Accessories (2026-12-09)
+| Product | Original | Cut-out | Source |
+|---|---|---|---|
+| Anker PowerPort III Nano 20W A2633 black (GAD-013; US/JP plug — model to confirm) | MAHdM0D18wk | MAHdMw3Cwr8 | ankerjapan A2633BL-2 |
+| Anker 322 USB-A to USB-C A81H5 black (GAD-014) | MAHdM5qJZ4M | MAHdM78dBdw | anker.com/au |
+| Samsung Galaxy Watch Active SM-R500 black (GAD-030) | MAHdM4vC5Qs | (transparent) | samsung.com/ae |
+| Samsung Galaxy Watch4 40mm SM-R860 black (GAD-031) | MAHdMymS940 | (transparent) | samsung.com/ae |
+| Samsung Galaxy Watch5 40mm SM-R900 graphite (GAD-032) | MAHdM-jYz-Q | (transparent) | samsung.com/ae |
+| realme Buds T100 (not used — cut-out kept banner stripes) | MAHdMwMzSss | MAHdMy3oplo | realme.com/global |
