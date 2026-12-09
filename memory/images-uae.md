@@ -157,3 +157,14 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | Gadgets photos 2026-12-09 (Researcher) | see drafts/gadgets-accessories/photos.md | cut-outs for GAD-004..035 | exact vs representative marked |
 | HainoTeko MK-44 speaker + mic (GAD-029, owner photo, logo/text cropped) | MAHdNPzinzQ | MAHdNHlZLVE | owner 2026-12-09 |
 | Anker 20W USB-C charger UK plug black (GAD-013, owner photo) | MAHdNIdBOds | MAHdNGYvulU | owner 2026-12-09 |
+
+## iPhone 17 cut-outs (2026-12-09, from owner's DAHRWbBTPRg official Apple images)
+| Product | Original | Cut-out |
+|---|---|---|
+| iPhone 17 Air Sky Blue | — | MAHdNXeAIh8 |
+| iPhone 17e White | MAHbFdRd5PI | MAHdNrw03VE |
+| iPhone 17 Black | MAHQ-Cbzr-g | MAHdNnqCVWw |
+| iPhone 17 White | MAHQ-Amkm1w | MAHdNnC6KhM |
+| iPhone 17 Pro Cosmic Orange | MAHQ-Ggvu9c | MAHdNpQdDSY |
+| iPhone 17 Pro Deep Blue | MAHQ-MBs_bU | MAHdNr_TjXc |
+| iPhone 17 Pro Silver | MAHQ-J4ewzs | MAHdNhxUgV8 |
