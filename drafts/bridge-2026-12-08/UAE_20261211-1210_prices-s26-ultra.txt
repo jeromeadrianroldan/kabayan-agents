@@ -1,0 +1,1 @@
+{"target":"1_XBOMhta286uVw5vOsV-t-5Nu7gAR8lLdqIE4l1XR0A","agent":"Fixer","action":"Owner price change from chat (Winter Sale flyer)","note":"Galaxy S26 Ultra 12/256 3599→3799","ops":[{"op":"update","sheet":"Brand New Samsung Android Phone","id":"UAE-BN-SAM-047","values":{"Cash Price (AED)":3799,"Notes":"Owner price in chat 2026-12-11 (Winter Sale flyer): cash → 3799"}}]}
