@@ -170,3 +170,20 @@ NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Lapt
 - 2026-12-12: cycle 2 add-on plan approved by owner minus Preloved Samsung (WAIT — 14 products 028–041 still to design). 10 categories × 6 = 60 new posts at odd hours 14–26 Dec. Open Box caption without warranty; Windows Laptop keeps FREE Mouse + Laptop Bag.
 - DONE 2026-12-12: 60 add-on posts scheduled + verified (10 categories, odd hours 09–23, 14–26 Dec). Now 13–14 posts/day; 162 scheduled total. Schedule rows uae-c2-add-01…60 (bridge UAE_20261212-1200).
 - NEXT: Preloved Samsung (DAHca-6IlJw) — design the 14 missing products UAE-PL-SAM-028…041, then Checker → owner → schedule into its Group A odd-hour gaps (Mon 14 13:00, Wed 16 19:00, Fri 18 09:00, Mon 21 15:00, Wed 23 21:00, Fri 25 11:00 were planned for it).
+
+## 2026-12-12 — UAE winter full builds (owner's other account) — POCO handoff
+Order: POCO → Apple Watch → Honor → MacBook → Oppo → Vivo → Preloved iPhones → Redmi → Speakers & Headphones → Infinix → Preloved MacBook (no winter sample yet — make 1 sample page in a new file, owner approval first).
+Ask the owner before each category if it is already done on the other account. Build inside each sample file (no duplicates, BLUEPRINT §7.12), then rename without "sample". Do NOT schedule/swap — after approval tell the owner "ready to swap" (Scheduler does it).
+- POCO: owner said NOT done. Nothing built yet. Sample DAHdNVWMaOE "UAE – Brand New POCO – WINTER sample – 2026-12-09" = 1 page (PBqLSRghmG4y9YmJ, POCO M8 Pro). Rename when done → `UAE – Brand New POCO – WINTER – 2026-12-09`.
+- Control Center POCO tab checked 2026-12-12 (xlsx export). POCO-001 C71 4G = Not in stock → no page. 6 pages, sheet order (sample page becomes page 3):
+
+| Page | ID | Name / spec line | Cash | Struck | Save | 4M/6M/8M/12M | Photo (Canva media) |
+|---|---|---|---|---|---|---|---|
+| 1 | POCO-002 | POCO C81 Pro · 4GB \| 128GB \| 4G | 649 | 714 | 65 | 178/119/89/59 | MAHR6GdUenA |
+| 2 | POCO-003 | POCO C95 Pro · 8GB \| 256GB \| 4G | 899 | 989 | 90 | 247/165/124/82 | MAHaOhQjGyw |
+| 3 | POCO-004 | POCO M8 Pro · 8GB \| 512GB \| 5G (sample) | 1,449 | 1,594 | 145 | 398/266/199/133 | MAHaOrtVri0 |
+| 4 | POCO-005 | POCO F8 Pro · 12GB \| 512GB \| 5G | 2,349 | 2,584 | 235 | 646/431/323/215 | MAHcMa4lICU |
+| 5 | POCO-006 | POCO F8 Ultra · 16GB \| 512GB \| 5G | 2,949 | 3,244 | 295 | 811/541/405/270 | MAHcMeSHq-o |
+| 6 | POCO-007 | POCO X8 Pro Max · 12GB \| 512GB \| 5G | 2,099 | 2,309 | 210 | 577/385/289/192 | MAHR6BBDgXI |
+
+Photos come from old POCO copy DAHcMVoZg2k (pages 1, 2, 4, 5, 6 — same prices already). In that file C81/C95 photos are square media cropped in a frame (~518×617 / 493×602); F8 Pro/Ultra square 712/640; X8 Pro Max 517×614. Sample photo frame: 550×638 at top 271, left 512. Re-check prices against the live Control Center before building.
