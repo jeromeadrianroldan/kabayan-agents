@@ -198,3 +198,15 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | iPhone 17 Pro Cosmic Orange | MAHQ-Ggvu9c | MAHdNpQdDSY |
 | iPhone 17 Pro Deep Blue | MAHQ-MBs_bU | MAHdNr_TjXc |
 | iPhone 17 Pro Silver | MAHQ-J4ewzs | MAHdNhxUgV8 |
+| Galaxy S22 Ultra (black, with S Pen) | Canva MAHdiMHWoks (bg removed; original MAHSqJutrQo, confirmed S22 Ultra) | owner design DAHSpsmvBU0 p23; used DAHca-6IlJw p22 | 2026-12-12 |
+
+## Windows Laptop (new list, 2026-12-12, DAHcpxLqqPM) — cut-outs
+| Model (page) | Original | Cut-out | Source / match |
+|---|---|---|---|
+| HP OmniBook 14-HZ0088DX (p4) | MAHdiOtgRU8 | MAHdiBuezek | apjonlinecdn OmniBook 3 14 silver — same series |
+| HP OmniBook 3 16-BY0015DX (p5) | MAHdiOFROrM | MAHdiB2pc6Q | hp.widen.net yqs9sozicp — same series, silver |
+| HP OmniBook 14-FM0013DX x360 (p6) | MAHdiCozwiQ | MAHdiFx46hc | hp.widen.net dpofveb3ee (OmniBook X Flip 14) — grey; retail unit Atmospheric Blue |
+| HP OmniBook 16-BU0305DX (p7) | MAHdiODoAKo | MAHdiAQI6Xo | hp.widen.net y8jvsymvcm — blue; retail unit Mica Silver |
+| Lenovo V14 G4 IAH (p9) | MAHdiD7Rtxw | MAHdiJw2AMg | psref.lenovo.com — generation not confirmed |
+| Lenovo V15 G4 IAH (p10; also placeholder on p8) | MAHdiEkONYs | MAHdiHizz2M | psref.lenovo.com — generation not confirmed |
+Reused: HP 15 fd MAHb1uk_Gok (p1), HP AI 15 fd MAHb1iZrqpA (p2, p3), IdeaPad Slim 3 MAHb1sVjMpA (p11).
