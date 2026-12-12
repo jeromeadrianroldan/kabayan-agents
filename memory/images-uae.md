@@ -72,6 +72,13 @@ Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pa
 | Apple Watch 11 46mm TDRA (cut-out) | Canva MAHdhuOE-j4 (bg removed; original MAHUa-5YZe4) | old AW copy p4 | 2026-12-12 |
 | Apple Watch 11 46mm Silver (cut-out) | Canva MAHdhgbgMN8 (bg removed; original MAHUaxIvjYA) | old AW copy p5 | 2026-12-12 |
 | Apple Watch 11 46mm Jet Black (cut-out) | Canva MAHdhlvI3Og (bg removed; original MAHUa_kLQQU) | old AW copy p6 | 2026-12-12 |
+| Honor X7e orange (cut-out) | Canva MAHdhlAfaJw (bg removed; original MAHaJz9Dcso) | old Honor copy DAHcMSGAQOM | 2026-12-12 |
+| Honor X7e blue (cut-out) | Canva MAHdhiOSt_g (bg removed; original MAHaJ_UH6LY) | old Honor copy | 2026-12-12 |
+| Honor 600 white (cut-out) | Canva MAHdhrlxYOo (bg removed; original MAHRozVOhSU) | old Honor copy | 2026-12-12 |
+| Honor 600 orange (cut-out) | Canva MAHdhkXeq5E (bg removed; original MAHRpM6gvAc) | old Honor copy | 2026-12-12 |
+| Honor 600 Pro grey (cut-out) | Canva MAHdhoVyoLM (bg removed; original MAHRpGxIuWY) | old Honor copy | 2026-12-12 |
+| Honor X9D red (cut-out) | Canva MAHdhnwvXbA (bg removed; original MAHRpFdgg68) | old Honor copy | 2026-12-12 |
+| Honor X9e Pro purple (cut-out) | Canva MAHdhgBszyc (bg removed; original MAHaJ0IdZtY) | old Honor copy | 2026-12-12 |
 
 ## Added 2026-12-01 — photos for the 5 new categories
 Cut-outs (transparent) made 2026-11-30/12-01:
