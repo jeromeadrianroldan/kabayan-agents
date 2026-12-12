@@ -79,6 +79,10 @@ Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pa
 | Honor 600 Pro grey (cut-out) | Canva MAHdhoVyoLM (bg removed; original MAHRpGxIuWY) | old Honor copy | 2026-12-12 |
 | Honor X9D red (cut-out) | Canva MAHdhnwvXbA (bg removed; original MAHRpFdgg68) | old Honor copy | 2026-12-12 |
 | Honor X9e Pro purple (cut-out) | Canva MAHdhgBszyc (bg removed; original MAHaJ0IdZtY) | old Honor copy | 2026-12-12 |
+| MacBook Neo pink (cut-out) | Canva MAHdhthqQ-A (bg removed; original MAHaV04zTNI) | MacBook old copy DAHcMQXfGJQ | 2026-12-12 |
+| MacBook Neo silver (cut-out) | Canva MAHdht9Qt78 (bg removed; original MAHaV5zlC5c) | MacBook old copy | 2026-12-12 |
+| MacBook Air 15 (M5) midnight (cut-out) | Canva MAHdhi9lqU0 (bg removed; original MAHSRiOPhoU) | MacBook old copy | 2026-12-12 |
+| MacBook Pro 14 (M5) space black (cut-out) | Canva MAHdhsadRDs (bg removed; original MAHSRjHGasE) | MacBook old copy | 2026-12-12 |
 
 ## Added 2026-12-01 — photos for the 5 new categories
 Cut-outs (transparent) made 2026-11-30/12-01:
