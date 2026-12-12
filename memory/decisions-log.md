@@ -293,3 +293,6 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-12 — owner — UAE: owner continues designing the unfinished winter categories (POCO, Honor, Oppo, Vivo, Redmi, Realme, Infinix, Speakers & Headphones, Preloved iPhones, Apple Watch, MacBook) on his other account — build in each sample file (see rule above).
 - 2026-12-12 — owner — UAE: Preloved Windows Laptop DAHdIlWAg9s — owner updated the placeholder photos (p1, 2, 3, 10, 14, 15, 17, 30). Checker re-check of those pages before posting.
 - 2026-12-12 — owner — UAE: Preloved iPad Christmas DAHca91dEm4 — disregard the storage issue (Fixer #37, p42/45/46/48); marked FIXED. File no longer blocked.
+- 2026-12-12 — owner — UAE: cycle 2 add-on (11 ready categories into 14–26 Dec, odd-hour slots 09:00–23:00, Group A Mon/Wed/Fri = iPhone 18, Open Box iPhone, Preloved Samsung, Motorola, Apple Accessories, Gadgets; Group B Tue/Thu/Sat = Preloved iPad, Preloved Windows Laptop, Gaming Laptop, Android Tablet, Combo). Owner: **Preloved Samsung — WAIT** (design has 27 of 41 sheet products; 028–041 not designed) — do not schedule it yet.
+- 2026-12-12 — owner — UAE: Preloved Windows Laptop — FREE Mouse + Laptop Bag is still on (keep on design + caption).
+- 2026-12-12 — owner — UAE: Open Box iPhone caption — remove "6 Months Warranty"; condition line is just "✅ Open Box".

@@ -167,3 +167,4 @@ NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Lapt
 - STILL OPEN: Laptop captions still say "Back to work & study"; re-plan of cycle 2 with new categories (Copywriter → Manager → owner); Samsung Pasko photo flags p35, p49; Winter Sale flyer v2 not started.
 - 2026-12-12: owner updated the Preloved Windows Laptop placeholder photos (DAHdIlWAg9s p1,2,3,10,14,15,17,30) — NEXT: Checker re-check those pages, then captions/approval before scheduling.
 - 2026-12-12: Preloved iPad Christmas DAHca91dEm4 (50 pages) — storage issue #37 marked FIXED by owner (disregard); no longer blocked. Still needs captions + owner approval before scheduling.
+- 2026-12-12: cycle 2 add-on plan approved by owner minus Preloved Samsung (WAIT — 14 products 028–041 still to design). 10 categories × 6 = 60 new posts at odd hours 14–26 Dec. Open Box caption without warranty; Windows Laptop keeps FREE Mouse + Laptop Bag.
