@@ -66,6 +66,12 @@ Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pa
 | POCO C81 Pro (cut-out) | Canva MAHdhhoyThQ (bg removed; original MAHR6GdUenA) | from old POCO copy DAHcMVoZg2k p1 | 2026-12-12 |
 | POCO C95 Pro (cut-out) | Canva MAHdhp0rfMc (bg removed; original MAHaOhQjGyw) | from old POCO copy DAHcMVoZg2k p2 | 2026-12-12 |
 | POCO X8 Pro Max (cut-out) | Canva MAHdhjQaihw (bg removed; original MAHR6BBDgXI) | from old POCO copy DAHcMVoZg2k p6 | 2026-12-12 |
+| Apple Watch 11 42mm | Canva MAHUZbCKtq8 (used as-is, clean on dark bg) | old AW copy DAHcG9GYdRk p1 | 2026-12-12 |
+| Apple Watch 11 46mm GPS (cut-out) | Canva MAHdhj2dViM (bg removed; original MAHUa0mPcBM) | old AW copy p2 | 2026-12-12 |
+| Apple Watch 11 46mm Cellular (cut-out) | Canva MAHdhurMLVs (bg removed; original MAHUa9JUHRI) | old AW copy p3 | 2026-12-12 |
+| Apple Watch 11 46mm TDRA (cut-out) | Canva MAHdhuOE-j4 (bg removed; original MAHUa-5YZe4) | old AW copy p4 | 2026-12-12 |
+| Apple Watch 11 46mm Silver (cut-out) | Canva MAHdhgbgMN8 (bg removed; original MAHUaxIvjYA) | old AW copy p5 | 2026-12-12 |
+| Apple Watch 11 46mm Jet Black (cut-out) | Canva MAHdhlvI3Og (bg removed; original MAHUa_kLQQU) | old AW copy p6 | 2026-12-12 |
 
 ## Added 2026-12-01 — photos for the 5 new categories
 Cut-outs (transparent) made 2026-11-30/12-01:
