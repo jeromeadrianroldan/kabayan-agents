@@ -10,6 +10,7 @@ scheduled → write back `Meta post ID` = `<new id> (replaced <old id>)`, Status
 Skip any slot < 10 minutes ahead or already published. Never touch posts not in the Schedule tab.
 
 ## A. Replace — 34 posts (designs changed on 2026-12-12)
+**STATUS 2026-12-12 23:20: 28 DONE (cloud Scheduler). Windows Laptop ×6 NOT done (owner). Old IDs below for Samsung/iPhone 17/Laptop were stale — live IDs are in the Schedule tab.**
 
 ### Brand New Samsung (Pasko) — DAHcmnf2Svs, 49 pages (22 price changes in all parts)
 | Row | Date | Time | Pages | Old post ID |
