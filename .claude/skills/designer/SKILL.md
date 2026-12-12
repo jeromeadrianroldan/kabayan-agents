@@ -42,6 +42,15 @@ Stage-style prompt formula, category palettes, never-list, self-check. Generate 
 ## Other rules
 - Product photo: whole product, big (fit ≈ 470×440, centred x≈540 on podium layouts), never cropped
   (`memory/templates-<country>.md`). Reuse photos from `memory/images-<country>.md` first.
+- Photos (owner, 2026-12-12):
+  1. **Reuse first.** If the product already has a photo in ANY past design (any category, any
+     cycle), use that same Canva image. Do not upload or generate a new image when one exists.
+  2. **Remove the background** with Canva's BG remover (`remove-background`) whenever the photo
+     has one (white box, studio backdrop, etc.).
+  3. **Crop tight** to the product: the frame must hug the product edges, with no empty space or
+     white margin around it.
+  4. **Same phone size on every page** of a category (same frame height and position), so all
+     phones look the same size.
 - No prices/phone numbers inside AI images; all text is real Canva text from the Control Center.
 - Never mix countries (logo, phone, address, currency).
 - Export: high-quality **JPG**.
