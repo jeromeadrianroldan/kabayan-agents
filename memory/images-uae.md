@@ -210,3 +210,6 @@ Frame: fit inside 470×470, bottom at y810, centred on x540, no zoom.
 | Lenovo V14 G4 IAH (p9) | MAHdiD7Rtxw | MAHdiJw2AMg | psref.lenovo.com — generation not confirmed |
 | Lenovo V15 G4 IAH (p10; also placeholder on p8) | MAHdiEkONYs | MAHdiHizz2M | psref.lenovo.com — generation not confirmed |
 Reused: HP 15 fd MAHb1uk_Gok (p1), HP AI 15 fd MAHb1iZrqpA (p2, p3), IdeaPad Slim 3 MAHb1sVjMpA (p11).
+
+## Preloved Samsung additions (2026-12-12, DAHca-6IlJw)
+Z Fold3 MAHdimVFchI (from MAHSqPtuCPw) · Z Fold4 MAHdig2Z4fY (from MAHSqC3CLDc) · Z Fold5 MAHdimM5tQA (from MAHSqEsZs-c) · Z Fold6 silver shadow MAHdin7Zbjs (from upload MAHdiqi2ZPs, Samsung Mobile Press) · S21 FE olive back MAHditcIaBY (from upload MAHdiq6aMQI, Samsung Mobile Press; narrow 210×470) · S23 Ultra MAHdiqUH_Oo (from MAHSqIainsY; has "Galaxy S23 Ultra" text) · S24 Ultra MAHdij2XJx8 (from MAHSqEeuCnw; has "Galaxy S24 Ultra" text). Fold7 MAHbooyoFZo has "Galaxy Z Fold7" text + sparkle.
