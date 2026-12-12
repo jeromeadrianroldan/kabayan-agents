@@ -164,5 +164,6 @@ NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Lapt
 - NEW RULE (owner): build the whole category INSIDE the sample file, rename to drop "sample"; no duplicate Canva files.
 - OWNER (other account): full winter builds for POCO, Honor, Oppo, Vivo, Redmi, Realme, Infinix, Speakers & Headphones, Preloved iPhones, Apple Watch, MacBook (samples are 1 page each). Preloved MacBook has no winter/Christmas design.
 - NEXT after each build: Checker → owner approval → Scheduler swaps that category's cycle-2 posts (same slots/captions, upload first, delete old after; skip slots < 10 min ahead or posted).
-- STILL OPEN: Laptop captions still say "Back to work & study"; re-plan of cycle 2 with new categories (Copywriter → Manager → owner); Samsung Pasko photo flags p35, p49; Preloved iPad Christmas Fixer #37 (p42/45/46/48); Winter Sale flyer v2 not started.
+- STILL OPEN: Laptop captions still say "Back to work & study"; re-plan of cycle 2 with new categories (Copywriter → Manager → owner); Samsung Pasko photo flags p35, p49; Winter Sale flyer v2 not started.
 - 2026-12-12: owner updated the Preloved Windows Laptop placeholder photos (DAHdIlWAg9s p1,2,3,10,14,15,17,30) — NEXT: Checker re-check those pages, then captions/approval before scheduling.
+- 2026-12-12: Preloved iPad Christmas DAHca91dEm4 (50 pages) — storage issue #37 marked FIXED by owner (disregard); no longer blocked. Still needs captions + owner approval before scheduling.

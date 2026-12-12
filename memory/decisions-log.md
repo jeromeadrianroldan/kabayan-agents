@@ -292,3 +292,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-12 — owner — ALL: Canva — NO duplicate files. When a sample is made (e.g. WINTER sample), build all other pages of the category INSIDE the sample file and rename it to remove "sample" from the title. Leave the existing sample files as they are for now. (BLUEPRINT §7.12, Designer skill step 4.)
 - 2026-12-12 — owner — UAE: owner continues designing the unfinished winter categories (POCO, Honor, Oppo, Vivo, Redmi, Realme, Infinix, Speakers & Headphones, Preloved iPhones, Apple Watch, MacBook) on his other account — build in each sample file (see rule above).
 - 2026-12-12 — owner — UAE: Preloved Windows Laptop DAHdIlWAg9s — owner updated the placeholder photos (p1, 2, 3, 10, 14, 15, 17, 30). Checker re-check of those pages before posting.
+- 2026-12-12 — owner — UAE: Preloved iPad Christmas DAHca91dEm4 — disregard the storage issue (Fixer #37, p42/45/46/48); marked FIXED. File no longer blocked.
