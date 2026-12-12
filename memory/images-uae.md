@@ -63,6 +63,9 @@ Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pa
 | iPad (A16) 11-inch | Pink | MAHcL0qA8cI | Apple Newsroom press image (10th-gen pink 2up, same body), bg removed 2026-11-28 | used in DAHcGVqB_74 p1 |
 | POCO F8 Pro (blue, front+back) | Canva MAHcMa4lICU (bg removed; original MAHcMY7zCeo) | mi.com/ae-en POCO F8 Pro buy page, official render | 2026-11-28 |
 | POCO F8 Ultra (Denim Blue, front+back) | Canva MAHcMeSHq-o (bg removed; original MAHcMQ6OyAs) | mi.com/my POCO F8 Ultra buy page, official render | 2026-11-28 |
+| POCO C81 Pro (cut-out) | Canva MAHdhhoyThQ (bg removed; original MAHR6GdUenA) | from old POCO copy DAHcMVoZg2k p1 | 2026-12-12 |
+| POCO C95 Pro (cut-out) | Canva MAHdhp0rfMc (bg removed; original MAHaOhQjGyw) | from old POCO copy DAHcMVoZg2k p2 | 2026-12-12 |
+| POCO X8 Pro Max (cut-out) | Canva MAHdhjQaihw (bg removed; original MAHR6BBDgXI) | from old POCO copy DAHcMVoZg2k p6 | 2026-12-12 |
 
 ## Added 2026-12-01 — photos for the 5 new categories
 Cut-outs (transparent) made 2026-11-30/12-01:

@@ -174,7 +174,8 @@ NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Lapt
 ## 2026-12-12 — UAE winter full builds (owner's other account) — POCO handoff
 Order: POCO → Apple Watch → Honor → MacBook → Oppo → Vivo → Preloved iPhones → Redmi → Speakers & Headphones → Infinix → Preloved MacBook (no winter sample yet — make 1 sample page in a new file, owner approval first).
 Ask the owner before each category if it is already done on the other account. Build inside each sample file (no duplicates, BLUEPRINT §7.12), then rename without "sample". Do NOT schedule/swap — after approval tell the owner "ready to swap" (Scheduler does it).
-- POCO: owner said NOT done. Nothing built yet. Sample DAHdNVWMaOE "UAE – Brand New POCO – WINTER sample – 2026-12-09" = 1 page (PBqLSRghmG4y9YmJ, POCO M8 Pro). Rename when done → `UAE – Brand New POCO – WINTER – 2026-12-09`.
+- DONE 2026-12-12: POCO winter BUILT — 6 pages in DAHdNVWMaOE, renamed `UAE – Brand New POCO – WINTER – 2026-12-09` (https://www.canva.com/d/8no6OmZHGAQWSWm). Page IDs: p1 PBNQHvw1vbKBJSc1 C81 Pro, p2 PBNxg4RnmF3V86cp C95 Pro, p3 PBqLSRghmG4y9YmJ M8 Pro (sample), p4 PBdlyS1sTSYkYqSF F8 Pro, p5 PBt37Xv4RTlRhgyj F8 Ultra, p6 PBykDpf7htVZvn3J X8 Pro Max. All prices re-checked vs live Control Center. Designs row via bridge UAE_20261212-1400. NEXT: owner check → after approval tell owner "ready to swap" (Scheduler swaps cycle 2 POCO posts). Not exported, no caption yet.
+- (was) POCO: owner said NOT done. Nothing built yet. Sample DAHdNVWMaOE "UAE – Brand New POCO – WINTER sample – 2026-12-09" = 1 page (PBqLSRghmG4y9YmJ, POCO M8 Pro). Rename when done → `UAE – Brand New POCO – WINTER – 2026-12-09`.
 - Control Center POCO tab checked 2026-12-12 (xlsx export). POCO-001 C71 4G = Not in stock → no page. 6 pages, sheet order (sample page becomes page 3):
 
 | Page | ID | Name / spec line | Cash | Struck | Save | 4M/6M/8M/12M | Photo (Canva media) |
