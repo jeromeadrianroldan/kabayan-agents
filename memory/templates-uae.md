@@ -12,7 +12,7 @@
 | Brand New Samsung Android Phone | UAE – Brand New Samsung Android Phone – 2026-11-22 – v1 | DAHbov9Lxwk | 49 (sheet order 001–049) | 2026-11-22 |
 | Brand New Windows Laptop | UAE – Brand New Windows Laptop – 2026-11-24 – v1 | DAHb1YGoLSM | 11 (sheet order 001–011) | 2026-11-24 |
 | Preloved MacBook | UAE – Preloved MacBook – 2026-11-22 – v1 | DAHbq5LapKE | 16 (MAC-001 to 016, sheet order) — complete | 2026-11-23 (owner approved 2026-11-26) |
-| Brand New Samsung Android Phone — Christmas (Pasko) | UAE – Samsung – PASKO – 2026-12-02 | DAHcmnf2Svs | 49 (same order as DAHbov9Lxwk; prices/specs/photos unchanged) | 2026-12-02 |
+| Brand New Samsung Android Phone — Christmas (Pasko) | UAE – Samsung – PASKO – 2026-12-02 | DAHcmnf2Svs | 49 (same order as DAHbov9Lxwk; prices/specs/photos unchanged; p1/p13/p47 prices updated 2026-12-11: A06 499, A17 1,099, S26 Ultra 3,799) | 2026-12-02 |
 | Brand New Windows Laptop — Christmas (Pasko) | UAE – Laptop – PASKO – 2026-12-03 | DAHcpxLqqPM | 11 (same order as DAHb1YGoLSM; prices/specs/photos unchanged) | 2026-12-03 |
 | Brand New Samsung Android Phone | 📱𝗕𝗿𝗮𝗻𝗱 𝗡𝗲𝘄 𝗦𝗮𝗺𝘀𝘂𝗻𝗴 𝗔𝗻𝗱𝗿𝗼𝗶𝗱 𝗣𝗵𝗼𝗻𝗲📱<br>🔥 Galaxy upgrade na, kabayan! Save up to 9%<br>🟢 Pay with 𝗧𝗔𝗕𝗕𝗬 or 𝗧𝗔𝗠𝗔𝗥𝗔 — 4, 6, 8 or 12 months<br>🟢 0% Down Payment<br>🟢 Tabby Card accepted din!<br>✅ Brand New · With Warranty<br>📍 Limited stocks lang — order na bago maubos!<br>📍 M01 Hadi Plaza Building, Al Rigga (same building of WestZone)<br>🎯 WhatsApp us to order 👉 https://wa.me/971564382017<br>#KabayanDeals #KabayanDealsUAE #DubaiDeals #SamsungUAE | 2026-11-25 |
 
@@ -194,3 +194,8 @@ Elements v2 2026-12-09 (owner: better placement + different elements per categor
 DAHdNfdXVHg "UAE – Brand New iPhone 17 – 2026-12-09 – v1" (= approved winter sample file), 18 pages, page N = UAE-BN-IP17-0NN:
 1 PBjMSpwgG9tNqDSx, 2 PBfQLKVcf9xCygY2, 3 PBKXS36HjT0hY6Qb, 4 PB5rNzQvJWwCFcX0, 5 PBt4zZKH752KcS9P, 6 PB1Sh3Cf1KXct3Q9, 7 PBFqjLMSQrLj0gGR, 8 PBb2nL73LnLScnZf, 9 PB7wf06GmG18fzg4, 10 PBg8xFnkJtL2DwG0, 11 PBDfXPSmXQPTyrkL, 12 PB61WQ28Nx4KkLSq, 13 PBYDsZPyJy8sGTxG, 14 PBwXcP8CVmrqBj41, 15 PBZDXy07dZ6B5hpN, 16 PB89cLHhqmNcF3qG, 17 PBCcNHc89wln1PL9, 18 PBhZjznnjY0Qc84S.
 Prices from Control Center 2026-12-09 (struck = cash×1.1, months = cash×1.1/n). Photo = first listed colour; Pro Max pages use 17 Pro photos. 17e: no battery line (unknown). JPGs drafts/brand-new-iphone-17/. Status: APPROVED by owner 2026-12-09.
+
+## Rule (owner, 2026-12-12) — samples are built out in place
+When a sample is approved, build the rest of the category's pages INSIDE that sample file (no duplicate)
+and rename it without "sample". Existing 1-page winter samples (POCO, Honor, Oppo, Vivo, Redmi, Realme,
+Infinix, JBL, Preloved iPhones, Apple Watch, MacBook) are being built out by the owner on his other account.

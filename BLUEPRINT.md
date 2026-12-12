@@ -241,6 +241,12 @@ real or ≤ the main price, or Save ≠ struck − main.
     - The Designs tab in the Control Center records each file's link, version and status.
 11. **Never** let AI-generated images contain prices or phone numbers — all text is real
    Canva text taken from the sheet.
+12. **No duplicate files — build in the sample file (owner, 2026-12-12).** A sample (e.g. a WINTER
+    sample) is made once, in its own new file. After approval, build **all other pages of the
+    category inside that same sample file** — never copy/duplicate it into another file (it keeps
+    increasing the files on the Canva account). Then **rename the file to remove "sample"** from
+    the title (e.g. `UAE – Brand New POCO – WINTER – 2026-12-09`). Existing sample files stay as
+    they are for now (do not delete them).
 
 ---
 

@@ -157,3 +157,12 @@ NEXT: owner chooses captions now vs #37 first; Pasko captions for Samsung + Lapt
 - 2026-12-11 (office, stopped by owner — continue at home):
   - DONE: Control Center owner prices applied (bridge 1200 ok 3/3: Galaxy A06 4/64 499, Galaxy A17 8/256 1099 [old note "4G model" was overwritten — re-add if needed], new UAE-BN-INF-006 Infinix Smart 20 64GB 499 RAM Needs check; bridge 1210 ok: S26 Ultra 12/256 3799).
   - NOT DONE: Winter Sale flyer v2. Brief = drafts/winter-sale-flyer/TASK.md (+ S26 Ultra card spec "12GB | 256GB"). The edit agent was stopped before it made the copy: owner's DAHc7jnSU4s checked — content unchanged; no v2 copy exists yet. Start again from step 1 (copy-design). SIM check for UAE iPhone 17/18 Pro (eSIM-only?) still to do.
+
+## 2026-12-12 — UAE: cycle 2 holiday swap done
+- DONE: 26 cycle-2 posts now use holiday designs — Samsung Pasko ×6, Windows Laptop Pasko ×7, iPads Christmas ×7, iPhone 17 winter ×6 (+ Sat 12 Dec Realme/Infinix/Redmi replaced with 9 Dec prices). Samsung Pasko 3 prices fixed first (A06 499, A17 1,099, S26 Ultra 3,799). All verified on Facebook; Schedule tab updated (bridges UAE_20261211-2015, -2025, -2026).
+- Status 12 Dec 10:30 Dubai: 102 posts scheduled Sat 12 → Sat 26 Dec (8/day, none on Sundays).
+- NEW RULE (owner): build the whole category INSIDE the sample file, rename to drop "sample"; no duplicate Canva files.
+- OWNER (other account): full winter builds for POCO, Honor, Oppo, Vivo, Redmi, Realme, Infinix, Speakers & Headphones, Preloved iPhones, Apple Watch, MacBook (samples are 1 page each). Preloved MacBook has no winter/Christmas design.
+- NEXT after each build: Checker → owner approval → Scheduler swaps that category's cycle-2 posts (same slots/captions, upload first, delete old after; skip slots < 10 min ahead or posted).
+- STILL OPEN: Laptop captions still say "Back to work & study"; re-plan of cycle 2 with new categories (Copywriter → Manager → owner); Samsung Pasko photo flags p35, p49; Preloved iPad Christmas Fixer #37 (p42/45/46/48); Winter Sale flyer v2 not started.
+- 2026-12-12: owner updated the Preloved Windows Laptop placeholder photos (DAHdIlWAg9s p1,2,3,10,14,15,17,30) — NEXT: Checker re-check those pages, then captions/approval before scheduling.

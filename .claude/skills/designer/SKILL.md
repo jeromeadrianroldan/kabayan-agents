@@ -15,7 +15,9 @@ Read `CLAUDE.md`, `BLUEPRINT.md` (§6.2, §7, §7.0, §9), `countries/<country>.
    new elements (badges/ribbons), **struck price + Save** (BLUEPRINT §6.2). Never edit the owner's
    old file — work in a new file (copy) named `<Country> – <Category> – <YYYY-MM-DD> – v<N>`.
 3. Build **one sample page**, save it immediately, show it, wait for owner approval.
-4. After approval build all pages in the **same** file, check every thumbnail, save, log.
+4. After approval build all pages in the **same** file (the sample file itself — never duplicate it
+   into a new file; owner 2026-12-12), rename it to drop "sample" from the title, check every
+   thumbnail, save, log.
 5. Later changes (price, fixes) → edit the page in the same file. Full redesign only when the owner says.
 
 ## Background (see `memory/design-specs/background-prompts.md`)
