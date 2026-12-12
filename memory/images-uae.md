@@ -88,6 +88,11 @@ Other MacBook photos are in the owner's design DAHTN01MHpc (Preloved Macbook, pa
 | Oppo A7 Pro (cut-out) | Canva MAHdhjfI2yk (bg removed; original MAHaVU2kLrs) | old Oppo copy | 2026-12-12 |
 | Oppo Reno16 F purple (cut-out) | Canva MAHdhlQyoGY (bg removed; original MAHSLkmMQKI) | old Oppo copy | 2026-12-12 |
 | Oppo Reno16 white (cut-out) | Canva MAHdhqa_TNM (bg removed; original MAHSLnE5dwM) | old Oppo copy | 2026-12-12 |
+| Vivo Y31s purple (cut-out) | Canva MAHdhnlSFqo (bg removed; original MAHVpV7uhzk) | old Vivo copy | 2026-12-12 |
+| Vivo V70 red (cut-out) | Canva MAHdhu3RFEE (bg removed; original MAHVpblAoyE) | old Vivo copy | 2026-12-12 |
+| Vivo V70 black (cut-out) | Canva MAHdhpR-_XI (bg removed; original MAHVpTgsrKw) | old Vivo copy | 2026-12-12 |
+| Vivo V80 grey (cut-out) | Canva MAHdhsAvSn8 (bg removed; original MAHaVxYUZj0) | old Vivo copy | 2026-12-12 |
+| Vivo V80 orange (cut-out) | Canva MAHdhtAGOt0 (bg removed; original MAHaV1nQhdY) | old Vivo copy | 2026-12-12 |
 
 ## Added 2026-12-01 — photos for the 5 new categories
 Cut-outs (transparent) made 2026-11-30/12-01:
