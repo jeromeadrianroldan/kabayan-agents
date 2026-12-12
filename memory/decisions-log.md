@@ -307,3 +307,4 @@ Newest at the bottom. Format: `YYYY-MM-DD — who — decision`
 - 2026-12-12 — Designer — UAE: Redmi winter full build done in sample file DAHdNb6V-ug (14 pages, 001–014 in order). Prices from Control Center. Awaiting owner check; not scheduled.
 - 2026-12-12 — Designer — UAE: Speakers & Headphones winter full build done in sample file DAHdNYTcnWk (22 pages, JBL-001..022). Struck = cash×1.10, no installments. Awaiting owner check; not scheduled.
 - 2026-12-12 — Designer — UAE: Infinix winter full build done in sample file DAHdNSoGqok (5 pages, INF-001..005). INF-006 skipped (no photo, RAM unknown — Needs check). Awaiting owner check; not scheduled.
+- 2026-12-12 — Designer — UAE: Realme winter full build done in sample file DAHdNdEaZao (4 pages, RLM-001..004). Last of the winter categories today; Preloved MacBook still needs an approved 1-page sample first. Awaiting owner check; not scheduled.
