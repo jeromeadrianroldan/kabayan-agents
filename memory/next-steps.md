@@ -18,6 +18,7 @@ Wed 9 Dec Samsung P2 13:00 · Thu 10 Dec Laptop 18:30 · Fri 11 Dec Samsung P3 1
 Sent to the Schedule tab via the bridge 2026-11-25 (12 rows, Status `Planned`, full approved caption in each row; command `UAE_20261125-2130_schedule-cycle1.txt`). Bridge result OK (rows 2–13 added, 17:09 UTC).
 
 ## Next steps
+0. **2026-12-16 Winter Sale flyer A3** (Canva DAHd5f3M32c, 4 pages, 48 cards) built — awaiting owner check. New CC rows UAE-COMBO-023/024, UAE-BN-CHINA-007 (Airtab 18 Pro Max), UAE-PL-IPAD-051 (iPad Air B1G1) have storage/specs "Needs check".
 1. ✅ Times confirmed + 12 rows written to Schedule (Planned). Still open: check vs other people's scheduled posts on the UAE Page (≥ 30 min) — needs the cloud Scheduler.
 2. ✅ Approval report page built 2026-11-25: https://claude.ai/artifact/HG7BUugg8jyvBPFwhJUy4t (private). Answers in its db collection `decisions`, doc ids `uae-c1-01` … `uae-c1-12` (fields answer approve/edit/reject, comment, at). Read with ArtifactData; write Approvals tab + Schedule Status from them. Thumbnails: Laptop all 11 pages, Samsung first 4 pages of each part.
 3. ✅ Timer set 2026-11-25 on the owner's computer (Claude desktop app, task `kabayan-manager-sunday`): Sundays 06:00 prep · 10:00 report link + phone alert · 14:00/18:00/22:00 read answers. Runs only while the app is open (missed runs start on next launch). Plus `kabayan-manager-monday`: Mondays ~07:00 (app adds a small delay, e.g. 07:14) — on cycle start days records late answers and alerts the owner to start the cloud Scheduler.
