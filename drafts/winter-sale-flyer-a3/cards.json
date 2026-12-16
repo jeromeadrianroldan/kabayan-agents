@@ -1,0 +1,874 @@
+[
+ {
+  "page": 1,
+  "slot": 1,
+  "badge": "Brand New",
+  "line1": "AirTab 18 Pro Max",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 299 AED",
+  "photo": "Airtab 18 Pro Max (Combo Deals / China Phones designs)",
+  "cashOnlyRows": [
+   [
+    "Condition",
+    "Brand New"
+   ],
+   [
+    "Payment",
+    "Cash deal"
+   ]
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 2,
+  "badge": "Preloved",
+  "line1": "iPad Air",
+  "line2": "Buy 1 Get 1",
+  "colour": "",
+  "cash": "Cash Price: 299 AED",
+  "photo": "iPad Air (1st gen) — Preloved iPad design",
+  "cashOnlyRows": [
+   [
+    "Deal",
+    "Buy 1 Get 1"
+   ],
+   [
+    "Chip",
+    "Apple A7"
+   ],
+   [
+    "Display",
+    "9.7-inch Retina"
+   ],
+   [
+    "Payment",
+    "Cash deal"
+   ]
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 3,
+  "badge": "Preloved",
+  "line1": "iPhone 16 Pro 256GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 2,999 AED",
+  "photo": "iPhone 16 Pro — Preloved iPhones design",
+  "months": [
+   "AED 825",
+   "AED 550",
+   "AED 412",
+   "AED 275"
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 4,
+  "badge": "Preloved",
+  "line1": "iPhone 17 Pro 256GB",
+  "line2": "(Korea)",
+  "colour": "Silver / Orange / Blue",
+  "cash": "Cash Price: 3,999 AED",
+  "photo": "iPhone 17 Pro — iPhone 17 winter design",
+  "months": [
+   "AED 1,100",
+   "AED 733",
+   "AED 550",
+   "AED 367"
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 5,
+  "badge": "Brand New",
+  "line1": "iPhone 17 Pro Max 256GB",
+  "line2": "(UAE)",
+  "colour": "Orange",
+  "cash": "Cash Price: 4,599 AED",
+  "photo": "iPhone 17 Pro Max Orange",
+  "months": [
+   "AED 1,265",
+   "AED 843",
+   "AED 632",
+   "AED 422"
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 6,
+  "badge": "Brand New",
+  "line1": "iPhone 18 Pro Max 256GB",
+  "line2": "E-SIM (Japan)",
+  "colour": "4 colours",
+  "cash": "Cash Price: 5,499 AED",
+  "photo": "iPhone 18 Pro Max (any colour) — iPhone 18 design",
+  "months": [
+   "AED 1,512",
+   "AED 1,008",
+   "AED 756",
+   "AED 504"
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 7,
+  "badge": "Preloved",
+  "line1": "iPhone 14 Pro Max 256GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 2,499 AED",
+  "photo": "iPhone 14 Pro Max — Preloved iPhones / Open Box",
+  "months": [
+   "AED 687",
+   "AED 458",
+   "AED 344",
+   "AED 229"
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 8,
+  "badge": "Preloved",
+  "line1": "iPhone 16 Pro Max 256GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 2,999 AED",
+  "photo": "iPhone 16 Pro Max — Preloved iPhones",
+  "months": [
+   "AED 825",
+   "AED 550",
+   "AED 412",
+   "AED 275"
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 9,
+  "badge": "Preloved",
+  "line1": "HP ZBook Firefly 14 G7",
+  "line2": "Touch",
+  "colour": "i7 10th • 16GB • 512GB",
+  "cash": "Cash Price: 1,599 AED",
+  "photo": "Preloved Windows Laptop design (ZBook Firefly page)",
+  "months": [
+   "AED 440",
+   "AED 293",
+   "AED 220",
+   "AED 147"
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 10,
+  "badge": "Preloved",
+  "line1": "HP Elite Dragonfly",
+  "line2": "Touch",
+  "colour": "i5 8th • 16GB • 512GB",
+  "cash": "Cash Price: 1,399 AED",
+  "photo": "Preloved Windows Laptop design (Dragonfly page)",
+  "months": [
+   "AED 385",
+   "AED 256",
+   "AED 192",
+   "AED 128"
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 11,
+  "badge": "none (combo — owner to decide)",
+  "line1": "Combo Deal",
+  "line2": "Sumax 18 Pro Max + iPad Mini 2",
+  "colour": "",
+  "cash": "Cash Price: 399 AED",
+  "photo": "Sumax 18 Pro Max + iPad mini 2 photos (Combo Deals design + Preloved iPad design)",
+  "cashOnlyRows": [
+   [
+    "Item 1",
+    "Sumax 18 Pro Max"
+   ],
+   [
+    "Item 2",
+    "iPad Mini 2"
+   ],
+   [
+    "Payment",
+    "Cash deal"
+   ]
+  ]
+ },
+ {
+  "page": 1,
+  "slot": 12,
+  "badge": "none (combo — owner to decide)",
+  "line1": "Combo Deal",
+  "line2": "HP G6 + iPad Mini 2 + AirTab",
+  "colour": "",
+  "cash": "Cash Price: 599 AED",
+  "photo": "Combo Deals design (HP G6 + iPad + Airtab) — swap iPad for mini 2 if available",
+  "cashOnlyRows": [
+   [
+    "Item 1",
+    "HP G6 Laptop"
+   ],
+   [
+    "Item 2",
+    "iPad Mini 2"
+   ],
+   [
+    "Item 3",
+    "AirTab 18 Pro Max"
+   ],
+   [
+    "Payment",
+    "Cash deal"
+   ]
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 1,
+  "badge": "Brand New",
+  "line1": "iPhone 18 Pro 256GB",
+  "line2": "E-SIM (Japan)",
+  "colour": "Burgundy",
+  "cash": "Cash Price: 5,199 AED",
+  "photo": "keep sample photo",
+  "months": [
+   "AED 1,430",
+   "AED 953",
+   "AED 715",
+   "AED 477"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 2,
+  "badge": "Brand New",
+  "line1": "iPhone 18 Pro 256GB",
+  "line2": "E-SIM (UAE)",
+  "colour": "Glacier",
+  "cash": "Cash Price: 5,599 AED",
+  "photo": "keep sample photo",
+  "months": [
+   "AED 1,540",
+   "AED 1,026",
+   "AED 770",
+   "AED 513"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 3,
+  "badge": "Brand New",
+  "line1": "iPhone 18 Pro 512GB",
+  "line2": "E-SIM (Japan)",
+  "colour": "Black",
+  "cash": "Cash Price: 5,999 AED",
+  "photo": "keep sample photo",
+  "months": [
+   "AED 1,650",
+   "AED 1,100",
+   "AED 825",
+   "AED 550"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 4,
+  "badge": "Brand New",
+  "line1": "iPhone 18 Pro Max 256GB",
+  "line2": "E-SIM (Japan)",
+  "colour": "Black",
+  "cash": "Cash Price: 5,499 AED",
+  "photo": "iPhone 18 Pro Max Black",
+  "months": [
+   "AED 1,512",
+   "AED 1,008",
+   "AED 756",
+   "AED 504"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 5,
+  "badge": "Brand New",
+  "line1": "iPhone 18 Pro Max 256GB",
+  "line2": "E-SIM (Japan)",
+  "colour": "Burgundy",
+  "cash": "Cash Price: 5,499 AED",
+  "photo": "iPhone 18 Pro Max Burgundy",
+  "months": [
+   "AED 1,512",
+   "AED 1,008",
+   "AED 756",
+   "AED 504"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 6,
+  "badge": "Brand New",
+  "line1": "iPhone 18 Pro Max 512GB",
+  "line2": "E-SIM (Japan)",
+  "colour": "Glacier",
+  "cash": "Cash Price: 6,599 AED",
+  "photo": "iPhone 18 Pro Max Glacier",
+  "months": [
+   "AED 1,815",
+   "AED 1,210",
+   "AED 907",
+   "AED 605"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 7,
+  "badge": "Brand New",
+  "line1": "iPhone 17 256GB",
+  "line2": "(India)",
+  "colour": "Lavender",
+  "cash": "Cash Price: 3,499 AED",
+  "photo": "iPhone 17 Lavender",
+  "months": [
+   "AED 962",
+   "AED 641",
+   "AED 481",
+   "AED 321"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 8,
+  "badge": "Brand New",
+  "line1": "iPhone 17 Pro 256GB",
+  "line2": "(UAE)",
+  "colour": "Orange",
+  "cash": "Cash Price: 4,299 AED",
+  "photo": "iPhone 17 Pro Orange",
+  "months": [
+   "AED 1,182",
+   "AED 788",
+   "AED 591",
+   "AED 394"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 9,
+  "badge": "Brand New",
+  "line1": "iPhone 17 Pro 512GB",
+  "line2": "(UAE)",
+  "colour": "Orange",
+  "cash": "Cash Price: 4,999 AED",
+  "photo": "iPhone 17 Pro Orange",
+  "months": [
+   "AED 1,375",
+   "AED 916",
+   "AED 687",
+   "AED 458"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 10,
+  "badge": "Brand New",
+  "line1": "iPhone 17 Pro Max 256GB",
+  "line2": "(UAE)",
+  "colour": "Blue",
+  "cash": "Cash Price: 4,699 AED",
+  "photo": "iPhone 17 Pro Max Blue",
+  "months": [
+   "AED 1,292",
+   "AED 861",
+   "AED 646",
+   "AED 431"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 11,
+  "badge": "Brand New",
+  "line1": "iPhone 17 Pro Max 256GB",
+  "line2": "(Japan)",
+  "colour": "Orange",
+  "cash": "Cash Price: 4,699 AED",
+  "photo": "iPhone 17 Pro Max Orange",
+  "months": [
+   "AED 1,292",
+   "AED 861",
+   "AED 646",
+   "AED 431"
+  ]
+ },
+ {
+  "page": 2,
+  "slot": 12,
+  "badge": "Brand New",
+  "line1": "iPhone 17 Pro Max 512GB",
+  "line2": "(UAE)",
+  "colour": "Orange",
+  "cash": "Cash Price: 5,199 AED",
+  "photo": "iPhone 17 Pro Max Orange",
+  "months": [
+   "AED 1,430",
+   "AED 953",
+   "AED 715",
+   "AED 477"
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 1,
+  "badge": "Preloved",
+  "line1": "iPad mini 2 16GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 129 AED",
+  "photo": "iPad mini 2 — Preloved iPad design",
+  "cashOnlyRows": [
+   [
+    "Storage",
+    "16GB"
+   ],
+   [
+    "Chip",
+    "Apple A7"
+   ],
+   [
+    "Display",
+    "7.9-inch Retina"
+   ],
+   [
+    "Payment",
+    "Cash deal"
+   ]
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 2,
+  "badge": "Preloved",
+  "line1": "iPad Air 16GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 149 AED",
+  "photo": "iPad Air — Preloved iPad design",
+  "cashOnlyRows": [
+   [
+    "Storage",
+    "16GB"
+   ],
+   [
+    "Chip",
+    "Apple A7"
+   ],
+   [
+    "Display",
+    "9.7-inch Retina"
+   ],
+   [
+    "Payment",
+    "Cash deal"
+   ]
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 3,
+  "badge": "Preloved",
+  "line1": "iPad Air 2 32GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 249 AED",
+  "photo": "iPad Air 2 — Preloved iPad design",
+  "cashOnlyRows": [
+   [
+    "Storage",
+    "32GB"
+   ],
+   [
+    "Chip",
+    "Apple A8X"
+   ],
+   [
+    "Display",
+    "9.7-inch Retina"
+   ],
+   [
+    "Payment",
+    "Cash deal"
+   ]
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 4,
+  "badge": "Preloved",
+  "line1": "iPhone 7 Plus 128GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 399 AED",
+  "photo": "iPhone 7 Plus — Preloved iPhones",
+  "months": [
+   "AED 110",
+   "AED 73",
+   "AED 55",
+   "AED 37"
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 5,
+  "badge": "Preloved",
+  "line1": "iPhone XR 128GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 750 AED",
+  "photo": "iPhone XR — Preloved iPhones / Open Box (MAHchcfdN0s)",
+  "months": [
+   "AED 206",
+   "AED 138",
+   "AED 103",
+   "AED 69"
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 6,
+  "badge": "Preloved",
+  "line1": "iPhone 11 128GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 949 AED",
+  "photo": "iPhone 11 — Preloved iPhones",
+  "months": [
+   "AED 261",
+   "AED 174",
+   "AED 130",
+   "AED 87"
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 7,
+  "badge": "Brand New",
+  "line1": "Galaxy A06 4/64GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 499 AED",
+  "photo": "Galaxy A06 — Samsung Pasko",
+  "months": [
+   "AED 137",
+   "AED 91",
+   "AED 69",
+   "AED 46"
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 8,
+  "badge": "Brand New",
+  "line1": "Galaxy A17 8/256GB",
+  "line2": "(UAE)",
+  "colour": "",
+  "cash": "Cash Price: 1,099 AED",
+  "photo": "Galaxy A17 — Samsung Pasko",
+  "months": [
+   "AED 302",
+   "AED 201",
+   "AED 151",
+   "AED 101"
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 9,
+  "badge": "Brand New",
+  "line1": "Galaxy S25 Ultra 12/256GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 3,199 AED",
+  "photo": "Galaxy S25 Ultra (MAHbonHSjC4)",
+  "months": [
+   "AED 880",
+   "AED 586",
+   "AED 440",
+   "AED 293"
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 10,
+  "badge": "Preloved",
+  "line1": "Galaxy Z Flip4 256GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 999 AED",
+  "photo": "Preloved Samsung p1 (MAHchaqowKE)",
+  "months": [
+   "AED 275",
+   "AED 183",
+   "AED 137",
+   "AED 92"
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 11,
+  "badge": "Preloved",
+  "line1": "Galaxy Z Flip5 256GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 1,299 AED",
+  "photo": "Preloved Samsung p2 (MAHchdhG8Ok)",
+  "months": [
+   "AED 357",
+   "AED 238",
+   "AED 179",
+   "AED 119"
+  ]
+ },
+ {
+  "page": 3,
+  "slot": 12,
+  "badge": "Preloved",
+  "line1": "Galaxy Z Fold3 256GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 1,699 AED",
+  "photo": "Preloved Samsung p6 (MAHdimVFchI)",
+  "months": [
+   "AED 467",
+   "AED 311",
+   "AED 234",
+   "AED 156"
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 1,
+  "badge": "Preloved",
+  "line1": "Dell Latitude 7280",
+  "line2": "Non-Touch",
+  "colour": "i5 6th • 8GB • 256GB",
+  "cash": "Cash Price: 549 AED",
+  "photo": "Preloved Windows Laptop (Dell 7280 page)",
+  "months": [
+   "AED 151",
+   "AED 101",
+   "AED 75",
+   "AED 50"
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 2,
+  "badge": "Preloved",
+  "line1": "Acer Spin",
+  "line2": "Touch",
+  "colour": "i5 10th • 8GB • 256GB",
+  "cash": "Cash Price: 799 AED",
+  "photo": "Preloved Windows Laptop (Acer Spin page)",
+  "months": [
+   "AED 220",
+   "AED 146",
+   "AED 110",
+   "AED 73"
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 3,
+  "badge": "Preloved",
+  "line1": "Lenovo ThinkPad T14",
+  "line2": "Non-Touch",
+  "colour": "i5 10th • 16GB • 256GB",
+  "cash": "Cash Price: 999 AED",
+  "photo": "Preloved Windows Laptop (T14 page)",
+  "months": [
+   "AED 275",
+   "AED 183",
+   "AED 137",
+   "AED 92"
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 4,
+  "badge": "Brand New",
+  "line1": "ASUS TUF Gaming",
+  "line2": "FA506NCG",
+  "colour": "15.6\" FHD",
+  "cash": "Cash Price: 3,299 AED",
+  "photo": "Gaming Laptop design (ASUS TUF)",
+  "months": [
+   "AED 907",
+   "AED 605",
+   "AED 454",
+   "AED 302"
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 5,
+  "badge": "Brand New",
+  "line1": "HP AI 15-FD2104TU",
+  "line2": "",
+  "colour": "Core Ultra 5 • 8GB • 512GB",
+  "cash": "Cash Price: 2,499 AED",
+  "photo": "Windows Laptop Pasko p2 (MAHb1iZrqpA)",
+  "months": [
+   "AED 687",
+   "AED 458",
+   "AED 344",
+   "AED 229"
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 6,
+  "badge": "Brand New",
+  "line1": "HP OmniBook 3 16",
+  "line2": "",
+  "colour": "Ryzen 5 • 8GB • 256GB",
+  "cash": "Cash Price: 2,100 AED",
+  "photo": "Windows Laptop Pasko p5 (MAHdiB2pc6Q)",
+  "months": [
+   "AED 578",
+   "AED 385",
+   "AED 289",
+   "AED 193"
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 7,
+  "badge": "none (combo — owner to decide)",
+  "line1": "Combo Deal",
+  "line2": "Sumax 18 Pro Max + Acer R11",
+  "colour": "",
+  "cash": "Cash Price: 499 AED",
+  "photo": "Combo Deals design (Sumax + Acer R11)",
+  "cashOnlyRows": [
+   [
+    "Item 1",
+    "Sumax 18 Pro Max"
+   ],
+   [
+    "Item 2",
+    "Acer R11 Flip & Touch"
+   ],
+   [
+    "Payment",
+    "Cash deal"
+   ]
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 8,
+  "badge": "none (combo — owner to decide)",
+  "line1": "Combo Deal",
+  "line2": "Sumax + iPad 4 + Acer R11",
+  "colour": "",
+  "cash": "Cash Price: 599 AED",
+  "photo": "Combo Deals design (Sumax + iPad 4 + Acer R11)",
+  "cashOnlyRows": [
+   [
+    "Item 1",
+    "Sumax 18 Pro Max"
+   ],
+   [
+    "Item 2",
+    "iPad 4 16GB"
+   ],
+   [
+    "Item 3",
+    "Acer R11 Flip & Touch"
+   ],
+   [
+    "Payment",
+    "Cash deal"
+   ]
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 9,
+  "badge": "Brand New",
+  "line1": "Honor X9d 12/256GB",
+  "line2": "",
+  "colour": "",
+  "cash": "Cash Price: 1,399 AED",
+  "photo": "Honor design",
+  "months": [
+   "AED 385",
+   "AED 256",
+   "AED 192",
+   "AED 128"
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 10,
+  "badge": "Brand New",
+  "line1": "Infinix Smart 20 4G",
+  "line2": "4/128GB",
+  "colour": "",
+  "cash": "Cash Price: 699 AED",
+  "photo": "Infinix design",
+  "months": [
+   "AED 192",
+   "AED 128",
+   "AED 96",
+   "AED 64"
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 11,
+  "badge": "Brand New",
+  "line1": "POCO C81 Pro 4G",
+  "line2": "4/128GB",
+  "colour": "",
+  "cash": "Cash Price: 649 AED",
+  "photo": "POCO design",
+  "months": [
+   "AED 178",
+   "AED 119",
+   "AED 89",
+   "AED 59"
+  ]
+ },
+ {
+  "page": 4,
+  "slot": 12,
+  "badge": "Brand New",
+  "line1": "JBL PartyBox Encore 2",
+  "line2": "1 mic",
+  "colour": "",
+  "cash": "Cash Price: 1,200 AED",
+  "photo": "Speakers & Headphones design",
+  "cashOnlyRows": [
+   [
+    "Type",
+    "Party speaker"
+   ],
+   [
+    "Extra",
+    "1 mic"
+   ],
+   [
+    "Warranty",
+    "With Warranty"
+   ],
+   [
+    "Payment",
+    "Cash deal"
+   ]
+  ]
+ }
+]
