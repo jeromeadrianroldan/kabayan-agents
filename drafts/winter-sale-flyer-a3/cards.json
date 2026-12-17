@@ -263,16 +263,16 @@
   "page": 2,
   "slot": 3,
   "badge": "Brand New",
-  "line1": "iPhone 18 Pro 512GB",
+  "line1": "iPhone 18 Pro 256GB",
   "line2": "E-SIM (Japan)",
   "colour": "Black",
-  "cash": "Cash Price: 5,999 AED",
+  "cash": "Cash Price: 5,199 AED",
   "photo": "keep sample photo",
   "months": [
-   "AED 1,650",
-   "AED 1,100",
-   "AED 825",
-   "AED 550"
+   "AED 1,430",
+   "AED 953",
+   "AED 715",
+   "AED 477"
   ]
  },
  {
@@ -311,16 +311,16 @@
   "page": 2,
   "slot": 6,
   "badge": "Brand New",
-  "line1": "iPhone 18 Pro Max 512GB",
+  "line1": "iPhone 18 Pro Max 256GB",
   "line2": "E-SIM (Japan)",
   "colour": "Glacier",
-  "cash": "Cash Price: 6,599 AED",
+  "cash": "Cash Price: 5,499 AED",
   "photo": "iPhone 18 Pro Max Glacier",
   "months": [
-   "AED 1,815",
-   "AED 1,210",
-   "AED 907",
-   "AED 605"
+   "AED 1,512",
+   "AED 1,008",
+   "AED 756",
+   "AED 504"
   ]
  },
  {
@@ -359,16 +359,16 @@
   "page": 2,
   "slot": 9,
   "badge": "Brand New",
-  "line1": "iPhone 17 Pro 512GB",
+  "line1": "iPhone 17 Pro 256GB",
   "line2": "(UAE)",
-  "colour": "Orange",
-  "cash": "Cash Price: 4,999 AED",
-  "photo": "iPhone 17 Pro Orange",
+  "colour": "Blue",
+  "cash": "Cash Price: 4,599 AED",
+  "photo": "iPhone 17 Pro Max Blue (MAHdNr_TjXc)",
   "months": [
-   "AED 1,375",
-   "AED 916",
-   "AED 687",
-   "AED 458"
+   "AED 1,265",
+   "AED 843",
+   "AED 632",
+   "AED 422"
   ]
  },
  {
@@ -407,16 +407,16 @@
   "page": 2,
   "slot": 12,
   "badge": "Brand New",
-  "line1": "iPhone 17 Pro Max 512GB",
+  "line1": "iPhone 17 Pro Max 256GB",
   "line2": "(UAE)",
-  "colour": "Orange",
-  "cash": "Cash Price: 5,199 AED",
-  "photo": "iPhone 17 Pro Max Orange",
+  "colour": "Silver",
+  "cash": "Cash Price: 4,899 AED",
+  "photo": "iPhone 17 Pro Silver (MAHdNhxUgV8)",
   "months": [
-   "AED 1,430",
-   "AED 953",
-   "AED 715",
-   "AED 477"
+   "AED 1,347",
+   "AED 898",
+   "AED 674",
+   "AED 449"
   ]
  },
  {
