@@ -210,3 +210,7 @@ Photos come from old POCO copy DAHcMVoZg2k (pages 1, 2, 4, 5, 6 — same prices 
 - DONE 2026-12-12: Preloved Samsung 13 missing pages built (DAHca-6IlJw, 41 pages). NEXT: owner check (brand text in photos p10/p32/p36, S21 FE narrow photo, S23 Ultra RAM 12 vs 8GB) → Checker → captions → schedule into the Group A odd-hour gaps planned for it (Mon 14 13:00, Wed 16 19:00, Fri 18 09:00, Mon 21 15:00, Wed 23 21:00, Fri 25 11:00) — only after owner approval.
 - 2026-12-12 late: Preloved Samsung Checker PASS 41/41, rows uae-c2-add-61..66 Approved (bridge UAE_20261213-0200). Cloud Scheduler session requested to schedule them — NEXT: confirm its report + Meta post IDs in the Schedule tab; caption can still be changed before Mon 14 13:00.
 - 2026-12-12 late: Preloved Samsung cloud session was closed before scheduling — nothing posted. Owner schedules from the other account. FULL LIST of 34 posts to replace + 6 new Preloved Samsung posts: drafts/schedule-replacements-2026-12-12.md (soonest Mon 14 Dec 08:00 Samsung).
+
+## 2026-12-24 — UAE cycle 3 PLANNED (Mon 28 Dec – Sat 9 Jan), winter + Christmas only — NOT approved
+- Plan: `drafts/cycle3-plan-2026-12-28.md` — 26 categories (13 A / 13 B; Open Box iPhone moved A → B), 156 posts, 13/day, IDs uae-c3-01…156.
+- Not written to the Schedule tab yet. NEXT: owner approves the 11 winter builds (POCO, Apple Watch, Honor, MacBook, Oppo, Vivo, Preloved iPhones, Redmi, Speakers, Infinix, Realme) + Laptop p8 → Checker → captions → approval report Sun 27 Dec 10:00 → bridge rows → cloud Scheduler.
