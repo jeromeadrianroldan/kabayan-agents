@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KabayanDeals – Approval – Cycle 3</title>
+<meta name="claude:search" content="Approval report for a two-week Facebook posting cycle: every planned album post with its date, time, design previews and caption. The reviewer taps Approve, Edit or Reject on each post, or approves a whole day at once, and answers are saved for the team. Navy and yellow mobile-friendly checklist grouped by day, like a content calendar sign-off sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1420);--ink:light-dark(#111827,#e8ecf4);--mute:light-dark(#5b6474,#9aa5b8);--line:light-dark(#e3e6ec,#253049);--card:light-dark(#f6f7f9,#161d2c);--navy:#0b1f4d;--yel:#ffd400;--ok:light-dark(#0f7a3d,#4ade80);--okbg:light-dark(#e3f5ea,#123323);--ed:light-dark(#9a5b00,#fbbf24);--edbg:light-dark(#fff3d6,#3a2c0b);--no:light-dark(#b42318,#f87171);--nobg:light-dark(#fde8e6,#3b1614)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header{background:var(--navy);color:#fff;padding:28px 0 22px}
+header h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0 0 8px;font-weight:800}
+header p{margin:0;color:#c9d4ea;max-width:70ch}
+.tally{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}
+.tally div{background:rgba(255,255,255,.07);border-radius:10px;padding:10px 12px}
+.tally b{display:block;font-size:28px;line-height:1.1}
+.tally span{font-size:13px;color:#c9d4ea}
+.tally .w b{color:var(--yel)}
+.bar{height:8px;border-radius:4px;background:rgba(255,255,255,.12);margin-top:14px;display:flex;overflow:hidden}
+.bar i{display:block;height:100%}
+.days{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.days .scroll{display:flex;gap:6px;padding:10px 16px;max-width:1240px;margin:0 auto;overflow-x:auto}
+.days a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-size:14px;font-weight:600;white-space:nowrap}
+.days a small{color:var(--mute);font-weight:500;margin-left:4px}
+.days a.done{background:var(--okbg);border-color:transparent}
+main section{padding:26px 0 8px}
+h2{font-size:24px;line-height:1.15;margin:0}
+.dayhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.dayhead p{margin:2px 0 0;color:var(--mute);font-size:14px}
+.btn{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;font-weight:600}
+.btn.main{background:var(--navy);color:#fff;border-color:var(--navy)}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.post{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--bg);display:flex;flex-direction:column;gap:10px}
+.post[data-a=approve]{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok)}
+.post[data-a=edit]{border-color:var(--ed);box-shadow:inset 4px 0 0 var(--ed)}
+.post[data-a=reject]{border-color:var(--no);box-shadow:inset 4px 0 0 var(--no)}
+.top{display:flex;gap:10px;align-items:baseline}
+.time{font-size:22px;font-weight:800;line-height:1}
+.cat{font-weight:700;line-height:1.25}
+.meta{font-size:13px;color:var(--mute)}
+.note{font-size:13px;background:var(--edbg);color:var(--ink);border-radius:8px;padding:6px 9px}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.thumbs img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;background:var(--card);display:block}
+details{font-size:14px}
+summary{cursor:pointer;color:var(--mute);font-weight:600;min-height:32px;display:flex;align-items:center}
+pre{white-space:pre-wrap;font:14px/1.5 "Hanken Grotesk",system-ui,sans-serif;background:var(--card);border-radius:8px;padding:10px;margin:6px 0 0}
+.acts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.acts button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700}
+.acts .ap[aria-pressed=true]{background:var(--ok);color:#fff;border-color:var(--ok)}
+.acts .ed[aria-pressed=true]{background:var(--ed);color:#fff;border-color:var(--ed)}
+.acts .rj[aria-pressed=true]{background:var(--no);color:#fff;border-color:var(--no)}
+textarea{width:100%;min-height:70px;font:16px/1.4 inherit;font-family:inherit;border:1px solid var(--line);border-radius:10px;padding:8px;background:var(--bg);color:var(--ink)}
+.cbox{display:none;gap:6px;flex-direction:column}
+.post[data-a=edit] .cbox,.post[data-a=reject] .cbox{display:flex}
+.saved{font-size:12px;color:var(--mute);min-height:16px}
+.info{border-top:1px solid var(--line);margin-top:30px;padding:26px 0 40px}
+.info h2{margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.info ul{margin:0;padding-left:20px}.info li{margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-weight:600}
+#status{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;display:none;z-index:9;max-width:92vw}
+#confirm{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;z-index:10;padding:16px}
+#confirm div{background:var(--bg);color:var(--ink);border-radius:14px;padding:20px;max-width:420px;width:100%}
+#confirm p{margin:0 0 16px}
+#confirm .row{display:flex;gap:8px;justify-content:flex-end}
+@media(max-width:600px){.tally{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){.post{transition:border-color .2s}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Cycle 3 approval — 156 posts, 28 Dec to 9 Jan</h1>
+    <p>UAE Page · winter and Christmas designs only · 13 posts a day, Mon–Sat. Tap Approve, Edit or Reject on each post. Only approved posts get scheduled; no answer means not scheduled.</p>
+    <div class="tally">
+      <div class="w"><b id="tW">156</b><span>Waiting</span></div>
+      <div><b id="tA">0</b><span>Approved</span></div>
+      <div><b id="tE">0</b><span>Edit</span></div>
+      <div><b id="tR">0</b><span>Rejected</span></div>
+    </div>
+    <div class="bar"><i id="bA" style="background:#22c55e;width:0"></i><i id="bE" style="background:#f59e0b;width:0"></i><i id="bR" style="background:#ef4444;width:0"></i></div>
+    <p id="conn" style="margin-top:12px;font-size:13px">Connecting to saved answers…</p>
+  </div>
+</header>
+<nav class="days" aria-label="Days"><div class="scroll" id="nav"></div></nav>
+<main class="wrap" id="main"></main>
+<div class="wrap info">
+  <div class="grid2">
+    <div>
+      <h2>Group split</h2>
+      <p class="meta">Same groups as cycle 2; Open Box iPhone moved from A to B to even out the images (A 259, B 263 planned).</p>
+      <table><thead><tr><th>Group A · Mon/Wed/Fri</th><th>Group B · Tue/Thu/Sat</th></tr></thead><tbody id="groups"></tbody></table>
+    </div>
+    <div>
+      <h2>Left out of the posts</h2>
+      <ul>
+        <li>Oppo p1–8: "TDRA" missing → each Oppo post shows only p9 (Reno16 Pro).</li>
+        <li>Preloved iPhones p3, p6, p43: old prices. "With Warranty" missing on the whole file — accepted for this cycle.</li>
+        <li>Speakers p7 (Encore 2): shows 1,199, sheet 1,200.</li>
+        <li>Placeholder photos: Windows Laptop p8, Honor p10 (HON-012), Vivo p7–8, Infinix p6.</li>
+      </ul>
+      <h2 style="margin-top:20px">Not in this cycle</h2>
+      <ul>
+        <li>Preloved MacBook — no winter design.</li>
+        <li>Huawei, Itel &amp; Nokia, China Phones, Preloved Motorola, Pixel — sample page only.</li>
+        <li>Preloved Chromebook — template only.</li>
+      </ul>
+      <h2 style="margin-top:20px">Still to check</h2>
+      <ul>
+        <li>Other people's scheduled posts on the Page: the cloud Scheduler keeps ours 30+ min away before scheduling.</li>
+        <li>Thumbnails show the first 4 pages of each album; the count says how many pages the post has.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<div id="confirm" role="dialog" aria-modal="true" aria-labelledby="cText"><div><p id="cText"></p><div class="row"><button class="btn" id="cNo">Cancel</button><button class="btn main" id="cYes">Approve</button></div></div></div>
+<div id="status" role="status"></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const posts = D.posts, caps = D.captions, answers = {};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const days = [...new Set(posts.map(p => p.day))];
+const dayId = d => 'd-' + d.replace(/\s+/g, '-').toLowerCase();
+const range = pg => { const out = []; let s = pg[0], e = pg[0];
+  for (let i = 1; i <= pg.length; i++) { if (pg[i] === e + 1) e = pg[i]; else { out.push(s === e ? s : s + '–' + e); s = e = pg[i]; } }
+  return out.join(', '); };
+
+document.getElementById('nav').innerHTML = days.map(d => `<a href="#${dayId(d)}" data-day="${esc(d)}">${esc(d)}<small></small></a>`).join('');
+document.getElementById('main').innerHTML = days.map(d => {
+  const ps = posts.filter(p => p.day === d);
+  return `<section id="${dayId(d)}"><div class="dayhead"><div><h2>${esc(d)}</h2><p>Group ${esc(ps[0].group)} · ${ps.length} posts · ${ps[0].time}–${ps[ps.length-1].time}</p></div>
+  <button class="btn main" data-approveday="${esc(d)}">Approve all waiting on ${esc(d)}</button></div>
+  <div class="posts">${ps.map(p => `<article class="post" id="${p.id}" data-a="">
+    <div class="top"><span class="time">${p.time}</span><div><div class="cat">${esc(p.cat)}</div>
+    <div class="meta">${p.parts > 1 ? 'Part ' + p.part + ' of ' + p.parts + ' · ' : ''}${p.pages.length} page${p.pages.length > 1 ? 's' : ''} (p${range(p.pages)}) · ${esc(p.theme)} · ${p.id}</div></div></div>
+    ${p.note ? `<div class="note">${esc(p.note)}</div>` : ''}
+    <div class="thumbs">${p.pages.slice(0, 4).map(n => `<img loading="lazy" src="t/${p.file}_p${n}.jpg" alt="${esc(p.cat)} page ${n}">`).join('')}</div>
+    <details><summary>Caption</summary><pre>${esc(caps[p.cat] || 'Caption missing')}</pre></details>
+    <div class="acts"><button class="ap" data-ans="approve" aria-pressed="false">Approve</button><button class="ed" data-ans="edit" aria-pressed="false">Edit</button><button class="rj" data-ans="reject" aria-pressed="false">Reject</button></div>
+    <div class="cbox"><label class="meta" for="c-${p.id}">What should change?</label><textarea id="c-${p.id}" placeholder="e.g. change the time to 20:00, swap page 3"></textarea><button class="btn" data-savec="${p.id}">Save comment</button></div>
+    <div class="saved" id="s-${p.id}"></div>
+  </article>`).join('')}</div></section>`;
+}).join('');
+
+const grpRows = g => [...new Set(posts.filter(p => p.group === g).map(p => p.cat))];
+const gA = grpRows('A'), gB = grpRows('B');
+document.getElementById('groups').innerHTML = gA.map((c, i) => `<tr><td>${esc(c)}</td><td>${esc(gB[i] || '')}</td></tr>`).join('');
+
+const status = (t, ms = 2500) => { const s = document.getElementById('status'); s.textContent = t; s.style.display = 'block'; clearTimeout(status.t); if (ms) status.t = setTimeout(() => s.style.display = 'none', ms); };
+const fmt = t => { try { return new Date(t).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }); } catch { return ''; } };
+
+function paint(id) {
+  const a = answers[id] || {}, el = document.getElementById(id); if (!el) return;
+  el.dataset.a = a.answer || '';
+  el.querySelectorAll('[data-ans]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.ans === a.answer)));
+  const ta = document.getElementById('c-' + id);
+  if (ta && document.activeElement !== ta && typeof a.comment === 'string') ta.value = a.comment;
+  document.getElementById('s-' + id).textContent = a.answer ? `Saved: ${a.answer}${a.at ? ' · ' + fmt(a.at) : ''}` : '';
+}
+function tally() {
+  const v = posts.map(p => (answers[p.id] || {}).answer);
+  const n = k => v.filter(x => x === k).length, A = n('approve'), E = n('edit'), R = n('reject'), W = posts.length - A - E - R;
+  [['tW', W], ['tA', A], ['tE', E], ['tR', R]].forEach(([i, x]) => document.getElementById(i).textContent = x);
+  [['bA', A], ['bE', E], ['bR', R]].forEach(([i, x]) => document.getElementById(i).style.width = (x / posts.length * 100) + '%');
+  document.querySelectorAll('#nav a').forEach(a => { const ps = posts.filter(p => p.day === a.dataset.day);
+    const w = ps.filter(p => !(answers[p.id] || {}).answer).length;
+    a.querySelector('small').textContent = w ? w + ' left' : 'done'; a.classList.toggle('done', !w); });
+}
+
+let db = null;
+async function save(id, data) {
+  if (!db) { status('Not connected — answer not saved. Open the page from claude.ai while signed in.', 5000); return false; }
+  const prev = answers[id];
+  const doc = Object.assign({ answer: '', comment: '' }, prev || {}, data, { at: new Date().toISOString() });
+  answers[id] = doc; paint(id); tally();
+  try { await db.doc('decisions/' + id).set(doc); return true; }
+  catch (e) { answers[id] = prev; paint(id); tally(); status('Could not save ' + id + ': ' + (e && e.message || e), 5000); return false; }
+}
+
+document.getElementById('main').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const post = b.closest('.post');
+  if (b.dataset.ans) {
+    const id = post.id, ans = b.dataset.ans;
+    const comment = document.getElementById('c-' + id).value;
+    if (await save(id, { answer: ans, comment: ans === 'approve' ? '' : comment }) && ans !== 'approve') document.getElementById('c-' + id).focus();
+  } else if (b.dataset.savec) {
+    const id = b.dataset.savec;
+    if (await save(id, { comment: document.getElementById('c-' + id).value })) status('Comment saved');
+  } else if (b.dataset.approveday) {
+    const d = b.dataset.approveday, ids = posts.filter(p => p.day === d && !(answers[p.id] || {}).answer).map(p => p.id);
+    if (!ids.length) { status('Nothing waiting on ' + d); return; }
+    ask(`Approve the ${ids.length} waiting post${ids.length > 1 ? 's' : ''} on ${d}? Posts you already answered stay as they are.`, async () => {
+      for (let i = 0; i < ids.length; i++) { status(`Approving ${i + 1} of ${ids.length}…`, 0); if (!await save(ids[i], { answer: 'approve', comment: '' })) return; await new Promise(r => setTimeout(r, 150)); }
+      status(`Approved ${ids.length} posts on ${d}`);
+    });
+  }
+});
+
+let onYes = null;
+const dlg = document.getElementById('confirm');
+function ask(text, fn) { document.getElementById('cText').textContent = text; onYes = fn; dlg.style.display = 'flex'; document.getElementById('cYes').focus(); }
+document.getElementById('cNo').onclick = () => { dlg.style.display = 'none'; onYes = null; };
+document.getElementById('cYes').onclick = () => { dlg.style.display = 'none'; const f = onYes; onYes = null; f && f(); };
+addEventListener('keydown', e => { if (e.key === 'Escape' && dlg.style.display === 'flex') document.getElementById('cNo').click(); });
+
+tally();
+const conn = document.getElementById('conn');
+const timer = setTimeout(() => { if (!db) conn.textContent = 'Saved answers are taking long to load. Check you are signed in to claude.ai.'; }, 10000);
+(async () => {
+  const d = await (window.claude && window.claude.use ? window.claude.use('db') : null);
+  if (!d) { clearTimeout(timer); conn.textContent = 'Answers cannot be saved here. Open the page on claude.ai while signed in.'; return; }
+  db = d;
+  db.collection('decisions').onSnapshot(snap => {
+    clearTimeout(timer);
+    snap.docs.forEach(s => { const x = s.data(); answers[s.id] = { answer: x.answer || '', comment: x.comment || '', at: x.at || '' }; paint(s.id); });
+    tally(); conn.textContent = 'Connected · answers save as you tap.';
+  }, err => { clearTimeout(timer); conn.textContent = 'Could not load saved answers: ' + (err && err.message || err); });
+})();
+}
+</script>
+</body>
+</html>
