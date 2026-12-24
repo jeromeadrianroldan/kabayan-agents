@@ -199,3 +199,8 @@ Prices from Control Center 2026-12-09 (struck = cash×1.1, months = cash×1.1/n)
 When a sample is approved, build the rest of the category's pages INSIDE that sample file (no duplicate)
 and rename it without "sample". Existing 1-page winter samples (POCO, Honor, Oppo, Vivo, Redmi, Realme,
 Infinix, JBL, Preloved iPhones, Apple Watch, MacBook) are being built out by the owner on his other account.
+
+## Winter full builds — APPROVED by owner 2026-12-24
+POCO DAHdNVWMaOE · Apple Watch DAHdNRuWy7g · Honor DAHdNfbAEEo · MacBook DAHdNU_8rQA · Oppo DAHdNQLYJV0 · Vivo DAHdNZkYI3Q ·
+Preloved iPhones DAHdNXt7UQM (owner-only file) · Redmi DAHdNb6V-ug · Speakers & Headphones DAHdNYTcnWk · Infinix DAHdNSoGqok · Realme DAHdNdEaZao.
+Approved as built (page lists in next-steps.md, 2026-12-12). Placeholder pages (HON-012, VIVO-009/010, INF-006) are not posted until real photos.
